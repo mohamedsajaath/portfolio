@@ -3305,6 +3305,24 @@
       object-fit: cover;
     }
 
+    /* stands in for the photo when a reviewer has none */
+    .quote .initials {
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--lime);
+      font-family: var(--f-display);
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: -.01em;
+      opacity: 1;
+    }
+
     .quote figcaption b {
       display: block;
       font-weight: 600;
@@ -5597,6 +5615,25 @@
       <!-- Add new reviews as more <figure class="quote"> cards; the carousel loops however many there are. -->
       <div class="quotes-carousel rv" aria-label="Client testimonials">
         <div class="quotes-track" id="quotesTrack">
+          <figure class="quote feature">
+            <div class="mark">“</div>
+            <div class="stars" role="img" aria-label="5 out of 5 stars"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></div>
+            <blockquote>Sajaath is an excellent Shopify developer. He understood the brief well and went above and beyond to
+              redesign the website and achieve the tight deadline. Really pleased with the final outcome, communication
+              throughout and I would definitely recommend him.</blockquote>
+            <figcaption><span class="initials" aria-hidden="true">AB</span>
+              <div><b>Adam B</b><span>Livdol</span></div>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="mark">“</div>
+            <div class="stars" role="img" aria-label="5 out of 5 stars"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></div>
+            <blockquote>Sajaath is a reliable, technically competent Shopify developer and did a splendid job on our project.
+              He provided clear timelines, communicated status promptly and delivered on-time. I recommend him.</blockquote>
+            <figcaption><span class="initials" aria-hidden="true">TM</span>
+              <div><b>Tom Mathew</b><span>Onda</span></div>
+            </figcaption>
+          </figure>
           <figure class="quote">
             <div class="mark">“</div>
             <div class="stars" role="img" aria-label="5 out of 5 stars"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></div>
