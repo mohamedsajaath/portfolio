@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Branded Video Player mobile preview">
+  <defs>
+    <filter id="bvp-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#161614" flood-opacity=".10"/></filter>
+    <clipPath id="bvp-clip"><rect x="16" y="214" width="328" height="396" rx="14"/></clipPath>
+    <linearGradient id="bvp-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3eadc"/><stop offset="1" stop-color="#c3d2bb"/></linearGradient>
+    <linearGradient id="bvp-scrim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161614" stop-opacity="0"/><stop offset="1" stop-color="#161614" stop-opacity=".6"/></linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .bvp-halo { transform-box: view-box; transform-origin: 160px 400px; animation: bvp-pulse 3s ease-in-out infinite; }
+      @keyframes bvp-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="360" height="720" fill="#f5f2ea"/>
+    <text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text>
+    <g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/>
+      <rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+    <rect y="34" width="360" height="52" fill="#ffffff" opacity=".75"/>
+    <path d="M0 86.5H360" stroke="#ddd7c9"/>
+    <path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="154" y="54.5" width="52" height="11" rx="5.5" fill="#161614"/>
+    <circle cx="290" cy="59" r="5.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M294 63l4 4" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <!-- heading -->
+    <text x="16" y="118" font-size="10" fill="#8b877c" letter-spacing="1.4">THE PROCESS</text>
+    <text x="16" y="146" font-family="Georgia, serif" font-size="23" fill="#161614">Made by hand,</text>
+    <text x="16" y="173" font-family="Georgia, serif" font-size="23" fill="#161614">in small batches</text>
+    <g transform="translate(226 105)">
+      <rect width="118" height="22" rx="11" fill="#ffffff" stroke="#ddd7c9"/>
+      <circle cx="13" cy="11" r="4" fill="#c1ff72" stroke="#161614" stroke-width=".8"/>
+      <text x="23" y="14.5" font-size="9.5" fill="#161614">Your brand colours</text>
+    </g>
+    <!-- video -->
+    <g filter="url(#bvp-sh)"><rect x="16" y="214" width="328" height="396" rx="14" fill="#c3d2bb"/></g>
+    <g clip-path="url(#bvp-clip)">
+      <rect x="16" y="214" width="328" height="396" fill="url(#bvp-bg)"/>
+      <circle cx="270" cy="330" r="100" fill="#ffffff" opacity=".28"/>
+      <g fill="#a9bd9e" opacity=".8">
+        <ellipse cx="58" cy="540" rx="16" ry="58" transform="rotate(-22 58 540)"/>
+        <ellipse cx="88" cy="552" rx="13" ry="48" transform="rotate(14 88 552)"/>
+        <ellipse cx="36" cy="572" rx="11" ry="40" transform="rotate(-46 36 572)"/>
+      </g>
+      <rect x="200" y="486" width="130" height="130" rx="6" fill="#b4c6aa"/>
+      <rect x="200" y="480" width="130" height="12" rx="6" fill="#c7d6be"/>
+      <rect x="240" y="370" width="50" height="112" rx="12" fill="#9fb593"/>
+      <rect x="254" y="352" width="22" height="22" rx="4" fill="#8aa37f"/>
+      <rect x="250" y="340" width="30" height="14" rx="5" fill="#7a9370"/>
+      <rect x="248" y="408" width="34" height="30" rx="4" fill="#c7d6be"/>
+      <rect x="254" y="418" width="22" height="3" rx="1.5" fill="#9fb593"/>
+      <rect x="254" y="425" width="14" height="3" rx="1.5" fill="#9fb593"/>
+      <rect x="16" y="510" width="328" height="100" fill="url(#bvp-scrim)"/>
+    </g>
+    <g transform="translate(30 228)">
+      <rect width="78" height="24" rx="12" fill="#161614" opacity=".45"/>
+      <path d="M11 10h3l4-3v10l-4-3h-3z" fill="#ffffff"/>
+      <text x="25" y="16" font-size="10" fill="#ffffff">Sound off</text>
+    </g>
+    <!-- centre play -->
+    <circle class="bvp-halo" cx="160" cy="400" r="46" fill="#ffffff" opacity=".3"/>
+    <circle cx="160" cy="400" r="34" fill="#c1ff72"/>
+    <path d="M151 384l25 16-25 16z" fill="#161614"/>
+    <!-- seek bar -->
+    <rect x="32" y="562" width="296" height="4" rx="2" fill="#ffffff" opacity=".3"/>
+    <rect x="32" y="562" width="196" height="4" rx="2" fill="#ffffff" opacity=".5"/>
+    <rect x="32" y="562" width="108" height="4" rx="2" fill="#c1ff72"/>
+    <circle cx="140" cy="564" r="8" fill="#c1ff72" stroke="#161614" stroke-width="1"/>
+    <rect x="122" y="532" width="36" height="20" rx="10" fill="#ffffff"/>
+    <text x="140" y="546" font-size="10" fill="#161614" text-anchor="middle">0:42</text>
+    <!-- controls -->
+    <g fill="#ffffff">
+      <rect x="32" y="580" width="4" height="14" rx="1"/><rect x="40" y="580" width="4" height="14" rx="1"/>
+      <path d="M60 583h4.5l5.5-4.5v16l-5.5-4.5h-4.5z"/>
+      <text x="88" y="591.5" font-size="11">0:42 / 1:58</text>
+    </g>
+    <path d="M74 583a7 7 0 0 1 0 9" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+    <g fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round">
+      <rect x="270" y="580" width="20" height="13" rx="3"/>
+      <path d="M308 585v-5h5M323 580h5v5M328 590v5h-5M313 595h-5v-5"/>
+    </g>
+    <path d="M274 585h4.5M281 585h5M274 589h8" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- below video -->
+    <text x="180" y="634" font-size="11" fill="#8b877c" text-anchor="middle">Tap to play · controls hide on their own</text>
+    <rect x="16" y="652" width="328" height="64" rx="12" fill="#ffffff" stroke="#ddd7c9"/>
+    <rect x="26" y="662" width="44" height="44" rx="8" fill="#d9e3d3"/>
+    <rect x="41" y="671" width="14" height="30" rx="4" fill="#9fb593"/><rect x="44" y="666" width="8" height="6" rx="1.5" fill="#7a9370"/>
+    <text x="82" y="680" font-size="12.5" font-weight="600" fill="#161614">Botanical Serum</text>
+    <text x="82" y="697" font-size="11" fill="#8b877c">$36 · featured in this film</text>
+    <circle cx="318" cy="684" r="14" fill="#161614"/>
+    <path d="M316 678l6 6-6 6" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Variant-Aware Media Gallery mobile preview">
+<defs><linearGradient id="vg-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6ece0"/><stop offset="1" stop-color="#cfdac6"/></linearGradient><linearGradient id="vg-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe8da"/><stop offset="1" stop-color="#d8dccb"/></linearGradient>
+<g id="vg-pack"><path d="M-48 -62h96v14h-96z" fill="#879d7b"/><path d="M-44 -80h88l4 18h-96z" fill="#9fb592"/><rect x="-52" y="-50" width="104" height="140" rx="20" fill="#9fb592"/><rect x="-34" y="20" width="68" height="52" rx="10" fill="#879d7b"/><rect x="-26" y="-74" width="8" height="40" rx="3" fill="#6f8566"/><rect x="18" y="-74" width="8" height="40" rx="3" fill="#6f8566"/><rect x="-28" y="-38" width="12" height="9" rx="2" fill="#161614"/><rect x="16" y="-38" width="12" height="9" rx="2" fill="#161614"/><path d="M-20 34h40" stroke="#6f8566" stroke-width="2" stroke-linecap="round"/></g>
+<filter id="vg-bar" x="-10%" y="-20%" width="120%" height="140%"><feDropShadow dx="0" dy="-4" stdDeviation="8" flood-color="#161614" flood-opacity=".08"/></filter></defs>
+<style>@media (prefers-reduced-motion: no-preference){.vg-track{animation:vg-swipe 6s cubic-bezier(.5,0,.2,1) infinite}@keyframes vg-swipe{0%,30%{transform:translateX(308px)}44%,92%{transform:translateX(0)}100%{transform:translateX(308px)}}.vg-n2{animation:vg-in 6s ease-in-out infinite}.vg-n1{animation:vg-out 6s ease-in-out infinite}@keyframes vg-in{0%,34%{opacity:0}42%,92%{opacity:1}100%{opacity:0}}@keyframes vg-out{0%,34%{opacity:1}42%,92%{opacity:0}100%{opacity:1}}.vg-dot{animation:vg-dot 6s cubic-bezier(.5,0,.2,1) infinite}@keyframes vg-dot{0%,30%{transform:translateX(-14px)}44%,92%{transform:translateX(0)}100%{transform:translateX(-14px)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="24" y="22" font-size="13" font-weight="600" fill="#161614">9:41</text><rect x="284" y="18" width="3" height="5" rx="1" fill="#161614"/><rect x="289" y="16" width="3" height="7" rx="1" fill="#161614"/><rect x="294" y="14" width="3" height="9" rx="1" fill="#161614"/><rect x="299" y="12" width="3" height="11" rx="1" fill="#161614" opacity=".35"/><rect x="309.5" y="12.5" width="22" height="11" rx="3" fill="none" stroke="#161614" opacity=".5"/><rect x="312" y="15" width="15" height="6" rx="1.5" fill="#161614"/><rect x="333" y="16" width="2" height="4" rx="1" fill="#161614" opacity=".5"/><rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><line x1="0" y1="86.5" x2="360" y2="86.5" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><path d="M321.5 55.5h17l-1.6 14.5h-13.8z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M326 55.5v-1.5a4 4 0 0 1 8 0v1.5" fill="none" stroke="#161614" stroke-width="1.6"/>
+<g class="vg-track">
+<rect x="-292" y="98" width="300" height="340" rx="14" fill="url(#vg-a)"/><use href="#vg-pack" transform="translate(-142 262) scale(1.05)"/>
+<rect x="16" y="98" width="300" height="340" rx="14" fill="url(#vg-b)"/><rect x="16" y="350" width="300" height="88" fill="#c9b886" opacity=".55"/><ellipse cx="166" cy="356" rx="84" ry="8" fill="#161614" opacity=".1"/><g transform="translate(166 262) scale(1.05)"><use href="#vg-pack"/><path d="M-30 -48v118M30 -48v118" stroke="#6f8566" stroke-width="7" stroke-linecap="round" opacity=".7"/></g>
+<rect x="324" y="98" width="300" height="340" rx="14" fill="#cfdac6"/><rect x="344" y="200" width="120" height="96" rx="16" fill="#879d7b"/>
+</g>
+<rect x="256" y="110" width="48" height="22" rx="11" fill="#161614" opacity=".8"/>
+<text class="vg-n2" x="280" y="125" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">2 / 5</text>
+<text class="vg-n1" x="280" y="125" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="0">1 / 5</text>
+<rect x="28" y="110" width="66" height="22" rx="11" fill="#ffffff"/><circle cx="42" cy="121" r="5" fill="#9fb592"/><text x="52" y="125" font-size="10" fill="#161614" font-weight="600">Sage</text>
+<g fill="#161614" opacity=".22"><circle cx="152" cy="456" r="3.5"/><circle cx="166" cy="456" r="3.5"/><circle cx="180" cy="456" r="3.5"/><circle cx="194" cy="456" r="3.5"/><circle cx="208" cy="456" r="3.5"/></g>
+<rect class="vg-dot" x="160" y="452.5" width="12" height="7" rx="3.5" fill="#161614"/>
+<text x="16" y="490" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6">HARBOUR GOODS</text>
+<text x="16" y="516" font-size="22" fill="#161614" font-family="Georgia, serif">Roll-top Pack</text>
+<text x="344" y="516" font-size="15" fill="#161614" font-weight="700" text-anchor="end">$128.00</text>
+<text x="16" y="548" font-size="11" fill="#8b877c">Colour: <tspan fill="#161614" font-weight="600">Sage</tspan> · gallery shows Sage only</text>
+<circle cx="34" cy="580" r="16" fill="#9fb592"/><circle cx="34" cy="580" r="20" fill="none" stroke="#161614" stroke-width="1.5"/>
+<circle cx="80" cy="580" r="16" fill="#c98f74"/><circle cx="122" cy="580" r="16" fill="#d9c9a3"/><circle cx="164" cy="580" r="16" fill="#4d5a70"/>
+<rect x="210" y="566" width="134" height="28" rx="14" fill="#ffffff" stroke="#ddd7c9"/><path d="M226 574l7 4-7 4z" fill="#161614"/><text x="240" y="584" font-size="10.5" fill="#161614">Video + 3D view</text>
+<rect x="0" y="640" width="360" height="80" fill="#ffffff" filter="url(#vg-bar)"/>
+<rect x="16" y="652" width="328" height="46" rx="23" fill="#161614"/>
+<text x="180" y="680" font-size="13.5" fill="#ffffff" font-weight="600" text-anchor="middle">Add to cart · $128.00</text>
+<text x="180" y="713" font-size="9.5" fill="#8b877c" text-anchor="middle">Swipe for more photos</text>
+</g>
+</svg>

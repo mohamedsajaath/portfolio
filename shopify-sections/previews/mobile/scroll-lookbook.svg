@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Scroll Lookbook mobile preview">
+  <defs>
+    <filter id="sl-sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#161614" flood-opacity=".10"/></filter>
+    <linearGradient id="sl-photo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e0d7"/><stop offset="1" stop-color="#dcc1b2"/></linearGradient>
+    <linearGradient id="sl-photo2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3e8f0"/><stop offset="1" stop-color="#c3cddd"/></linearGradient>
+    <clipPath id="sl-clip"><rect x="16" y="156" width="296" height="340" rx="14"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .sl-nudge { animation: sl-nudge 2.4s ease-in-out infinite; }
+      @keyframes sl-nudge { 0%, 100% { transform: translateX(0); opacity: .5; } 50% { transform: translateX(4px); opacity: 1; } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="360" height="720" fill="#f5f2ea"/>
+    <text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text>
+    <g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/>
+      <rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+    <rect y="34" width="360" height="52" fill="#ffffff" opacity=".75"/>
+    <path d="M0 86.5H360" stroke="#ddd7c9"/>
+    <path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="154" y="54.5" width="52" height="11" rx="5.5" fill="#161614"/>
+    <circle cx="290" cy="59" r="5.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M294 63l4 4" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <text x="16" y="124" font-family="Georgia, serif" font-size="23" fill="#161614">Autumn layers</text>
+    <text x="16" y="144" font-size="11.5" fill="#6f6a5f">4 pieces · swipe to shop</text>
+    <g class="sl-nudge"><path d="M330 126l6 6-6 6" fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <!-- next look peeking -->
+    <rect x="322" y="156" width="296" height="340" rx="14" fill="url(#sl-photo2)"/>
+    <path d="M350 230l-14 6-6 80h20z" fill="#97a6bf" opacity=".7"/>
+    <!-- current look -->
+    <g filter="url(#sl-sh)"><rect x="16" y="156" width="296" height="340" rx="14" fill="url(#sl-photo)"/></g>
+    <g clip-path="url(#sl-clip)">
+      <rect x="16" y="430" width="296" height="66" fill="#d4b5a5" opacity=".35"/>
+      <g transform="translate(-24 96)">
+        <path d="M181 90a7 7 0 1 1 7 7v8" fill="none" stroke="#8b6f60" stroke-width="2" stroke-linecap="round"/>
+        <path d="M188 105l-44 20h88z" fill="none" stroke="#8b6f60" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M166 118l-34 14-12 120 22 2 6-80 2 156h80l2-156 6 80 22-2-12-120-34-14-22 34z" fill="#c49c87"/>
+        <path d="M166 118l22 34 22-34" fill="none" stroke="#a9806c" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M188 152v174" stroke="#a9806c" stroke-width="1.5"/>
+        <g fill="#8b6f60"><circle cx="196" cy="186" r="3"/><circle cx="196" cy="222" r="3"/><circle cx="196" cy="258" r="3"/></g>
+        <rect x="152" y="230" width="22" height="4" rx="2" fill="#a9806c"/>
+      </g>
+    </g>
+    <circle cx="190" cy="296" r="9" fill="#c1ff72" stroke="#161614" stroke-width="1.6"/>
+    <circle cx="190" cy="296" r="3" fill="#161614"/>
+    <rect x="28" y="168" width="96" height="24" rx="12" fill="#ffffff"/>
+    <text x="76" y="184" font-size="10.5" font-weight="600" fill="#161614" text-anchor="middle">Look 02 / 04</text>
+    <!-- look dots -->
+    <g fill="#ddd7c9"><circle cx="159" cy="514" r="3"/><circle cx="197" cy="514" r="3"/><circle cx="209" cy="514" r="3"/></g>
+    <rect x="168" y="511" width="20" height="6" rx="3" fill="#161614"/>
+    <!-- products in this look: swipe row -->
+    <text x="16" y="546" font-size="10" fill="#8b877c" letter-spacing="1">IN THIS LOOK</text>
+    <g filter="url(#sl-sh)"><rect x="16" y="558" width="268" height="88" rx="14" fill="#ffffff"/></g>
+    <rect x="16" y="578" width="4" height="48" rx="2" fill="#c1ff72"/>
+    <rect x="28" y="570" width="64" height="64" rx="10" fill="#e9d6cc"/>
+    <path d="M52 580l-10 6-2 40h40l-2-40-10-6-8 12z" fill="#d4b5a5"/>
+    <path d="M52 580l8 12 8-12" fill="none" stroke="#bf9a88" stroke-width="1.5"/>
+    <text x="104" y="590" font-size="13.5" font-weight="600" fill="#161614">Wool Overcoat</text>
+    <text x="104" y="608" font-size="12" fill="#161614">$189</text>
+    <rect x="186" y="602" width="86" height="32" rx="16" fill="#161614"/>
+    <text x="229" y="622" font-size="11" fill="#ffffff" text-anchor="middle">Quick add</text>
+    <g opacity=".6">
+      <rect x="294" y="558" width="268" height="88" rx="14" fill="#ffffff" stroke="#ddd7c9"/>
+      <rect x="306" y="570" width="64" height="64" rx="10" fill="#d9e3d3"/>
+      <path d="M324 580h28v44h-12l-2-24-2 24h-12z" fill="#b9c9b0"/>
+    </g>
+    <rect x="16" y="664" width="328" height="3" rx="1.5" fill="#ddd7c9"/>
+    <rect x="16" y="664" width="82" height="3" rx="1.5" fill="#161614"/>
+    <rect x="16" y="684" width="328" height="34" rx="17" fill="none" stroke="#161614"/>
+    <text x="180" y="705" font-size="12" fill="#161614" text-anchor="middle">Shop all 4 pieces</text>
+  </g>
+</svg>

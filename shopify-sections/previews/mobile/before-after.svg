@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Before / After Slider mobile preview">
+  <defs>
+    <filter id="ba-sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#161614" flood-opacity=".16"/></filter>
+    <clipPath id="ba-card"><rect x="16" y="232" width="328" height="328" rx="14"/></clipPath>
+    <clipPath id="ba-split"><rect class="ba-move" x="-200" y="0" width="380" height="720"/></clipPath>
+    <linearGradient id="ba-fresh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2f8"/><stop offset="1" stop-color="#c9d3e2"/></linearGradient>
+    <linearGradient id="ba-dull" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cbbfa6"/><stop offset="1" stop-color="#a99b7f"/></linearGradient>
+    <pattern id="ba-weave" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6" stroke="#ffffff" stroke-opacity=".45"/><path d="M3 0V6" stroke="#ffffff" stroke-opacity=".2"/></pattern>
+    <pattern id="ba-weave-d" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6" stroke="#8f826a" stroke-opacity=".35"/><path d="M3 0V6" stroke="#8f826a" stroke-opacity=".2"/></pattern>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .ba-move { animation: ba-drift 7s ease-in-out infinite; }
+      @keyframes ba-drift { 0%, 100% { transform: translateX(0); } 35% { transform: translateX(44px); } 70% { transform: translateX(-40px); } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="360" height="720" fill="#f5f2ea"/>
+    <text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text>
+    <g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/>
+      <rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+    <rect y="34" width="360" height="52" fill="#ffffff" opacity=".75"/>
+    <path d="M0 86.5H360" stroke="#ddd7c9"/>
+    <path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="154" y="54.5" width="52" height="11" rx="5.5" fill="#161614"/>
+    <circle cx="290" cy="59" r="5.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M294 63l4 4" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <text x="16" y="124" font-family="Georgia, serif" font-size="23" fill="#161614">One wash.</text>
+    <text x="16" y="151" font-family="Georgia, serif" font-size="23" fill="#161614">See the difference.</text>
+    <text x="16" y="172" font-size="11.5" fill="#8b877c">Same shirt, before and after a single cycle</text>
+    <g font-size="11.5" text-anchor="middle">
+      <rect x="16" y="186" width="70" height="34" rx="17" fill="#161614"/><text x="51" y="207" fill="#ffffff">Linen</text>
+      <rect x="94" y="186" width="78" height="34" rx="17" fill="#ffffff" stroke="#ddd7c9"/><text x="133" y="207" fill="#161614">Cotton</text>
+      <rect x="180" y="186" width="68" height="34" rx="17" fill="#ffffff" stroke="#ddd7c9"/><text x="214" y="207" fill="#161614">Wool</text>
+    </g>
+    <g clip-path="url(#ba-card)">
+      <rect x="16" y="232" width="328" height="328" fill="url(#ba-fresh)"/>
+      <rect x="16" y="232" width="328" height="328" fill="url(#ba-weave)"/>
+      <path d="M16 480C110 440 210 500 344 420V560H16z" fill="#ffffff" opacity=".25"/>
+      <path d="M60 232C120 330 200 350 344 318" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="10"/>
+      <g fill="#ffffff">
+        <path d="M276 292l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+        <path d="M316 372l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" opacity=".85"/>
+        <path d="M250 466l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" opacity=".7"/>
+      </g>
+      <g clip-path="url(#ba-split)">
+        <rect x="16" y="232" width="328" height="328" fill="url(#ba-dull)"/>
+        <rect x="16" y="232" width="328" height="328" fill="url(#ba-weave-d)"/>
+        <path d="M16 480C110 440 210 500 344 420V560H16z" fill="#8f826a" opacity=".18"/>
+        <path d="M60 232C120 330 200 350 344 318" fill="none" stroke="#8f826a" stroke-opacity=".3" stroke-width="10"/>
+        <g fill="#7f7258">
+          <ellipse cx="72" cy="356" rx="30" ry="20" opacity=".28"/>
+          <ellipse cx="80" cy="362" rx="16" ry="10" opacity=".25"/>
+          <ellipse cx="128" cy="484" rx="24" ry="16" opacity=".24"/>
+          <ellipse cx="124" cy="290" rx="13" ry="8" opacity=".22"/>
+        </g>
+        <g fill="none" stroke="#7f7258" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round">
+          <path d="M30 420c26-10 46-4 70 8"/><path d="M96 400c18 12 40 14 60 8"/><path d="M36 520c24-14 54-18 86-6"/>
+        </g>
+      </g>
+    </g>
+    <rect x="28" y="244" width="60" height="24" rx="12" fill="#161614" opacity=".5"/>
+    <text x="58" y="260" font-size="11" fill="#ffffff" text-anchor="middle">Before</text>
+    <rect x="276" y="244" width="56" height="24" rx="12" fill="#ffffff"/>
+    <text x="304" y="260" font-size="11" fill="#161614" text-anchor="middle">After</text>
+    <g class="ba-move">
+      <rect x="178.75" y="232" width="2.5" height="328" fill="#ffffff"/>
+      <circle cx="180" cy="396" r="32" fill="#ffffff" opacity=".28"/>
+      <g filter="url(#ba-sh)"><circle cx="180" cy="396" r="22" fill="#ffffff"/></g>
+      <circle cx="180" cy="396" r="22" fill="none" stroke="#c1ff72" stroke-width="3"/>
+      <path d="M173 389l-7 7 7 7M187 389l7 7-7 7" fill="none" stroke="#161614" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="180" y="588" font-size="11" fill="#8b877c" text-anchor="middle">Drag or tap anywhere to compare</text>
+    <g fill="#ddd7c9"><rect x="160" y="602" width="18" height="6" rx="3" fill="#161614"/><circle cx="187" cy="605" r="3"/><circle cx="199" cy="605" r="3"/></g>
+    <path d="M16 636.5H344" stroke="#ddd7c9"/>
+    <text x="16" y="670" font-family="Georgia, serif" font-size="19" fill="#161614">Why it works</text>
+    <rect x="16" y="686" width="300" height="8" rx="4" fill="#e8e1d2"/>
+    <rect x="16" y="702" width="240" height="8" rx="4" fill="#e8e1d2"/>
+  </g>
+</svg>

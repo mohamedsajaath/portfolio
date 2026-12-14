@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Scratch-to-Reveal Code mobile preview">
+<defs>
+<filter id="sr-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#161614" flood-opacity=".1"/></filter>
+<linearGradient id="sr-foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4cdbf"/><stop offset=".35" stop-color="#efebe2"/><stop offset=".6" stop-color="#cbc4b4"/><stop offset="1" stop-color="#e4dfd4"/></linearGradient>
+<pattern id="sr-pt" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></pattern>
+<mask id="sr-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="360" height="720">
+<rect width="360" height="720" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" transform="translate(-83.1 6.9) scale(.822 1.4516)">
+<path d="M222 154C270 146 330 150 404 148" stroke-width="20"/>
+<path d="M186 184C232 168 270 194 318 176S398 168 456 184" stroke-width="40"/>
+<path d="M196 212C248 202 300 222 360 206S430 204 470 214" stroke-width="28"/>
+<path d="M214 232C260 226 330 236 420 228" stroke-width="16"/><path d="M206 196C280 192 360 200 446 194" stroke-width="22"/>
+</g>
+</mask>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.sr-hand{animation:sr-rub 3.6s ease-in-out infinite}@keyframes sr-rub{0%,100%{transform:translate(0,0)}25%{transform:translate(-40px,-14px)}50%{transform:translate(-8px,-4px)}75%{transform:translate(-48px,-8px)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="26" y="22" font-size="13" font-weight="600" fill="#161614">9:41</text>
+<g fill="#161614"><rect x="284" y="16" width="3" height="6" rx="1"/><rect x="289" y="14" width="3" height="8" rx="1"/><rect x="294" y="12" width="3" height="10" rx="1"/><rect x="299" y="10" width="3" height="12" rx="1" opacity=".3"/><rect x="312" y="10" width="22" height="12" rx="3.5" fill="none" stroke="#161614" stroke-opacity=".4"/><rect x="314" y="12" width="15" height="8" rx="2"/><rect x="335.5" y="14" width="2" height="4" rx="1" opacity=".4"/></g>
+<rect y="34" width="360" height="52" fill="#fff"/><line x1="0" y1="85.5" x2="360" y2="85.5" stroke="#ddd7c9"/>
+<path d="M20 53h18M20 60h18M20 67h12" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="161" cy="60" r="6" fill="#161614"/><rect x="171" y="56" width="34" height="8" rx="4" fill="#161614"/>
+<circle cx="300" cy="59" r="6" fill="none" stroke="#161614" stroke-width="1.6"/><path d="M304.5 63.5l4 4" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M326 54h16l-1.5 15h-13z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M330 54a4 4 0 0 1 8 0" fill="none" stroke="#161614" stroke-width="1.6"/>
+
+<rect x="16" y="104" width="328" height="456" rx="14" fill="#fff" stroke="#ddd7c9" filter="url(#sr-sh)"/>
+<text x="180" y="144" font-size="20" font-weight="700" fill="#161614" text-anchor="middle">Scratch for a surprise</text>
+<text x="180" y="164" font-size="12" fill="#8b877c" text-anchor="middle">Rub the card with your finger</text>
+
+<!-- revealed layer -->
+<rect x="32" y="184" width="296" height="180" rx="12" fill="#fbfaf6" stroke="#161614" stroke-width="1.2" stroke-dasharray="4 4"/>
+<circle cx="62" cy="214" r="3" fill="#c1ff72"/><circle cx="300" cy="340" r="4" fill="#c1ff72"/><circle cx="296" cy="208" r="2.5" fill="#d17a22"/><circle cx="70" cy="336" r="2.5" fill="#d17a22"/>
+<text x="180" y="236" font-size="10" font-weight="600" fill="#8b877c" text-anchor="middle" letter-spacing="2.5">YOUR CODE</text>
+<text x="180" y="290" font-size="40" font-weight="800" fill="#161614" text-anchor="middle" letter-spacing="5">SAVE15</text>
+<text x="180" y="320" font-size="12" fill="#8b877c" text-anchor="middle">15% off your first order</text>
+
+<!-- foil -->
+<g mask="url(#sr-mask)">
+<rect x="32" y="184" width="296" height="180" rx="12" fill="url(#sr-foil)"/>
+<rect x="32" y="184" width="296" height="180" rx="12" fill="url(#sr-pt)"/>
+<path d="M56 200l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff" opacity=".85"/>
+<path d="M308 338l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z" fill="#fff" opacity=".85"/>
+</g>
+
+<!-- finger rubbing -->
+<g class="sr-hand">
+<circle cx="306" cy="330" r="15" fill="#161614" opacity=".1"/>
+<circle cx="306" cy="330" r="21" fill="none" stroke="#161614" stroke-opacity=".2" stroke-width="1.2"/>
+<path transform="translate(-31 47)" d="M334 296v-12a3 3 0 0 1 6 0v9l1-.4a3 3 0 0 1 4 1.6l.4-.2a3 3 0 0 1 4 1.6 3 3 0 0 1 4 2.2l1 7c.6 5-2 10-7 11h-6c-3 0-5-1-7-4l-6-8a2.6 2.6 0 0 1 4-3.4z" fill="#fff" stroke="#161614" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+
+<!-- actions (stacked) -->
+<rect x="32" y="384" width="296" height="44" rx="22" fill="#161614"/>
+<text x="172" y="410.5" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Apply to cart</text>
+<path d="M222 406h10M228 402l4 4-4 4" fill="none" stroke="#c1ff72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="438" width="296" height="44" rx="22" fill="#fff" stroke="#161614" stroke-width="1.2"/>
+<rect x="138" y="454" width="10" height="12" rx="2" fill="none" stroke="#161614" stroke-width="1.4"/><path d="M142 454v-3h9v12h-3" fill="none" stroke="#161614" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="464.5" font-size="13" font-weight="600" fill="#161614">Copy code</text>
+<text x="180" y="510" font-size="10" fill="#8b877c" text-anchor="middle">One scratch per visitor · auto-applies at checkout</text>
+<text x="180" y="536" font-size="11" fill="#161614" text-anchor="middle" text-decoration="underline">Reveal without scratching</text>
+
+<!-- next section (cut off) -->
+<text x="16" y="604" font-size="17" font-weight="700" fill="#161614">New arrivals</text>
+<rect x="16" y="620" width="158" height="150" rx="12" fill="#d9e3d3"/><rect x="186" y="620" width="158" height="150" rx="12" fill="#e9d6cc"/>
+<rect x="80" y="652" width="30" height="44" rx="7" fill="#a3b89c"/><rect x="248" y="662" width="34" height="30" rx="8" fill="#c79e8a"/>
+</g>
+</svg>

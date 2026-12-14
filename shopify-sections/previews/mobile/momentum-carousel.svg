@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Momentum Drag Carousel mobile preview">
+<defs>
+<g id="mc-shoe"><path d="M0 34c0-8 3-13 9-15l25-10c6-2 11-1 15 3l9 8c7 4 22 6 37 8 10 1 15 5 15 11v5H0z"/><rect x="0" y="42" width="110" height="7" rx="3.5" fill="#ffffff"/><path d="M36 14l6 7M43 11l6 7M50 12l5 7" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity=".8"/></g>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.mc-track{animation:mc-sw 6s infinite}@keyframes mc-sw{0%,10%{transform:translateX(0);animation-timing-function:cubic-bezier(.1,.8,.2,1)}36%,62%{transform:translateX(-262px);animation-timing-function:cubic-bezier(.4,0,.2,1)}86%,100%{transform:translateX(0)}}.mc-prog{animation:mc-p 6s infinite}@keyframes mc-p{0%,10%{transform:translateX(0);animation-timing-function:cubic-bezier(.1,.8,.2,1)}36%,62%{transform:translateX(47px);animation-timing-function:cubic-bezier(.4,0,.2,1)}86%,100%{transform:translateX(0)}}.mc-tap{animation:mc-t 6s infinite}@keyframes mc-t{0%,6%{transform:translateX(0);opacity:0}10%{transform:translateX(0);opacity:.9}30%{transform:translateX(-120px);opacity:.9}36%,100%{transform:translateX(-120px);opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text><g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/><rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+<rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><path d="M0 86.5H360" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+<text x="16" y="118" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">NEW SEASON</text>
+<text x="16" y="146" font-family="Georgia, serif" font-size="26" fill="#161614">Just off the last</text>
+<g class="mc-track">
+<rect x="16" y="164" width="250" height="270" rx="16" fill="#e2e8dc"/><use href="#mc-shoe" transform="translate(48 270) scale(1.7)" fill="#93a988"/>
+<text x="16" y="458" font-size="14" font-weight="600" fill="#161614">Trail Runner 2</text><text x="266" y="458" font-size="14" fill="#161614" text-anchor="end">$128</text>
+<circle cx="23" cy="476" r="6" fill="#93a988" stroke="#161614"/><circle cx="40" cy="476" r="6" fill="#d4b5a5"/><circle cx="57" cy="476" r="6" fill="#161614"/>
+<rect x="278" y="164" width="250" height="270" rx="16" fill="#efe3d3"/><use href="#mc-shoe" transform="translate(310 270) scale(1.7)" fill="#d4b5a5"/>
+<text x="278" y="458" font-size="14" font-weight="600" fill="#161614">City Knit</text><text x="528" y="458" font-size="14" fill="#161614" text-anchor="end">$110</text>
+<circle cx="285" cy="476" r="6" fill="#d4b5a5" stroke="#161614"/><circle cx="302" cy="476" r="6" fill="#ddd7c9"/>
+<rect x="540" y="164" width="250" height="270" rx="16" fill="#dde4ec"/><use href="#mc-shoe" transform="translate(572 270) scale(1.7)" fill="#97a6bf"/>
+</g>
+<g class="mc-tap" opacity="0"><circle cx="230" cy="300" r="18" fill="#161614" opacity=".25"/><circle cx="230" cy="300" r="10" fill="#ffffff" stroke="#161614" stroke-width="1.5"/></g>
+<rect x="16" y="502" width="328" height="3" rx="1.5" fill="#ddd7c9"/>
+<rect class="mc-prog" x="16" y="502" width="82" height="3" rx="1.5" fill="#161614"/>
+<text x="16" y="528" font-size="11" fill="#8b877c">Swipe to browse · 1 of 8</text>
+<text x="344" y="528" font-size="11" fill="#161614" text-anchor="end" text-decoration="underline">Shop all</text>
+<path d="M0 556.5H360" stroke="#ddd7c9"/>
+<text x="16" y="594" font-family="Georgia, serif" font-size="20" fill="#161614">Made to be worn in</text>
+<rect x="16" y="610" width="300" height="8" rx="4" fill="#e8e1d2"/>
+<rect x="16" y="626" width="250" height="8" rx="4" fill="#e8e1d2"/>
+<rect x="16" y="656" width="160" height="64" rx="12" fill="#ebe6d8"/><rect x="184" y="656" width="160" height="64" rx="12" fill="#e8e1d2"/>
+</g>
+</svg>

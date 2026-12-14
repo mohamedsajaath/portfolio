@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Results Journey Timeline mobile preview">
+  <defs>
+    <filter id="rj-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#161614" flood-opacity=".08"/></filter>
+    <linearGradient id="rj-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3eadd"/><stop offset="1" stop-color="#cfdbc8"/></linearGradient>
+    <clipPath id="rj-clip"><rect x="16" y="244" width="328" height="196" rx="14"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .rj-sq { animation: rj-pulse 3s ease-in-out infinite; }
+      @keyframes rj-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="360" height="720" fill="#f5f2ea"/>
+    <text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text>
+    <g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/>
+      <rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+    <rect y="34" width="360" height="52" fill="#ffffff" opacity=".75"/>
+    <path d="M0 86.5H360" stroke="#ddd7c9"/>
+    <path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="154" y="54.5" width="52" height="11" rx="5.5" fill="#161614"/>
+    <circle cx="290" cy="59" r="5.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M294 63l4 4" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <text x="16" y="118" font-size="10" fill="#8b877c" letter-spacing="1.4">YOUR RESULTS</text>
+    <text x="16" y="146" font-family="Georgia, serif" font-size="23" fill="#161614">What to expect,</text>
+    <text x="16" y="173" font-family="Georgia, serif" font-size="23" fill="#161614">month by month</text>
+    <!-- timeline tabs -->
+    <rect x="40" y="198" width="280" height="4" rx="2" fill="#ddd7c9"/>
+    <rect x="40" y="198" width="140" height="4" rx="2" fill="#c1ff72"/>
+    <circle cx="40" cy="200" r="10" fill="#c1ff72"/>
+    <path d="M35.5 200l3 3 5.5-6" fill="none" stroke="#161614" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="180" cy="200" r="16" fill="#c1ff72" opacity=".35"/>
+    <circle cx="180" cy="200" r="10" fill="#c1ff72" stroke="#161614" stroke-width="1.5"/>
+    <circle cx="180" cy="200" r="3.5" fill="#161614"/>
+    <circle cx="320" cy="200" r="10" fill="#ffffff" stroke="#ddd7c9" stroke-width="1.5"/>
+    <g font-size="11.5" text-anchor="middle">
+      <text x="40" y="232" fill="#161614">Month 1</text>
+      <text x="180" y="232" fill="#161614" font-weight="600">Month 4</text>
+      <text x="320" y="232" fill="#8b877c">Month 9</text>
+    </g>
+    <!-- illustration -->
+    <g clip-path="url(#rj-clip)">
+      <rect x="16" y="244" width="328" height="196" fill="url(#rj-bg)"/>
+      <g transform="translate(69 210) scale(.65)">
+        <circle cx="171" cy="186" r="96" fill="#ffffff" opacity=".35"/>
+        <g fill="none" stroke="#93a988" stroke-width="2" stroke-dasharray="6 6" opacity=".7">
+          <path d="M171 268V106"/>
+          <path d="M171 140c-30-6-54-26-58-50 30 2 52 22 58 50z"/>
+          <path d="M171 124c26-10 48-34 48-58-28 6-46 28-48 58z"/>
+        </g>
+        <path d="M171 270V172" stroke="#7d9474" stroke-width="5" stroke-linecap="round"/>
+        <path d="M171 214c-34-4-58-24-62-50 32 0 56 20 62 50z" fill="#93a988"/>
+        <path d="M171 196c30-8 52-30 54-56-32 4-52 26-54 56z" fill="#a9bd9e"/>
+        <path d="M171 176c-12-10-18-24-16-36 12 6 18 20 16 36z" fill="#b9c9b0"/>
+        <path d="M128 268h86l-10 70h-66z" fill="#d4b5a5"/>
+        <rect x="122" y="260" width="98" height="16" rx="5" fill="#e0c4b5"/>
+        <ellipse cx="171" cy="344" rx="58" ry="6" fill="#a3b799" opacity=".5"/>
+      </g>
+    </g>
+    <rect x="28" y="256" width="70" height="24" rx="12" fill="#ffffff"/>
+    <text x="63" y="272" font-size="10.5" font-weight="600" fill="#161614" text-anchor="middle">Month 4</text>
+    <!-- stage card -->
+    <g filter="url(#rj-sh)"><rect x="16" y="456" width="328" height="180" rx="14" fill="#ffffff"/></g>
+    <text x="36" y="483" font-size="11" fill="#8b877c">Stage 2 of 3</text>
+    <text x="36" y="508" font-size="18" font-weight="600" fill="#161614">Visible change</text>
+    <text x="36" y="531" font-size="12.5" fill="#161614">New growth fills in and most</text>
+    <text x="36" y="549" font-size="12.5" fill="#161614">people see a clear difference.</text>
+    <text x="36" y="578" font-size="11" fill="#8b877c">Progress</text>
+    <rect x="36" y="590" width="28" height="28" rx="6" fill="#c1ff72"/>
+    <rect x="70" y="590" width="28" height="28" rx="6" fill="#c1ff72"/>
+    <rect class="rj-sq" x="104" y="590" width="28" height="28" rx="6" fill="#c1ff72"/>
+    <rect x="138" y="590" width="28" height="28" rx="6" fill="#f5f2ea" stroke="#ddd7c9"/>
+    <rect x="172" y="590" width="28" height="28" rx="6" fill="#f5f2ea" stroke="#ddd7c9"/>
+    <text x="324" y="609" font-size="13" font-weight="600" fill="#161614" text-anchor="end">3 / 5</text>
+    <!-- controls -->
+    <circle cx="34" cy="668" r="16" fill="#ffffff" stroke="#ddd7c9"/>
+    <rect x="29" y="662" width="3.5" height="12" rx="1" fill="#161614"/><rect x="35.5" y="662" width="3.5" height="12" rx="1" fill="#161614"/>
+    <text x="58" y="672" font-size="11" fill="#8b877c">Plays on its own · tap to pause</text>
+    <circle cx="290" cy="668" r="16" fill="#ffffff" stroke="#ddd7c9"/>
+    <circle cx="328" cy="668" r="16" fill="#161614"/>
+    <path d="M293 662l-6 6 6 6" fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M325 662l6 6-6 6" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

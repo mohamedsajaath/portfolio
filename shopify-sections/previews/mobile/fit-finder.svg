@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Size &amp; Fit Finder mobile preview">
+  <defs>
+    <filter id="ff-sh" x="-10%" y="-20%" width="120%" height="140%"><feDropShadow dx="0" dy="-6" stdDeviation="10" flood-color="#161614" flood-opacity=".18"/></filter>
+  </defs>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="360" height="720" fill="#f5f2ea"/>
+    <!-- product page behind -->
+    <rect y="34" width="360" height="52" fill="#ffffff" opacity=".75"/>
+    <path d="M0 86.5H360" stroke="#ddd7c9"/>
+    <path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="154" y="54.5" width="52" height="11" rx="5.5" fill="#161614"/>
+    <circle cx="290" cy="59" r="5.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M294 63l4 4" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <rect y="87" width="360" height="300" fill="#e8e1d2"/>
+    <g transform="translate(48 34) scale(1.2)">
+      <path d="M82 104l-30 16 10 30 14-6v100h88v-100l14 6 10-30-30-16c-6 10-14 14-38 14s-32-4-38-14z" fill="#cfc4ad"/>
+      <path d="M100 104c4 10 10 14 10 14s6-4 10-14" fill="none" stroke="#b8ab90" stroke-width="2"/>
+      <g fill="#b8ab90"><circle cx="110" cy="140" r="2"/><circle cx="110" cy="160" r="2"/><circle cx="110" cy="180" r="2"/></g>
+    </g>
+    <!-- scrim -->
+    <rect width="360" height="720" fill="#161614" opacity=".42"/>
+    <text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text>
+    <g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/>
+      <rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+    <!-- bottom sheet -->
+    <g filter="url(#ff-sh)"><path d="M0 270a20 20 0 0 1 20-20H340a20 20 0 0 1 20 20V720H0z" fill="#ffffff"/></g>
+    <rect x="160" y="260" width="40" height="4" rx="2" fill="#ddd7c9"/>
+    <text x="20" y="298" font-family="Georgia, serif" font-size="21" fill="#161614">Find your size</text>
+    <circle cx="328" cy="291" r="15" fill="#f5f2ea"/>
+    <path d="M323 286l10 10M333 286l-10 10" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="20" y="320" font-size="11" fill="#8b877c">Step 3 of 3</text>
+    <rect x="100" y="315" width="76" height="4" rx="2" fill="#c1ff72"/>
+    <rect x="182" y="315" width="76" height="4" rx="2" fill="#c1ff72"/>
+    <rect x="264" y="315" width="76" height="4" rx="2" fill="#c1ff72"/>
+    <text x="20" y="354" font-size="12" fill="#161614">Height</text>
+    <text x="340" y="354" font-size="12" font-weight="600" fill="#161614" text-anchor="end">178 cm</text>
+    <rect x="20" y="366" width="320" height="4" rx="2" fill="#ddd7c9"/>
+    <rect x="20" y="366" width="200" height="4" rx="2" fill="#161614"/>
+    <circle cx="220" cy="368" r="10" fill="#ffffff" stroke="#161614" stroke-width="1.6"/>
+    <text x="20" y="404" font-size="12" fill="#161614">Weight</text>
+    <text x="340" y="404" font-size="12" font-weight="600" fill="#161614" text-anchor="end">72 kg</text>
+    <rect x="20" y="416" width="320" height="4" rx="2" fill="#ddd7c9"/>
+    <rect x="20" y="416" width="150" height="4" rx="2" fill="#161614"/>
+    <circle cx="170" cy="418" r="10" fill="#ffffff" stroke="#161614" stroke-width="1.6"/>
+    <text x="20" y="454" font-size="12" fill="#161614">How do you like it to fit?</text>
+    <rect x="20" y="464" width="320" height="42" rx="21" fill="#f5f2ea" stroke="#ddd7c9"/>
+    <rect x="127" y="468" width="106" height="34" rx="17" fill="#161614"/>
+    <g font-size="12" text-anchor="middle">
+      <text x="73" y="489" fill="#8b877c">Snug</text>
+      <text x="180" y="489" fill="#ffffff">Regular</text>
+      <text x="287" y="489" fill="#8b877c">Relaxed</text>
+    </g>
+    <rect x="20" y="522" width="320" height="100" rx="14" fill="#f5f2ea"/>
+    <text x="36" y="546" font-size="11" fill="#8b877c">Your best size</text>
+    <text x="36" y="602" font-family="Georgia, serif" font-size="50" fill="#161614">M</text>
+    <rect x="248" y="532" width="80" height="22" rx="11" fill="#c1ff72"/>
+    <text x="288" y="547" font-size="10" font-weight="600" fill="#161614" text-anchor="middle">Best match</text>
+    <text x="92" y="578" font-size="12" fill="#161614">Regular fit · chest 102 cm</text>
+    <text x="92" y="597" font-size="10.5" fill="#8b877c">91% of shoppers like you kept it</text>
+    <rect x="20" y="638" width="320" height="46" rx="23" fill="#161614"/>
+    <text x="180" y="665.5" font-size="13" fill="#ffffff" text-anchor="middle">Select size M</text>
+    <text x="180" y="706" font-size="10.5" fill="#8b877c" text-anchor="middle">We'll remember this on other products</text>
+  </g>
+</svg>

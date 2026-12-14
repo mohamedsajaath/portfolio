@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="How-Much-Do-I-Need Calculator mobile preview">
+<defs>
+  <linearGradient id="sc-m-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e3da"/><stop offset="1" stop-color="#e6c9bb"/></linearGradient>
+  <filter id="sc-m-sheet" x="-10%" y="-40%" width="120%" height="180%"><feDropShadow dx="0" dy="-5" stdDeviation="9" flood-color="#161614" flood-opacity=".12"/></filter>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.sc-knob{animation:sc-k 6s ease-in-out infinite}.sc-fill{transform-box:view-box;transform-origin:36px 0;animation:sc-f 6s ease-in-out infinite}@keyframes sc-k{0%,45%,100%{transform:translateX(0)}62%,74%{transform:translateX(-58px)}}@keyframes sc-f{0%,45%,100%{transform:scaleX(1)}62%,74%{transform:scaleX(.665)}}.sc-res{animation:sc-r 6s ease-in-out infinite}@keyframes sc-r{0%,45%,100%{opacity:1}62%,74%{opacity:.35}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="24" y="22" font-size="13" font-weight="600">9:41</text><rect x="284" y="18" width="3" height="5" rx="1" fill="#161614"/><rect x="289" y="16" width="3" height="7" rx="1" fill="#161614"/><rect x="294" y="14" width="3" height="9" rx="1" fill="#161614"/><rect x="299" y="12" width="3" height="11" rx="1" fill="#161614" opacity=".35"/><rect x="309.5" y="12.5" width="22" height="11" rx="3" fill="none" stroke="#161614" opacity=".5"/><rect x="312" y="15" width="15" height="6" rx="1.5" fill="#161614"/><rect x="333" y="16" width="2" height="4" rx="1" fill="#161614" opacity=".5"/>
+<rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><line x1="0" y1="86.5" x2="360" y2="86.5" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><path d="M321.5 55.5h17l-1.6 14.5h-13.8z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M326 55.5v-1.5a4 4 0 0 1 8 0v1.5" fill="none" stroke="#161614" stroke-width="1.6"/>
+
+<!-- product strip -->
+<rect x="16" y="100" width="64" height="64" rx="12" fill="url(#sc-m-bg)"/>
+<rect x="34" y="116" width="28" height="36" rx="3" fill="#f1ede5"/><ellipse cx="48" cy="116" rx="14" ry="3" fill="#cfc8ba"/><rect x="34" y="126" width="28" height="16" fill="#d4a596"/>
+<text x="92" y="126" font-family="Georgia, serif" font-size="17" fill="#161614">Chalk Matt Emulsion</text>
+<text x="92" y="146" font-size="11" fill="#8b877c">Clay Pink · from $19</text>
+
+<!-- calculator -->
+<rect x="16" y="180" width="328" height="358" rx="18" fill="#ffffff" stroke="#ddd7c9"/>
+<text x="36" y="207" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">HOW MUCH DO I NEED?</text>
+<text x="36" y="233" font-family="Georgia, serif" font-size="20" fill="#161614">Measure once, buy once</text>
+
+<text x="36" y="268" font-size="12" fill="#8b877c">Wall width</text><text x="324" y="268" font-size="13" font-weight="600" fill="#161614" text-anchor="end">6.0 m</text>
+<rect x="36" y="281" width="288" height="6" rx="3" fill="#ece7dc"/>
+<rect class="sc-fill" x="36" y="281" width="173" height="6" rx="3" fill="#161614"/>
+<circle class="sc-knob" cx="209" cy="284" r="11" fill="#ffffff" stroke="#161614" stroke-width="2"/>
+
+<text x="36" y="322" font-size="12" fill="#8b877c">Wall height</text><text x="324" y="322" font-size="13" font-weight="600" fill="#161614" text-anchor="end">2.5 m</text>
+<rect x="36" y="335" width="288" height="6" rx="3" fill="#ece7dc"/>
+<rect x="36" y="335" width="180" height="6" rx="3" fill="#161614"/>
+<circle cx="216" cy="338" r="11" fill="#ffffff" stroke="#161614" stroke-width="2"/>
+
+<text x="36" y="381" font-size="12" fill="#8b877c">Coats</text>
+<rect x="180" y="361" width="144" height="32" rx="16" fill="#f5f2ea" stroke="#ddd7c9"/>
+<rect x="228" y="363" width="48" height="28" rx="14" fill="#161614"/>
+<g font-size="12" text-anchor="middle"><text x="204" y="381.5" fill="#161614">1</text><text x="252" y="381.5" font-weight="600" fill="#ffffff">2</text><text x="300" y="381.5" fill="#161614">3</text></g>
+
+<g class="sc-res">
+  <rect x="36" y="410" width="288" height="110" rx="14" fill="#161614"/>
+  <text x="54" y="434" font-size="10" font-weight="600" letter-spacing="1.6" fill="#c1ff72">YOU NEED</text>
+  <text x="54" y="468" font-family="Georgia, serif" font-size="30" fill="#ffffff">2.8 litres</text>
+  <text x="54" y="494" font-size="10.5" fill="#a9a598">30 m² · 2 coats · 10% spare</text>
+  <rect x="54" y="502" width="86" height="4" rx="2" fill="#c1ff72"/>
+</g>
+
+<!-- picked tins -->
+<text x="16" y="566" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">BEST VALUE MIX</text>
+<rect x="16" y="578" width="160" height="48" rx="12" fill="#ffffff" stroke="#161614" stroke-width="1.5"/>
+<rect x="28" y="588" width="22" height="28" rx="3" fill="#d4a596"/>
+<text x="60" y="599" font-size="12" font-weight="600" fill="#161614">1 × 2.5 L</text><text x="60" y="615" font-size="11" fill="#8b877c">$38</text>
+<rect x="184" y="578" width="160" height="48" rx="12" fill="#ffffff" stroke="#161614" stroke-width="1.5"/>
+<rect x="198" y="594" width="16" height="20" rx="3" fill="#d4a596"/>
+<text x="226" y="599" font-size="12" font-weight="600" fill="#161614">1 × 1 L</text><text x="226" y="615" font-size="11" fill="#8b877c">$19</text>
+
+<g filter="url(#sc-m-sheet)"><path d="M0 660a16 16 0 0 1 16-16H344a16 16 0 0 1 16 16V720H0z" fill="#ffffff"/></g>
+<rect x="16" y="658" width="328" height="44" rx="22" fill="#161614"/>
+<text x="180" y="684.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Add 2 tins · $57</text>
+</g>
+</svg>

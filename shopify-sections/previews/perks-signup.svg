@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Unlock-Perks Sign-up preview">
+<defs>
+<filter id="ps-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#161614" flood-opacity=".08"/></filter>
+<g id="ps-open"><circle r="11" fill="#c1ff72"/><rect x="-4.5" y="-1" width="9" height="7" rx="1.5" fill="#161614"/><path d="M-2.5-1v-3a2.5 2.5 0 0 1 5 0" fill="none" stroke="#161614" stroke-width="1.5" transform="translate(4 -2)"/></g>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.ps-shk{animation:ps-lift 2.4s ease-in-out infinite}@keyframes ps-lift{0%,20%{transform:translate(0,2px)}55%,85%{transform:translate(3px,-1px)}100%{transform:translate(0,2px)}}.ps-pop{transform-box:fill-box;transform-origin:center;animation:ps-pop 2.4s ease-in-out infinite}@keyframes ps-pop{0%,45%{transform:scale(1)}60%{transform:scale(1.12)}75%,100%{transform:scale(1)}}}</style>
+<rect width="640" height="400" fill="#f5f2ea"/>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="34" fill="#ffffff" opacity=".7"/>
+<line x1="0" y1="34.5" x2="640" y2="34.5" stroke="#ddd7c9"/>
+<circle cx="32" cy="17" r="6" fill="#161614"/><rect x="42" y="13" width="34" height="8" rx="4" fill="#161614"/>
+<rect x="250" y="15" width="30" height="4" rx="2" fill="#ddd7c9"/><rect x="292" y="15" width="38" height="4" rx="2" fill="#ddd7c9"/><rect x="342" y="15" width="26" height="4" rx="2" fill="#ddd7c9"/>
+<circle cx="592" cy="17" r="5" fill="none" stroke="#ddd7c9" stroke-width="1.5"/><circle cx="612" cy="17" r="5" fill="none" stroke="#ddd7c9" stroke-width="1.5"/>
+
+<rect x="32" y="50" width="576" height="336" rx="14" fill="#fff" stroke="#ddd7c9" filter="url(#ps-sh)"/>
+
+<!-- left: form -->
+<text x="56" y="88" font-size="9.5" font-weight="600" fill="#8b877c" letter-spacing="2">MEMBERS CLUB</text>
+<text x="56" y="118" font-size="23" font-weight="700" fill="#161614">Join free, unlock</text>
+<text x="56" y="145" font-size="23" font-weight="700" fill="#161614">the good stuff</text>
+<text x="56" y="168" font-size="11" fill="#8b877c">Sign up and watch your perks open.</text>
+<rect x="56" y="184" width="160" height="38" rx="19" fill="#fff" stroke="#ddd7c9"/>
+<text x="74" y="207" font-size="11" fill="#161614">sam@mail.com</text>
+<rect x="222" y="184" width="80" height="38" rx="19" fill="#161614"/>
+<circle cx="242" cy="203" r="6" fill="#c1ff72"/><path d="M239.2 203l1.9 1.9 3.6-3.6" fill="none" stroke="#161614" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="254" y="207" font-size="11.5" font-weight="600" fill="#fff">Joined</text>
+<text x="56" y="244" font-size="11" font-weight="600" fill="#161614">You're in! Here's your welcome gift:</text>
+<rect x="56" y="254" width="246" height="56" rx="10" fill="#fbfaf6" stroke="#161614" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="72" y="275" font-size="9" font-weight="600" fill="#8b877c" letter-spacing="1.5">WELCOME CODE</text>
+<text x="72" y="298" font-size="19" font-weight="800" fill="#161614" letter-spacing="2">WELCOME10</text>
+<rect x="238" y="270" width="50" height="24" rx="12" fill="#c1ff72"/>
+<text x="263" y="286" font-size="10" font-weight="600" fill="#161614" text-anchor="middle">Copy</text>
+<text x="56" y="334" font-size="9.5" fill="#8b877c">Saved as a customer, tagged <tspan fill="#161614">club-member</tspan></text>
+<text x="56" y="350" font-size="9.5" fill="#8b877c">No spam. Unsubscribe anytime.</text>
+
+<!-- perk cards -->
+<!-- 1 unlocked -->
+<g transform="translate(326 70)">
+<rect width="130" height="146" rx="12" fill="#fff" stroke="#161614" stroke-width="1.2"/>
+<rect x="14" y="14" width="38" height="38" rx="10" fill="#d9e3d3"/>
+<rect x="21" y="26" width="15" height="12" rx="1.5" fill="#7f9878"/><path d="M36 29h5l4 4v5h-9z" fill="#7f9878"/><circle cx="26" cy="40" r="2.6" fill="#7f9878" stroke="#d9e3d3" stroke-width="1.2"/><circle cx="40" cy="40" r="2.6" fill="#7f9878" stroke="#d9e3d3" stroke-width="1.2"/>
+<use href="#ps-open" x="110" y="26"/>
+<text x="14" y="78" font-size="12" font-weight="700" fill="#161614">Free shipping</text>
+<text x="14" y="94" font-size="9.5" fill="#8b877c">On every order</text><text x="14" y="107" font-size="9.5" fill="#8b877c">over $50</text>
+<rect x="14" y="116" width="62" height="18" rx="9" fill="#161614"/><text x="45" y="128.5" font-size="9" font-weight="600" fill="#c1ff72" text-anchor="middle">Unlocked</text>
+</g>
+<!-- 2 unlocked -->
+<g transform="translate(464 70)">
+<rect width="130" height="146" rx="12" fill="#fff" stroke="#161614" stroke-width="1.2"/>
+<rect x="14" y="14" width="38" height="38" rx="10" fill="#e9d6cc"/>
+<path d="M22 24h12l9 9-11 11-10-10z" fill="#b5826e"/><circle cx="27" cy="29" r="2" fill="#e9d6cc"/>
+<use href="#ps-open" x="110" y="26"/>
+<text x="14" y="78" font-size="12" font-weight="700" fill="#161614">10% welcome</text>
+<text x="14" y="94" font-size="9.5" fill="#8b877c">Off your first order,</text><text x="14" y="107" font-size="9.5" fill="#8b877c">code below</text>
+<rect x="14" y="116" width="62" height="18" rx="9" fill="#161614"/><text x="45" y="128.5" font-size="9" font-weight="600" fill="#c1ff72" text-anchor="middle">Unlocked</text>
+</g>
+<!-- 3 unlocking -->
+<g transform="translate(326 224)">
+<rect width="130" height="146" rx="12" fill="#fff" stroke="#c1ff72" stroke-width="2"/>
+<rect x="14" y="14" width="38" height="38" rx="10" fill="#efe6c9"/>
+<circle cx="33" cy="33" r="10" fill="none" stroke="#b3a06a" stroke-width="2.2"/><path d="M33 27v6l4 3" fill="none" stroke="#b3a06a" stroke-width="2.2" stroke-linecap="round"/>
+<g class="ps-pop"><circle cx="110" cy="26" r="11" fill="#c1ff72"/><rect x="105.5" y="25" width="9" height="7" rx="1.5" fill="#161614"/>
+<path class="ps-shk" d="M107.5 25v-3a2.5 2.5 0 0 1 5 0v3" fill="none" stroke="#161614" stroke-width="1.5" transform="translate(2 -1)"/></g>
+<text x="14" y="78" font-size="12" font-weight="700" fill="#161614">Early access</text>
+<text x="14" y="94" font-size="9.5" fill="#8b877c">Shop new drops</text><text x="14" y="107" font-size="9.5" fill="#8b877c">24 hours early</text>
+<rect x="14" y="116" width="70" height="18" rx="9" fill="#c1ff72"/><text x="49" y="128.5" font-size="9" font-weight="600" fill="#161614" text-anchor="middle">Unlocking…</text>
+</g>
+<!-- 4 locked -->
+<g transform="translate(464 224)">
+<rect width="130" height="146" rx="12" fill="#f5f2ea" stroke="#ddd7c9"/>
+<rect x="14" y="14" width="38" height="38" rx="10" fill="#e8e1d2"/>
+<rect x="22" y="30" width="22" height="14" rx="2" fill="#cfc4ad"/><rect x="20" y="25" width="26" height="6" rx="2" fill="#bfb398"/><path d="M33 25v19" stroke="#e8e1d2" stroke-width="2.4"/><path d="M33 25c-4-6-9-4-7-1M33 25c4-6 9-4 7-1" fill="none" stroke="#bfb398" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="110" cy="26" r="11" fill="#fff" stroke="#ddd7c9"/><rect x="105.5" y="25" width="9" height="7" rx="1.5" fill="#8b877c"/><path d="M107.5 25v-3a2.5 2.5 0 0 1 5 0v3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<text x="14" y="78" font-size="12" font-weight="700" fill="#8b877c">Birthday gift</text>
+<text x="14" y="94" font-size="9.5" fill="#8b877c">A treat on us,</text><text x="14" y="107" font-size="9.5" fill="#8b877c">every year</text>
+<rect x="14" y="116" width="50" height="18" rx="9" fill="#fff" stroke="#ddd7c9"/><text x="39" y="128.5" font-size="9" fill="#8b877c" text-anchor="middle">Locked</text>
+</g>
+</g>
+</svg>

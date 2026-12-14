@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Pros &amp; Cons Verdict Card mobile preview">
+<style>@media (prefers-reduced-motion: no-preference){.vc-ring{animation:vc-d 6s cubic-bezier(.3,.7,.2,1) infinite}@keyframes vc-d{0%,62%{stroke-dashoffset:22.9}70%{stroke-dashoffset:163.4}100%{stroke-dashoffset:22.9}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="24" y="22" font-size="13" font-weight="600">9:41</text><rect x="284" y="18" width="3" height="5" rx="1" fill="#161614"/><rect x="289" y="16" width="3" height="7" rx="1" fill="#161614"/><rect x="294" y="14" width="3" height="9" rx="1" fill="#161614"/><rect x="299" y="12" width="3" height="11" rx="1" fill="#161614" opacity=".35"/><rect x="309.5" y="12.5" width="22" height="11" rx="3" fill="none" stroke="#161614" opacity=".5"/><rect x="312" y="15" width="15" height="6" rx="1.5" fill="#161614"/><rect x="333" y="16" width="2" height="4" rx="1" fill="#161614" opacity=".5"/>
+<rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><line x1="0" y1="86.5" x2="360" y2="86.5" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><path d="M321.5 55.5h17l-1.6 14.5h-13.8z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M326 55.5v-1.5a4 4 0 0 1 8 0v1.5" fill="none" stroke="#161614" stroke-width="1.6"/>
+
+<rect x="16" y="100" width="328" height="604" rx="18" fill="#ffffff" stroke="#ddd7c9"/>
+<text x="36" y="128" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">OUR HONEST TAKE</text>
+<text x="36" y="156" font-family="Georgia, serif" font-size="21" fill="#161614">Aero Trail Runner,</text>
+<text x="36" y="182" font-family="Georgia, serif" font-size="21" fill="#161614">after 300 km</text>
+<circle cx="292" cy="154" r="26" fill="none" stroke="#ece7dc" stroke-width="6"/>
+<circle class="vc-ring" cx="292" cy="154" r="26" fill="none" stroke="#161614" stroke-width="6" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="22.9" transform="rotate(-90 292 154)"/>
+<text x="292" y="160" font-size="16" font-weight="700" fill="#161614" text-anchor="middle">8.6</text>
+<text x="292" y="195" font-size="9.5" fill="#8b877c" text-anchor="middle">out of 10</text>
+<circle cx="43" cy="206" r="7" fill="#d4b5a5"/>
+<text x="56" y="210" font-size="10.5" fill="#8b877c">Maya R. · Updated 2 Dec 2026</text>
+<path d="M36 226.5H324" stroke="#ddd7c9"/>
+
+<rect x="36" y="240" width="288" height="50" rx="12" fill="#eef3ea"/>
+<circle cx="58" cy="265" r="10" fill="#a9bd9e"/><path d="M53.5 265l3 3 5.5-6" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="260" font-size="9.5" font-weight="600" letter-spacing="1" fill="#6f8566">GREAT FOR</text>
+<text x="78" y="278" font-size="12" fill="#161614">Long easy runs and wet trails</text>
+<rect x="36" y="298" width="288" height="50" rx="12" fill="#f8ece2"/>
+<circle cx="58" cy="323" r="10" fill="#e8964a"/><path d="M54 319l8 8M62 319l-8 8" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+<text x="78" y="318" font-size="9.5" font-weight="600" letter-spacing="1" fill="#b56f2f">SKIP IT IF</text>
+<text x="78" y="336" font-size="12" fill="#161614">You want a fast race-day shoe</text>
+
+<text x="36" y="380" font-size="13" font-weight="700" fill="#161614">Pros</text>
+<g font-size="12" fill="#161614">
+  <path d="M38 398h8M42 394v8" stroke="#6f8566" stroke-width="1.8" stroke-linecap="round"/><text x="56" y="402">Soft, springy foam that lasts</text>
+  <path d="M38 422h8M42 418v8" stroke="#6f8566" stroke-width="1.8" stroke-linecap="round"/><text x="56" y="426">Grippy lugs on wet rock</text>
+  <path d="M38 446h8M42 442v8" stroke="#6f8566" stroke-width="1.8" stroke-linecap="round"/><text x="56" y="450">Roomy toe box, no rubbing</text>
+</g>
+<text x="36" y="486" font-size="13" font-weight="700" fill="#161614">Cons</text>
+<g font-size="12" fill="#161614">
+  <path d="M38 504h8" stroke="#e8964a" stroke-width="1.8" stroke-linecap="round"/><text x="56" y="508">Heavier than most at 310 g</text>
+  <path d="M38 528h8" stroke="#e8964a" stroke-width="1.8" stroke-linecap="round"/><text x="56" y="532">Slow to dry after river crossings</text>
+  <path d="M38 552h8" stroke="#e8964a" stroke-width="1.8" stroke-linecap="round"/><text x="56" y="556">Laces need a double knot</text>
+</g>
+
+<path d="M16.5 580H343.5V686a18 18 0 0 1-18 18H34.5a18 18 0 0 1-18-18z" fill="#161614"/>
+<text x="36" y="608" font-size="10" font-weight="600" letter-spacing="1.6" fill="#c1ff72">VERDICT</text>
+<text x="36" y="634" font-family="Georgia, serif" font-size="16" fill="#f5f2ea">The comfiest trainer we sell for</text>
+<text x="36" y="656" font-family="Georgia, serif" font-size="16" fill="#f5f2ea">long, easy runs. Not the fastest.</text>
+<text x="36" y="684" font-size="10.5" fill="#a9a598">Free returns within 30 days</text>
+</g>
+</svg>

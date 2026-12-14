@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Gift Mode Toggle mobile preview">
+<defs>
+<filter id="gmt-m-sh" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#161614" flood-opacity=".1"/></filter>
+<path id="gmt-m-sw" d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z"/>
+<g id="gmt-m-can"><ellipse cx="22" cy="9.5" rx="2.2" ry="3.2"/><rect x="21.5" y="11" width="1" height="5"/><rect x="13" y="16" width="18" height="20" rx="4"/></g>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.gmt-card{animation:gmt-r 6s cubic-bezier(.3,.7,.2,1) infinite}@keyframes gmt-r{0%,10%{transform:translateY(32px)}34%,86%{transform:translateY(0)}100%{transform:translateY(32px)}}.gmt-flap{transform-box:fill-box;transform-origin:50% 0;animation:gmt-f 6s ease-in-out infinite}@keyframes gmt-f{0%,6%{transform:scaleY(1);opacity:1}14%{transform:scaleY(0);opacity:1}15%,90%{transform:scaleY(0);opacity:0}91%{transform:scaleY(0);opacity:1}100%{transform:scaleY(1);opacity:1}}.gmt-bow{transform-box:fill-box;transform-origin:50% 50%;animation:gmt-b 6s ease-in-out infinite}@keyframes gmt-b{0%,36%,100%{transform:rotate(0)}42%{transform:rotate(-10deg)}48%{transform:rotate(8deg)}54%{transform:rotate(0)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="24" y="22" font-size="13" font-weight="600" fill="#161614">9:41</text><rect x="284" y="18" width="3" height="5" rx="1" fill="#161614"/><rect x="289" y="16" width="3" height="7" rx="1" fill="#161614"/><rect x="294" y="14" width="3" height="9" rx="1" fill="#161614"/><rect x="299" y="12" width="3" height="11" rx="1" fill="#161614" opacity=".35"/><rect x="309.5" y="12.5" width="22" height="11" rx="3" fill="none" stroke="#161614" opacity=".5"/><rect x="312" y="15" width="15" height="6" rx="1.5" fill="#161614"/><rect x="333" y="16" width="2" height="4" rx="1" fill="#161614" opacity=".5"/>
+<rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><line x1="0" y1="86.5" x2="360" y2="86.5" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><path d="M321.5 55.5h17l-1.6 14.5h-13.8z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M326 55.5v-1.5a4 4 0 0 1 8 0v1.5" fill="none" stroke="#161614" stroke-width="1.6"/>
+<!-- cart -->
+<text x="16" y="120" font-size="22" fill="#161614" font-family="Georgia, serif">Your bag</text><text x="344" y="120" font-size="12" fill="#8b877c" text-anchor="end">2 items</text>
+<rect x="16" y="136" width="48" height="48" rx="9" fill="#e8e1d2"/><use href="#gmt-m-sw" fill="#cfc4ab" transform="translate(18 138)"/>
+<text x="76" y="155" font-size="13" font-weight="600" fill="#161614">Merino Crew</text><text x="76" y="173" font-size="11" fill="#8b877c">Oat / M</text><text x="344" y="155" font-size="13" font-weight="700" fill="#161614" text-anchor="end">$84</text>
+<rect x="16" y="194" width="48" height="48" rx="9" fill="#efe6c9"/><use href="#gmt-m-can" fill="#d9c98f" transform="translate(18 196)"/>
+<text x="76" y="213" font-size="13" font-weight="600" fill="#161614">Oat Candle</text><text x="76" y="231" font-size="11" fill="#8b877c">Fig &amp; cedar</text><text x="344" y="213" font-size="13" font-weight="700" fill="#161614" text-anchor="end">$28</text>
+<!-- gift panel -->
+<g filter="url(#gmt-m-sh)"><rect x="12" y="258" width="336" height="384" rx="18" fill="#ffffff"/></g>
+<g transform="translate(28 278)"><rect x="0" y="6" width="24" height="18" rx="3" fill="#e8964a"/><rect x="-2" y="2" width="28" height="7" rx="2" fill="#d17a22"/><path d="M12 2v22" stroke="#ffffff" stroke-width="2.4"/><path d="M12 2c-3-6-10-5-8 0M12 2c3-6 10-5 8 0" fill="none" stroke="#d17a22" stroke-width="2" stroke-linecap="round"/></g>
+<text x="64" y="292" font-size="15" font-weight="700" fill="#161614">This is a gift</text>
+<text x="64" y="309" font-size="11" fill="#8b877c">Message, wrap, no prices on slip</text>
+<rect x="282" y="283" width="50" height="28" rx="14" fill="#161614"/><circle cx="318" cy="297" r="10.5" fill="#c1ff72"/>
+<!-- envelope -->
+<rect x="28" y="326" width="304" height="104" rx="14" fill="#f5f2ea"/>
+<path d="M126 376L180 340L234 376Z" fill="#e3d6b4"/>
+<rect x="126" y="376" width="108" height="46" rx="5" fill="#e3d6b4"/>
+<g class="gmt-card"><rect x="138" y="344" width="84" height="44" rx="3" fill="#ffffff" stroke="#e5dfd2"/><text x="146" y="360" font-size="9.5" fill="#161614" font-family="Georgia, serif" font-style="italic">Happy birthday,</text><text x="146" y="373" font-size="9.5" fill="#161614" font-family="Georgia, serif" font-style="italic">Sam!</text><rect x="146" y="380" width="60" height="3" rx="1.5" fill="#ddd7c9"/></g>
+<path d="M126 376L180 404L234 376V417a5 5 0 0 1-5 5H131a5 5 0 0 1-5-5Z" fill="#efe6c9"/>
+<path d="M126 420L168 404M234 420L192 404" stroke="#e3d6b4" stroke-width="1.2"/>
+<path class="gmt-flap" d="M126 376L180 406L234 376Z" fill="#e3d6b4" stroke="#d9cba6" opacity="0"/>
+<g class="gmt-bow"><path d="M180 404c-7-10-20-8-16 1 2 6 10 4 16-1zM180 404c7-10 20-8 16 1-2 6-10 4-16-1z" fill="#e8964a"/><path d="M178 406l-6 11M182 406l6 11" stroke="#e8964a" stroke-width="3.2" stroke-linecap="round"/><circle cx="180" cy="404" r="4" fill="#d17a22"/></g>
+<g fill="#c1ff72"><circle cx="72" cy="350" r="3"/><circle cx="292" cy="356" r="2.5"/><circle cx="84" cy="404" r="2"/><circle cx="280" cy="402" r="3"/></g>
+<!-- message -->
+<text x="28" y="452" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">GIFT MESSAGE</text>
+<rect x="28.75" y="460.75" width="302.5" height="64.5" rx="12" fill="#ffffff" stroke="#161614" stroke-width="1.5"/>
+<g font-size="12.5" fill="#161614"><text x="42" y="482">Happy birthday, Sam! Enjoy the slow</text><text x="42" y="500">mornings. Love, Priya</text></g>
+<rect x="168" y="489" width="1.5" height="14" fill="#161614"/>
+<text x="320" y="517" font-size="10" fill="#a9a598" text-anchor="end">54 / 200</text>
+<!-- wrap + slip -->
+<rect x="28.75" y="536.75" width="302.5" height="52.5" rx="12" fill="#f5f2ea" stroke="#161614" stroke-width="1.5"/>
+<rect x="40" y="553" width="20" height="20" rx="5.5" fill="#161614"/><path d="M44.5 563l3.5 3.5 6.5-6.5" fill="none" stroke="#c1ff72" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70" y="546" width="34" height="34" rx="8" fill="#e8e1d2"/><rect x="77" y="555" width="20" height="18" rx="3" fill="#d9c9a8"/><path d="M87 555v18M77 563h20" stroke="#e8964a" stroke-width="2"/>
+<text x="114" y="560" font-size="13" font-weight="600" fill="#161614">Linen gift wrap</text>
+<text x="114" y="576" font-size="10.5" fill="#8b877c">Reusable, tied with ribbon</text>
+<text x="320" y="560" font-size="13" font-weight="700" fill="#161614" text-anchor="end">+$6</text>
+<rect x="40" y="604" width="20" height="20" rx="5.5" fill="#161614"/><path d="M44.5 614l3.5 3.5 6.5-6.5" fill="none" stroke="#c1ff72" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="619" font-size="13" fill="#161614">Hide prices on the packing slip</text>
+<!-- checkout -->
+<rect x="16" y="658" width="328" height="48" rx="24" fill="#161614"/><text x="180" y="687" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Checkout · $118</text>
+</g>
+</svg>

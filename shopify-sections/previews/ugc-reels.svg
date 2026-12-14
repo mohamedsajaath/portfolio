@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Shoppable Video Reels preview">
+<defs>
+<filter id="ur-sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#161614" flood-opacity=".1"/></filter>
+<linearGradient id="ur-g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe6c9"/><stop offset="1" stop-color="#cdbd8e"/></linearGradient>
+<linearGradient id="ur-g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9e3d3"/><stop offset="1" stop-color="#a3b89c"/></linearGradient>
+<linearGradient id="ur-g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d6cc"/><stop offset="1" stop-color="#c79e8a"/></linearGradient>
+<linearGradient id="ur-g4" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6dde8"/><stop offset="1" stop-color="#9aa9c0"/></linearGradient>
+<linearGradient id="ur-gp" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#f1e2d9"/><stop offset="1" stop-color="#b98c79"/></linearGradient>
+<linearGradient id="ur-sc" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#161614" stop-opacity="0"/><stop offset="1" stop-color="#161614" stop-opacity=".45"/></linearGradient>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.ur-prog{transform-box:fill-box;transform-origin:left center;animation:ur-fill 4s linear infinite}@keyframes ur-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}}</style>
+<rect width="640" height="400" fill="#f5f2ea"/>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="34" fill="#ffffff" opacity=".7"/>
+<line x1="0" y1="34.5" x2="640" y2="34.5" stroke="#ddd7c9"/>
+<circle cx="32" cy="17" r="6" fill="#161614"/><rect x="42" y="13" width="34" height="8" rx="4" fill="#161614"/>
+<rect x="250" y="15" width="30" height="4" rx="2" fill="#ddd7c9"/><rect x="292" y="15" width="38" height="4" rx="2" fill="#ddd7c9"/><rect x="342" y="15" width="26" height="4" rx="2" fill="#ddd7c9"/>
+<circle cx="592" cy="17" r="5" fill="none" stroke="#ddd7c9" stroke-width="1.5"/><circle cx="612" cy="17" r="5" fill="none" stroke="#ddd7c9" stroke-width="1.5"/>
+
+<text x="28" y="72" font-size="21" font-weight="700" fill="#161614">Seen on you</text>
+<text x="28" y="90" font-size="11" fill="#8b877c">Real customers, real routines. Tap a reel to shop it.</text>
+<circle cx="390" cy="78" r="11" fill="#fff" stroke="#ddd7c9"/><path d="M392 73l-5 5 5 5" fill="none" stroke="#8b877c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="416" cy="78" r="11" fill="#161614"/><path d="M414 73l5 5-5 5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- card 1: hover preview -->
+<g transform="translate(28 104)">
+<rect width="90" height="160" rx="12" fill="url(#ur-g1)" filter="url(#ur-sh)"/>
+<circle cx="64" cy="36" r="28" fill="#fff" opacity=".35"/>
+<ellipse cx="45" cy="124" rx="28" ry="6" fill="#b3a06a" opacity=".45"/>
+<rect x="38" y="54" width="14" height="14" rx="2" fill="#a08d58"/>
+<rect x="32" y="66" width="26" height="56" rx="7" fill="#b9a66f"/>
+<rect x="36" y="84" width="18" height="16" rx="2" fill="#efe6c9" opacity=".6"/>
+<rect width="90" height="160" rx="12" fill="url(#ur-sc)"/>
+<circle cx="74" cy="16" r="9" fill="#161614" opacity=".45"/>
+<path d="M69 14h2.5l3-2.5v9l-3-2.5H69z" fill="#fff"/><path d="M77 14.5l3 3M80 14.5l-3 3" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="8" y="150" width="74" height="3" rx="1.5" fill="#fff" opacity=".4"/>
+<rect x="8" y="150" width="38" height="3" rx="1.5" fill="#c1ff72"/>
+<text x="8" y="142" font-size="9" font-weight="600" fill="#fff">Previewing</text>
+</g>
+<!-- cursor -->
+<path d="M96 196l0 20 5-5 4 9 3.5-1.5-4-9 7 0z" fill="#161614" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+
+<!-- card 2 -->
+<g transform="translate(128 104)">
+<rect width="90" height="160" rx="12" fill="url(#ur-g2)"/>
+<circle cx="22" cy="30" r="22" fill="#fff" opacity=".3"/>
+<path d="M33 72C33 52 57 52 57 72" fill="none" stroke="#7f9878" stroke-width="3.5"/>
+<rect x="22" y="70" width="46" height="50" rx="5" fill="#8fa688"/>
+<rect x="22" y="70" width="46" height="8" rx="3" fill="#7f9878"/>
+<rect width="90" height="160" rx="12" fill="url(#ur-sc)"/>
+<circle cx="45" cy="80" r="14" fill="#fff" opacity=".9"/><path d="M41 73.5v13l11-6.5z" fill="#161614"/>
+<path d="M9 140v7l6-3.5z" fill="#fff"/><text x="18" y="147" font-size="9" font-weight="600" fill="#fff">8.2k</text>
+</g>
+<!-- card 3 -->
+<g transform="translate(228 104)">
+<rect width="90" height="160" rx="12" fill="url(#ur-g3)"/>
+<circle cx="70" cy="120" r="30" fill="#fff" opacity=".22"/>
+<rect x="24" y="72" width="42" height="12" rx="4" fill="#a77d69"/>
+<rect x="26" y="82" width="38" height="34" rx="7" fill="#b8907c"/>
+<rect x="26" y="92" width="38" height="10" fill="#e9d6cc" opacity=".55"/>
+<rect width="90" height="160" rx="12" fill="url(#ur-sc)"/>
+<circle cx="45" cy="56" r="14" fill="#fff" opacity=".9"/><path d="M41 49.5v13l11-6.5z" fill="#161614"/>
+<path d="M9 140v7l6-3.5z" fill="#fff"/><text x="18" y="147" font-size="9" font-weight="600" fill="#fff">21k</text>
+</g>
+<!-- card 4 -->
+<g transform="translate(328 104)">
+<rect width="90" height="160" rx="12" fill="url(#ur-g4)"/>
+<circle cx="66" cy="34" r="24" fill="#fff" opacity=".3"/>
+<path d="M36 62c-3-6 3-9 0-15M46 62c-3-6 3-9 0-15" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<path d="M58 80h5a9 9 0 0 1 0 18h-5" fill="none" stroke="#8796ae" stroke-width="5"/>
+<rect x="24" y="70" width="36" height="44" rx="7" fill="#8796ae"/>
+<rect width="90" height="160" rx="12" fill="url(#ur-sc)"/>
+<circle cx="45" cy="80" r="14" fill="#fff" opacity=".9"/><path d="M41 73.5v13l11-6.5z" fill="#161614"/>
+<path d="M9 140v7l6-3.5z" fill="#fff"/><text x="18" y="147" font-size="9" font-weight="600" fill="#fff">5.6k</text>
+</g>
+
+<!-- product tags -->
+<g font-size="9.5">
+<g transform="translate(28 272)"><rect width="90" height="34" rx="10" fill="#fff" stroke="#ddd7c9"/><rect x="5" y="5" width="24" height="24" rx="6" fill="#efe6c9"/><rect x="13" y="9" width="8" height="16" rx="2.5" fill="#cdbd8e"/><text x="35" y="15" font-weight="600" fill="#161614">Serum</text><text x="35" y="27" font-size="9" fill="#8b877c">$32</text><circle cx="76" cy="17" r="8" fill="#161614"/><path d="M72.5 17h7M76 13.5v7" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></g>
+<g transform="translate(128 272)"><rect width="90" height="34" rx="10" fill="#fff" stroke="#ddd7c9"/><rect x="5" y="5" width="24" height="24" rx="6" fill="#d9e3d3"/><rect x="10" y="12" width="14" height="12" rx="2" fill="#a3b89c"/><text x="35" y="15" font-weight="600" fill="#161614">Tote</text><text x="35" y="27" font-size="9" fill="#8b877c">$45</text><circle cx="76" cy="17" r="8" fill="#161614"/><path d="M72.5 17h7M76 13.5v7" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></g>
+<g transform="translate(228 272)"><rect width="90" height="34" rx="10" fill="#fff" stroke="#ddd7c9"/><rect x="5" y="5" width="24" height="24" rx="6" fill="#e9d6cc"/><rect x="10" y="12" width="14" height="11" rx="3" fill="#c79e8a"/><text x="35" y="15" font-weight="600" fill="#161614">Balm</text><text x="35" y="27" font-size="9" fill="#8b877c">$18</text><circle cx="76" cy="17" r="8" fill="#161614"/><path d="M72.5 17h7M76 13.5v7" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></g>
+<g transform="translate(328 272)"><rect width="90" height="34" rx="10" fill="#fff" stroke="#ddd7c9"/><rect x="5" y="5" width="24" height="24" rx="6" fill="#d6dde8"/><rect x="10" y="10" width="12" height="15" rx="3" fill="#9aa9c0"/><text x="35" y="15" font-weight="600" fill="#161614">Mug</text><text x="35" y="27" font-size="9" fill="#8b877c">$24</text><circle cx="76" cy="17" r="8" fill="#161614"/><path d="M72.5 17h7M76 13.5v7" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></g>
+</g>
+
+<g font-size="10" fill="#8b877c">
+<rect x="28" y="326" width="122" height="22" rx="11" fill="#fff" stroke="#ddd7c9"/><circle cx="40" cy="337" r="3" fill="#c1ff72" stroke="#161614" stroke-width=".8"/><text x="48" y="340.5">Silent hover preview</text>
+<rect x="158" y="326" width="112" height="22" rx="11" fill="#fff" stroke="#ddd7c9"/><text x="170" y="340.5">Tap for full screen</text>
+<rect x="278" y="326" width="104" height="22" rx="11" fill="#fff" stroke="#ddd7c9"/><text x="290" y="340.5">Quick add to cart</text>
+</g>
+<path d="M392 150c22 0 36 10 44 24" fill="none" stroke="#8b877c" stroke-width="1.3" stroke-dasharray="3 3"/><path d="M431 170l5 5 1-7" fill="none" stroke="#8b877c" stroke-width="1.3" stroke-linecap="round"/>
+
+<!-- phone viewer -->
+<rect x="446" y="44" width="164" height="346" rx="28" fill="#161614" filter="url(#ur-sh)"/>
+<rect x="452" y="50" width="152" height="334" rx="22" fill="url(#ur-gp)"/>
+<circle cx="560" cy="150" r="46" fill="#fff" opacity=".25"/>
+<circle cx="480" cy="250" r="26" fill="#fff" opacity=".15"/>
+<ellipse cx="528" cy="262" rx="46" ry="8" fill="#9c705e" opacity=".35"/>
+<rect x="490" y="178" width="76" height="22" rx="6" fill="#a77d69"/>
+<rect x="494" y="196" width="68" height="62" rx="12" fill="#b8907c"/>
+<rect x="494" y="214" width="68" height="20" fill="#f1e2d9" opacity=".55"/>
+<rect x="452" y="50" width="152" height="334" rx="22" fill="url(#ur-sc)"/>
+<rect x="462" y="60" width="42" height="3" rx="1.5" fill="#fff"/>
+<rect x="508" y="60" width="42" height="3" rx="1.5" fill="#fff" opacity=".4"/>
+<g transform="translate(508 60)"><rect class="ur-prog" width="42" height="3" rx="1.5" fill="#c1ff72" transform="scale(.6 1)"/></g>
+<rect x="554" y="60" width="42" height="3" rx="1.5" fill="#fff" opacity=".4"/>
+<circle cx="472" cy="80" r="9" fill="#fff"/><text x="472" y="83.5" font-size="9" font-weight="700" fill="#161614" text-anchor="middle">M</text>
+<text x="486" y="83.5" font-size="9.5" font-weight="600" fill="#fff">mira.k <tspan fill="#fff" opacity=".7" font-weight="400">· 2d</tspan></text>
+<path d="M584 76l8 8M592 76l-8 8" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M590 238c-4-4-10 0-6 5l6 6 6-6c4-5-2-9-6-5z" fill="#fff"/>
+<text x="590" y="262" font-size="9" fill="#fff" text-anchor="middle">2.1k</text>
+<path d="M522 286l6-5 6 5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<rect x="460" y="296" width="136" height="76" rx="12" fill="#fff"/>
+<rect x="467" y="303" width="28" height="28" rx="7" fill="#e9d6cc"/><rect x="473" y="311" width="16" height="4" rx="1.5" fill="#a77d69"/><rect x="473" y="314" width="16" height="11" rx="3" fill="#c79e8a"/>
+<text x="502" y="315" font-size="10.5" font-weight="600" fill="#161614">Rose Balm</text>
+<text x="502" y="328" font-size="9.5" fill="#8b877c">Tagged in this reel</text>
+<rect x="467" y="339" width="122" height="25" rx="12.5" fill="#161614"/>
+<text x="528" y="355.5" font-size="10" font-weight="600" fill="#fff" text-anchor="middle">Add to cart · $18</text>
+</g>
+</svg>

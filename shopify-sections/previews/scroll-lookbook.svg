@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Scroll Lookbook preview">
+  <defs>
+    <filter id="sl-sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#161614" flood-opacity=".10"/></filter>
+    <linearGradient id="sl-photo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e0d7"/><stop offset="1" stop-color="#dcc1b2"/></linearGradient>
+    <linearGradient id="sl-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5f2ea"/><stop offset="1" stop-color="#f5f2ea" stop-opacity="0"/></linearGradient>
+    <linearGradient id="sl-bot" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f5f2ea"/><stop offset="1" stop-color="#f5f2ea" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .sl-bob { animation: sl-bob 2.4s ease-in-out infinite; }
+      @keyframes sl-bob { 0%, 100% { transform: translateY(0); opacity: .5; } 50% { transform: translateY(5px); opacity: 1; } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="640" height="400" fill="#f5f2ea"/>
+
+    <!-- product list (scrolling) -->
+    <!-- card A partial -->
+    <g opacity=".45">
+      <rect x="352" y="30" width="236" height="72" rx="12" fill="#ffffff" stroke="#ddd7c9"/>
+      <rect x="362" y="40" width="52" height="52" rx="8" fill="#d6dde8"/>
+      <text x="426" y="62" font-size="12" font-weight="600" fill="#161614">Knit Beanie</text>
+      <text x="426" y="78" font-size="11" fill="#8b877c">$32</text>
+    </g>
+    <!-- card B -->
+    <g opacity=".55">
+      <rect x="352" y="112" width="236" height="72" rx="12" fill="#ffffff" stroke="#ddd7c9"/>
+      <rect x="362" y="122" width="52" height="52" rx="8" fill="#efe6c9"/>
+      <path d="M378 134h20l4 30h-28z" fill="#d9cb9c"/>
+      <text x="426" y="144" font-size="12" font-weight="600" fill="#161614">Ribbed Turtleneck</text>
+      <text x="426" y="160" font-size="11" fill="#8b877c">$68</text>
+      <circle cx="568" cy="148" r="11" fill="#ffffff" stroke="#ddd7c9"/>
+      <path d="M568 143v10M563 148h10" stroke="#161614" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <!-- active card C -->
+    <g filter="url(#sl-sh)"><rect x="344" y="196" width="252" height="84" rx="14" fill="#ffffff"/></g>
+    <rect x="344" y="214" width="4" height="48" rx="2" fill="#c1ff72"/>
+    <rect x="358" y="206" width="64" height="64" rx="10" fill="#e9d6cc"/>
+    <path d="M382 216l-10 6-2 40h40l-2-40-10-6-8 12z" fill="#d4b5a5"/>
+    <path d="M382 216l8 12 8-12" fill="none" stroke="#bf9a88" stroke-width="1.5"/>
+    <text x="434" y="222" font-size="9" fill="#8b877c" letter-spacing="1">IN THIS LOOK</text>
+    <text x="434" y="238" font-size="13" font-weight="600" fill="#161614">Wool Overcoat</text>
+    <text x="434" y="255" font-size="11.5" fill="#161614">$189</text>
+    <rect x="510" y="244" width="74" height="24" rx="12" fill="#161614"/>
+    <text x="547" y="259.5" font-size="10" fill="#ffffff" text-anchor="middle">Quick add</text>
+    <!-- card D -->
+    <g opacity=".55">
+      <rect x="352" y="292" width="236" height="72" rx="12" fill="#ffffff" stroke="#ddd7c9"/>
+      <rect x="362" y="302" width="52" height="52" rx="8" fill="#d9e3d3"/>
+      <path d="M376 312h24v34h-10l-2-18-2 18h-10z" fill="#b9c9b0"/>
+      <text x="426" y="324" font-size="12" font-weight="600" fill="#161614">Wide-leg Trousers</text>
+      <text x="426" y="340" font-size="11" fill="#8b877c">$94</text>
+      <circle cx="568" cy="328" r="11" fill="#ffffff" stroke="#ddd7c9"/>
+      <path d="M568 323v10M563 328h10" stroke="#161614" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <!-- card E partial -->
+    <g opacity=".45">
+      <rect x="352" y="374" width="236" height="72" rx="12" fill="#ffffff" stroke="#ddd7c9"/>
+      <rect x="362" y="384" width="52" height="52" rx="8" fill="#e8e1d2"/>
+    </g>
+    <!-- fades -->
+    <rect x="340" y="36" width="270" height="64" fill="url(#sl-top)"/>
+    <rect x="340" y="344" width="270" height="56" fill="url(#sl-bot)"/>
+
+    <!-- scroll progress -->
+    <rect x="616" y="80" width="3" height="280" rx="1.5" fill="#ddd7c9"/>
+    <rect x="616" y="186" width="3" height="70" rx="1.5" fill="#161614"/>
+    <g class="sl-bob"><path d="M612 370l5.5 5 5.5-5" fill="none" stroke="#161614" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+    <!-- sticky photo -->
+    <g filter="url(#sl-sh)"><rect x="40" y="52" width="282" height="336" rx="14" fill="url(#sl-photo)"/></g>
+    <path d="M40 304H322V374a14 14 0 0 1-14 14H54a14 14 0 0 1-14-14z" fill="#d4b5a5" opacity=".35"/>
+    <!-- hanger + coat -->
+    <path d="M181 90a7 7 0 1 1 7 7v8" fill="none" stroke="#8b6f60" stroke-width="2" stroke-linecap="round"/>
+    <path d="M188 105l-44 20h88z" fill="none" stroke="#8b6f60" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M166 118l-34 14-12 120 22 2 6-80 2 156h80l2-156 6 80 22-2-12-120-34-14-22 34z" fill="#c49c87"/>
+    <path d="M166 118l22 34 22-34" fill="none" stroke="#a9806c" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M188 152v174" stroke="#a9806c" stroke-width="1.5"/>
+    <g fill="#8b6f60"><circle cx="196" cy="186" r="3"/><circle cx="196" cy="222" r="3"/><circle cx="196" cy="258" r="3"/></g>
+    <rect x="152" y="230" width="22" height="4" rx="2" fill="#a9806c"/>
+    <!-- dot indicating the active product on the photo -->
+    <circle cx="214" cy="200" r="7" fill="#c1ff72" stroke="#161614" stroke-width="1.5"/>
+    <circle cx="214" cy="200" r="2.5" fill="#161614"/>
+
+    <rect x="56" y="68" width="92" height="22" rx="11" fill="#ffffff"/>
+    <text x="102" y="82.5" font-size="10" font-weight="600" fill="#161614" text-anchor="middle">Look 02 / 04</text>
+    <text x="56" y="352" font-family="Georgia, serif" font-size="20" fill="#161614">Autumn layers</text>
+    <text x="56" y="370" font-size="10.5" fill="#6f6a5f">4 pieces · scroll to shop</text>
+    <!-- look dots -->
+    <g fill="#ffffff" opacity=".85"><circle cx="304" cy="186" r="3"/><circle cx="304" cy="226" r="3"/><circle cx="304" cy="240" r="3"/></g>
+    <rect x="301" y="194" width="6" height="22" rx="3" fill="#161614"/>
+
+    <!-- header -->
+    <rect width="640" height="36" fill="#ffffff" opacity=".9"/>
+    <path d="M0 36.5H640" stroke="#ddd7c9"/>
+    <rect x="24" y="13" width="46" height="10" rx="5" fill="#161614"/>
+    <g fill="#8b877c" font-size="10"><text x="250" y="22">Shop</text><text x="288" y="22">New in</text><text x="336" y="22">Journal</text></g>
+    <rect x="594" y="14" width="12" height="11" rx="2" fill="none" stroke="#161614" stroke-width="1.3"/>
+    <path d="M597 14v-2a3 3 0 0 1 6 0v2" fill="none" stroke="#161614" stroke-width="1.3"/>
+  </g>
+</svg>

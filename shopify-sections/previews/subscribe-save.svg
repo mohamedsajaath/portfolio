@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Subscribe &amp; Save Toggle preview">
+<defs><linearGradient id="ss-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe7d8"/><stop offset="1" stop-color="#e0d3bd"/></linearGradient><filter id="ss-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#161614" flood-opacity=".08"/></filter></defs>
+<style>@media (prefers-reduced-motion: no-preference){.ss-pill{animation:ss-move 7s cubic-bezier(.5,0,.2,1) infinite}@keyframes ss-move{0%,18%{transform:translateX(-86px)}28%,58%{transform:translateX(0)}68%,88%{transform:translateX(86px)}98%,100%{transform:translateX(-86px)}}.ss-badge{transform-box:fill-box;transform-origin:50% 50%;animation:ss-pop 7s ease-in-out infinite}@keyframes ss-pop{0%,24%,36%,100%{transform:scale(1)}30%{transform:scale(1.12)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<rect x="32" y="52" width="260" height="320" rx="14" fill="url(#ss-bg)"/>
+<ellipse cx="162" cy="334" rx="78" ry="8" fill="#161614" opacity=".08"/>
+<path d="M110 142H214L222 332H102Z" fill="#b89f7e"/>
+<path d="M106 118H218L214 142H110Z" fill="#9c8364"/>
+<path d="M118 118L124 106H200L206 118Z" fill="#b89f7e"/>
+<rect x="124" y="196" width="76" height="84" rx="6" fill="#f5f2ea"/>
+<circle cx="162" cy="222" r="11" fill="none" stroke="#9c8364" stroke-width="1.5"/>
+<path d="M162 213c-4 6-4 12 0 18" fill="none" stroke="#9c8364" stroke-width="1.4"/>
+<text x="162" y="252" font-size="8" font-weight="700" fill="#161614" text-anchor="middle" letter-spacing="1.4">HOUSE</text>
+<text x="162" y="264" font-size="7" fill="#8b877c" text-anchor="middle" letter-spacing="1">BLEND · 340G</text>
+<g fill="#7c6449"><ellipse cx="72" cy="330" rx="7" ry="5" transform="rotate(-20 72 330)"/><ellipse cx="248" cy="322" rx="7" ry="5" transform="rotate(25 248 322)"/><ellipse cx="236" cy="340" rx="7" ry="5" transform="rotate(-35 236 340)"/></g>
+<g stroke="#b89f7e" stroke-width="1.2" fill="none"><path d="M67 328q5 2 10 4"/><path d="M243 320q5 4 10 4"/><path d="M231 342q5-3 10-5"/></g>
+<rect x="48" y="66" width="74" height="22" rx="11" fill="#161614"/><text x="85" y="81" font-size="10" font-weight="600" fill="#c1ff72" text-anchor="middle">Subscribe</text>
+<text x="320" y="64" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6">HEARTH ROASTERS</text>
+<text x="320" y="90" font-size="22" fill="#161614" font-family="Georgia, serif">House Blend Coffee</text>
+<text x="320" y="108" font-size="10.5" fill="#8b877c">340g · whole bean or ground · roasted to order</text>
+<rect x="320" y="120" width="288" height="40" rx="10" fill="#ffffff" stroke="#ddd7c9"/>
+<circle cx="338" cy="140" r="6.5" fill="#ffffff" stroke="#b9b4a6" stroke-width="1.4"/>
+<text x="354" y="144" font-size="12" fill="#161614">One-time purchase</text>
+<text x="592" y="144" font-size="12" fill="#161614" text-anchor="end">$18.00</text>
+<rect x="320" y="168" width="288" height="158" rx="10" fill="#ffffff" stroke="#161614" stroke-width="1.5" filter="url(#ss-sh)"/>
+<circle cx="338" cy="190" r="6.5" fill="#ffffff" stroke="#161614" stroke-width="1.4"/><circle cx="338" cy="190" r="3.5" fill="#161614"/>
+<text x="354" y="194" font-size="12" fill="#161614" font-weight="700">Subscribe &amp; save</text>
+<g class="ss-badge"><rect x="468" y="182" width="56" height="18" rx="9" fill="#161614"/><text x="496" y="194.5" font-size="9.5" font-weight="700" fill="#c1ff72" text-anchor="middle">Save 15%</text></g>
+<text x="592" y="194" font-size="12" fill="#161614" font-weight="700" text-anchor="end">$15.30</text>
+<text x="592" y="208" font-size="9.5" fill="#a9a598" text-anchor="end" text-decoration="line-through">$18.00</text>
+<text x="336" y="224" font-size="10" fill="#8b877c">Deliver every</text>
+<rect x="336" y="232" width="80" height="26" rx="13" fill="#f5f2ea" stroke="#ddd7c9"/><rect x="422" y="232" width="80" height="26" rx="13" fill="#f5f2ea" stroke="#ddd7c9"/><rect x="508" y="232" width="80" height="26" rx="13" fill="#f5f2ea" stroke="#ddd7c9"/>
+<rect class="ss-pill" x="422" y="232" width="80" height="26" rx="13" fill="#c1ff72" stroke="#161614"/>
+<g font-size="11" fill="#161614" text-anchor="middle"><text x="376" y="249">2 weeks</text><text x="462" y="249" font-weight="600">4 weeks</text><text x="548" y="249">6 weeks</text></g>
+<g fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M337 274l3 3 5-6"/><path d="M337 292l3 3 5-6"/><path d="M337 310l3 3 5-6"/></g>
+<g font-size="10.5" fill="#161614"><text x="352" y="278">Skip, pause or cancel any time</text><text x="352" y="296">Free shipping on every delivery</text><text x="352" y="314">You save <tspan font-weight="700">$2.70</tspan> on every bag</text></g>
+<rect x="320" y="336" width="288" height="38" rx="19" fill="#161614"/>
+<text x="464" y="359" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">Subscribe · $15.30 every 4 weeks</text>
+<text x="464" y="390" font-size="9.5" fill="#8b877c" text-anchor="middle">Renews automatically. Manage it from your account.</text>
+</g>
+</svg>

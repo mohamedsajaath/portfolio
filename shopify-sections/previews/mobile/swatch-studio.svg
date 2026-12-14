@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Swatch Studio mobile preview">
+  <defs>
+    <pattern id="ss-stripe" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#e8e1d2"/><rect width="6" height="2.5" fill="#8796ad"/></pattern>
+    <pattern id="ss-check" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#efe6c9"/><rect width="4" height="4" fill="#c98f72" opacity=".7"/><rect x="4" y="4" width="4" height="4" fill="#c98f72" opacity=".7"/></pattern>
+    <pattern id="ss-marl" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#d6dde8"/><circle cx="1.5" cy="1.5" r="1" fill="#8796ad"/><circle cx="4" cy="3.8" r=".8" fill="#ffffff"/></pattern>
+    <filter id="ss-sh" x="-10%" y="-40%" width="120%" height="180%"><feDropShadow dx="0" dy="-4" stdDeviation="8" flood-color="#161614" flood-opacity=".08"/></filter>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .ss-ring { transform-box: view-box; transform-origin: 72px 440px; animation: ss-pop 2.4s ease-in-out infinite; }
+      @keyframes ss-pop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="360" height="720" fill="#f5f2ea"/>
+    <text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text>
+    <g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/>
+      <rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+    <rect y="34" width="360" height="52" fill="#ffffff" opacity=".75"/>
+    <path d="M0 86.5H360" stroke="#ddd7c9"/>
+    <path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="154" y="54.5" width="52" height="11" rx="5.5" fill="#161614"/>
+    <circle cx="290" cy="59" r="5.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M294 63l4 4" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <!-- swipe gallery -->
+    <rect y="87" width="360" height="245" fill="#d9e3d3"/>
+    <g transform="translate(30 32) scale(.85)">
+      <path d="M128 106l-40 20 14 44 18-8v120h112v-120l18 8 14-44-40-20c-8 12-20 18-48 18s-40-6-48-18z" fill="#a9bd9e"/>
+      <path d="M128 106c8 14 26 20 48 20s40-6 48-20" fill="none" stroke="#93a988" stroke-width="5"/>
+      <g stroke="#93a988" stroke-width="5"><path d="M120 278h112"/><path d="M102 168l18-8M250 168l-18-8" stroke-width="4"/></g>
+    </g>
+    <rect x="16" y="100" width="66" height="24" rx="12" fill="#ffffff"/>
+    <text x="49" y="116" font-size="10.5" fill="#161614" text-anchor="middle">Sage · M</text>
+    <g fill="#ffffff" opacity=".8"><circle cx="187" cy="316" r="3"/><circle cx="199" cy="316" r="3"/><circle cx="211" cy="316" r="3"/></g>
+    <rect x="152" y="313" width="26" height="6" rx="3" fill="#161614"/>
+    <!-- product info -->
+    <text x="16" y="364" font-family="Georgia, serif" font-size="23" fill="#161614">Merino Crew</text>
+    <text x="344" y="364" font-size="16" fill="#161614" text-anchor="end">$88</text>
+    <text x="16" y="384" font-size="11" fill="#8b877c">Free shipping at $75</text>
+    <text x="16" y="414" font-size="12" fill="#8b877c">Colour: <tspan fill="#161614" font-weight="600">Sage</tspan></text>
+    <circle cx="32" cy="440" r="15" fill="#e3d6bd"/>
+    <circle class="ss-ring" cx="72" cy="440" r="20" fill="none" stroke="#161614" stroke-width="1.6"/>
+    <circle cx="72" cy="440" r="15" fill="#a9bd9e"/>
+    <circle cx="112" cy="440" r="15" fill="#c98f72"/>
+    <circle cx="152" cy="440" r="15" fill="#8796ad"/>
+    <circle cx="192" cy="440" r="15" fill="#e6d58f" opacity=".55"/>
+    <path d="M181 451l22-22" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="232" cy="440" r="15" fill="#2d2c28"/>
+    <text x="16" y="490" font-size="12" fill="#8b877c">Knit: <tspan fill="#161614" font-weight="600">Plain</tspan></text>
+    <rect x="16" y="500" width="44" height="44" rx="10" fill="#d9e3d3" stroke="#161614" stroke-width="1.6"/>
+    <rect x="21" y="505" width="34" height="34" rx="7" fill="#a9bd9e"/>
+    <rect x="68" y="500" width="44" height="44" rx="10" fill="url(#ss-stripe)" stroke="#ddd7c9"/>
+    <rect x="120" y="500" width="44" height="44" rx="10" fill="url(#ss-check)" stroke="#ddd7c9"/>
+    <rect x="172" y="500" width="44" height="44" rx="10" fill="url(#ss-marl)" stroke="#ddd7c9"/>
+    <text x="16" y="572" font-size="12" fill="#8b877c">Size</text>
+    <text x="344" y="572" font-size="11.5" fill="#161614" text-anchor="end" text-decoration="underline">Size guide</text>
+    <g font-size="12" text-anchor="middle" fill="#161614">
+      <rect x="16" y="582" width="58" height="42" rx="21" fill="#ffffff" stroke="#ddd7c9"/><text x="45" y="607">XS</text>
+      <rect x="82" y="582" width="58" height="42" rx="21" fill="#ffffff" stroke="#ddd7c9"/><text x="111" y="607">S</text>
+      <rect x="148" y="582" width="58" height="42" rx="21" fill="#161614"/><text x="177" y="607" fill="#ffffff">M</text>
+      <rect x="214" y="582" width="58" height="42" rx="21" fill="#ffffff" stroke="#ddd7c9"/><text x="243" y="607">L</text>
+      <rect x="280" y="582" width="64" height="42" rx="21" fill="#f5f2ea" stroke="#ddd7c9" stroke-dasharray="3 3"/>
+      <text x="312" y="607" fill="#8b877c">XL</text>
+    </g>
+    <path d="M300 603h24" stroke="#8b877c" stroke-width="1.2"/>
+    <text x="16" y="644" font-size="11" fill="#8b877c">XL is sold out · <tspan fill="#161614" text-decoration="underline">Notify me when it's back</tspan></text>
+    <!-- sticky add to cart -->
+    <g filter="url(#ss-sh)"><rect y="660" width="360" height="60" fill="#ffffff"/></g>
+    <rect x="16" y="668" width="328" height="44" rx="22" fill="#161614"/>
+    <text x="180" y="694.5" font-size="13" fill="#ffffff" text-anchor="middle">Add to cart · $88</text>
+  </g>
+</svg>

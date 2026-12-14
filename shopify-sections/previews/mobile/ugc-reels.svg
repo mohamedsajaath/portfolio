@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Shoppable Video Reels mobile preview">
+<defs>
+<filter id="ur-sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#161614" flood-opacity=".1"/></filter>
+<linearGradient id="ur-g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe6c9"/><stop offset="1" stop-color="#cdbd8e"/></linearGradient>
+<linearGradient id="ur-g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9e3d3"/><stop offset="1" stop-color="#a3b89c"/></linearGradient>
+<linearGradient id="ur-g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d6cc"/><stop offset="1" stop-color="#c79e8a"/></linearGradient>
+<linearGradient id="ur-sc" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#161614" stop-opacity="0"/><stop offset="1" stop-color="#161614" stop-opacity=".5"/></linearGradient>
+<g id="ur-plus"><circle r="13" fill="#161614"/><path d="M-5 0h10M0-5v10" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></g>
+<g id="ur-play"><circle r="21" fill="#fff" opacity=".9"/><path d="M-6-9.5v19l16-9.5z" fill="#161614"/></g>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.ur-prog{transform-box:view-box;transform-origin:32px 400px;animation:ur-fill 4s linear infinite}@keyframes ur-fill{0%{transform:scaleX(0);opacity:1}90%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="26" y="22" font-size="13" font-weight="600" fill="#161614">9:41</text>
+<g fill="#161614"><rect x="284" y="16" width="3" height="6" rx="1"/><rect x="289" y="14" width="3" height="8" rx="1"/><rect x="294" y="12" width="3" height="10" rx="1"/><rect x="299" y="10" width="3" height="12" rx="1" opacity=".3"/><rect x="312" y="10" width="22" height="12" rx="3.5" fill="none" stroke="#161614" stroke-opacity=".4"/><rect x="314" y="12" width="15" height="8" rx="2"/><rect x="335.5" y="14" width="2" height="4" rx="1" opacity=".4"/></g>
+<rect y="34" width="360" height="52" fill="#fff"/><line x1="0" y1="85.5" x2="360" y2="85.5" stroke="#ddd7c9"/>
+<path d="M20 53h18M20 60h18M20 67h12" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="161" cy="60" r="6" fill="#161614"/><rect x="171" y="56" width="34" height="8" rx="4" fill="#161614"/>
+<circle cx="300" cy="59" r="6" fill="none" stroke="#161614" stroke-width="1.6"/><path d="M304.5 63.5l4 4" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M326 54h16l-1.5 15h-13z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M330 54a4 4 0 0 1 8 0" fill="none" stroke="#161614" stroke-width="1.6"/>
+
+<text x="20" y="122" font-size="22" font-weight="700" fill="#161614">Seen on you</text>
+<text x="20" y="142" font-size="12" fill="#8b877c">Real customers, real routines. Tap to shop.</text>
+
+<!-- card 1: autoplay muted in view -->
+<g transform="translate(20 156)">
+<g transform="scale(1.6222)">
+<rect width="90" height="160" rx="7.4" fill="url(#ur-g1)" filter="url(#ur-sh)"/>
+<circle cx="64" cy="36" r="28" fill="#fff" opacity=".35"/>
+<ellipse cx="45" cy="124" rx="28" ry="6" fill="#b3a06a" opacity=".45"/>
+<rect x="38" y="54" width="14" height="14" rx="2" fill="#a08d58"/>
+<rect x="32" y="66" width="26" height="56" rx="7" fill="#b9a66f"/>
+<rect x="36" y="84" width="18" height="16" rx="2" fill="#efe6c9" opacity=".6"/>
+<rect width="90" height="160" rx="7.4" fill="url(#ur-sc)"/>
+</g>
+<circle cx="126" cy="20" r="12" fill="#161614" opacity=".45"/>
+<path d="M120 17.5h2.5l3-2.5v9l-3-2.5H120z" fill="#fff"/><path d="M128 17.5l3 3M131 17.5l-3 3" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="12" y="234" font-size="10" font-weight="600" fill="#fff">Playing · muted</text>
+</g>
+<rect x="32" y="400" width="122" height="3" rx="1.5" fill="#fff" opacity=".4"/>
+<rect class="ur-prog" x="32" y="400" width="122" height="3" rx="1.5" fill="#c1ff72" transform="matrix(.5 0 0 1 16 0)"/>
+
+<!-- card 2 -->
+<g transform="translate(176 156)">
+<g transform="scale(1.6222)">
+<rect width="90" height="160" rx="7.4" fill="url(#ur-g2)"/>
+<circle cx="22" cy="30" r="22" fill="#fff" opacity=".3"/>
+<path d="M33 72C33 52 57 52 57 72" fill="none" stroke="#7f9878" stroke-width="3.5"/>
+<rect x="22" y="70" width="46" height="50" rx="5" fill="#8fa688"/>
+<rect x="22" y="70" width="46" height="8" rx="3" fill="#7f9878"/>
+<rect width="90" height="160" rx="7.4" fill="url(#ur-sc)"/>
+</g>
+<use href="#ur-play" x="73" y="58"/>
+<path d="M12 227v10l8-5z" fill="#fff"/><text x="24" y="236" font-size="11" font-weight="600" fill="#fff">8.2k</text>
+</g>
+
+<!-- card 3 (peek) -->
+<g transform="translate(332 156)">
+<g transform="scale(1.6222)">
+<rect width="90" height="160" rx="7.4" fill="url(#ur-g3)"/>
+<rect x="24" y="72" width="42" height="12" rx="4" fill="#a77d69"/>
+<rect x="26" y="82" width="38" height="34" rx="7" fill="#b8907c"/>
+<rect width="90" height="160" rx="7.4" fill="url(#ur-sc)"/>
+</g>
+</g>
+
+<!-- product tags -->
+<g transform="translate(20 426)">
+<rect width="146" height="46" rx="12" fill="#fff" stroke="#ddd7c9"/>
+<rect x="7" y="7" width="32" height="32" rx="8" fill="#efe6c9"/><rect x="18" y="12" width="10" height="22" rx="3" fill="#cdbd8e"/>
+<text x="47" y="21" font-size="12" font-weight="600" fill="#161614">Serum</text><text x="47" y="36" font-size="11" fill="#8b877c">$32</text>
+<use href="#ur-plus" x="123" y="23"/>
+</g>
+<g transform="translate(176 426)">
+<rect width="146" height="46" rx="12" fill="#fff" stroke="#ddd7c9"/>
+<rect x="7" y="7" width="32" height="32" rx="8" fill="#d9e3d3"/><rect x="14" y="16" width="18" height="16" rx="2" fill="#a3b89c"/><path d="M18 16a5 5 0 0 1 10 0" fill="none" stroke="#a3b89c" stroke-width="1.6"/>
+<text x="47" y="21" font-size="12" font-weight="600" fill="#161614">Tote</text><text x="47" y="36" font-size="11" fill="#8b877c">$45</text>
+<use href="#ur-plus" x="123" y="23"/>
+</g>
+<g transform="translate(332 426)">
+<rect width="146" height="46" rx="12" fill="#fff" stroke="#ddd7c9"/>
+<rect x="7" y="7" width="32" height="32" rx="8" fill="#e9d6cc"/>
+</g>
+
+<!-- scroll indicator -->
+<rect x="150" y="490" width="60" height="3" rx="1.5" fill="#ddd7c9"/><rect x="150" y="490" width="22" height="3" rx="1.5" fill="#161614"/>
+
+<!-- feature chips -->
+<g font-size="11" fill="#161614">
+<rect x="20" y="510" width="168" height="30" rx="15" fill="#fff" stroke="#ddd7c9"/>
+<path d="M34 520v-4h4M46 516h4v4M50 530v4h-4M38 534h-4v-4" fill="none" stroke="#161614" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -5)"/>
+<text x="58" y="529">Tap for full screen</text>
+<rect x="196" y="510" width="144" height="30" rx="15" fill="#fff" stroke="#ddd7c9"/>
+<circle cx="211" cy="525" r="4" fill="#c1ff72" stroke="#161614" stroke-width=".8"/>
+<text x="222" y="529">Quick add to cart</text>
+</g>
+
+<!-- next section (cut off) -->
+<line x1="20" y1="568.5" x2="340" y2="568.5" stroke="#ddd7c9"/>
+<text x="20" y="602" font-size="17" font-weight="700" fill="#161614">Bestsellers</text>
+<text x="340" y="602" font-size="11" fill="#8b877c" text-anchor="end" text-decoration="underline">View all</text>
+<rect x="20" y="618" width="154" height="150" rx="12" fill="#d6dde8"/><rect x="186" y="618" width="154" height="150" rx="12" fill="#e8e1d2"/>
+<rect x="82" y="652" width="30" height="40" rx="7" fill="#9aa9c0"/><rect x="246" y="660" width="34" height="34" rx="8" fill="#cfc4ad"/>
+</g>
+</svg>

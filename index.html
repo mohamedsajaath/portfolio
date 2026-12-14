@@ -309,6 +309,11 @@
       background: rgba(20, 20, 18, .5);
     }
 
+    .nav-links a.nav-store .ico {
+      margin-right: 6px;
+      color: var(--lime);
+    }
+
     .nav-links a {
       display: block;
       padding: 8px 16px;
@@ -631,83 +636,6 @@
       background:
         linear-gradient(0deg, rgba(13, 13, 12, .92) 0%, rgba(13, 13, 12, .55) 32%, transparent 62%),
         linear-gradient(90deg, rgba(13, 13, 12, .55) 0%, transparent 55%);
-    }
-
-    /* viewfinder chrome */
-    .vf {
-      position: absolute;
-      inset: 96px var(--gutter) 28px;
-      pointer-events: none;
-      z-index: 1;
-      transition: opacity .5s var(--ease);
-    }
-
-    .vf b {
-      position: absolute;
-      width: 26px;
-      height: 26px;
-      border: 2px solid var(--ink);
-      opacity: .8;
-    }
-
-    .vf b:nth-child(1) {
-      top: 0;
-      left: 0;
-      border-right: 0;
-      border-bottom: 0;
-    }
-
-    .vf b:nth-child(2) {
-      top: 0;
-      right: 0;
-      border-left: 0;
-      border-bottom: 0;
-    }
-
-    .vf b:nth-child(3) {
-      bottom: 0;
-      left: 0;
-      border-right: 0;
-      border-top: 0;
-    }
-
-    .vf b:nth-child(4) {
-      bottom: 0;
-      right: 0;
-      border-left: 0;
-      border-top: 0;
-    }
-
-    .vf .meta {
-      position: absolute;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--ink-2);
-      font-family: var(--f-mono);
-      font-size: 11px;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-
-    .vf .tl {
-      top: 6px;
-      left: 40px;
-    }
-
-    .vf .tr {
-      top: 6px;
-      right: 40px;
-    }
-
-    .vf .bl {
-      bottom: 6px;
-      left: 40px;
-    }
-
-    .vf .br {
-      bottom: 6px;
-      right: 40px;
     }
 
     .rec-dot {
@@ -1156,7 +1084,6 @@
     }
 
     .hero.is-playing .hero-content,
-    .hero.is-playing .vf,
     .hero.is-playing .play {
       opacity: 0;
       pointer-events: none;
@@ -1431,208 +1358,364 @@
       }
     }
 
-    /* ---------- Work: store dial ---------- */
-    /* Store names sit around a dial; the one in focus shows in the round window in the middle. */
-    .dial {
-      --S: min(600px, 52vw);
-      --r: calc(var(--S) / 2 + 30px);
-      position: relative;
-      height: calc(var(--S) + 140px);
+    /* ---------- Work: featured stores showcase ---------- */
+    /* A browser window (left, sticky) shows the store picked in the list (right). On phones the list
+       becomes a swipe row of chips under the window. */
+    .showcase {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      gap: clamp(28px, 4vw, 64px);
+      align-items: start;
     }
 
-    .dial-face {
-      position: absolute;
-      left: 50%;
-      top: 50%;
-      width: var(--S);
-      height: var(--S);
-      transform: translate(-50%, -50%);
-      border-radius: 50%;
-      border: 1px solid var(--line);
-      background: radial-gradient(circle, var(--bg-2) 55%, var(--bg) 100%);
+    .sc-stage {
+      position: sticky;
+      top: 110px;
     }
 
-    .dial-ticks {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      overflow: visible;
-      pointer-events: none;
-    }
-
-    .dial-ticks line {
-      stroke: var(--line-2);
-      stroke-width: .5;
-    }
-
-    .dial-ticks line.major {
-      stroke: var(--ink-3);
-      stroke-width: .9;
-    }
-
-    .dial-ticks .ring {
-      fill: none;
-      stroke: var(--line);
-      stroke-width: .4;
-      stroke-dasharray: 1 2;
-    }
-
-    .dial-marker {
-      transform-origin: 0 0;
-      transition: transform .9s var(--ease);
-    }
-
-    .dial-marker line {
-      stroke: var(--lime);
-      stroke-width: 1.4;
-      stroke-linecap: round;
-    }
-
-    .dial-marker circle {
-      fill: var(--lime);
-    }
-
-    .dial-window {
-      position: absolute;
-      inset: 15%;
-      display: block;
-      border-radius: 50%;
+    .sc-browser {
       overflow: hidden;
-      background: var(--bg-3);
-      box-shadow: 0 0 0 1px var(--line-2), 0 0 0 12px rgba(193, 255, 114, .05), 0 40px 120px rgba(0, 0, 0, .55);
-      isolation: isolate;
+      border: 1px solid var(--line-2);
+      border-radius: 18px;
+      background: var(--bg-2);
+      box-shadow: 0 50px 100px -50px rgba(0, 0, 0, .9), 0 0 80px -30px rgba(193, 255, 114, .12);
     }
 
-    .dial-window img {
+    .sc-chrome {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      height: 44px;
+      padding: 0 14px;
+      border-bottom: 1px solid var(--line);
+      background: var(--bg-3);
+    }
+
+    .sc-chrome i {
+      flex: none;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(243, 240, 232, .18);
+    }
+
+    .sc-url {
+      flex: 1;
+      min-width: 0;
+      margin: 0 10px;
+      padding: 6px 14px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: var(--bg);
+      color: var(--ink-3);
+      font-size: 12px;
+      text-align: center;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .sc-visit {
+      display: inline-flex;
+      flex: none;
+      align-items: center;
+      gap: 6px;
+      color: var(--lime);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .sc-visit .ico {
+      width: 14px;
+      height: 14px;
+    }
+
+    .sc-visit:not([href]) {
+      visibility: hidden;
+    }
+
+    .sc-view {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .sc-view > img,
+    .sc-compare img {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: top center;
-      opacity: 0;
-      transform: scale(1.15) rotate(-6deg);
-      transition: opacity .7s var(--ease), transform 1.2s var(--ease);
+      object-position: top;
     }
 
-    .dial-window img.on {
+    .sc-view > img {
+      opacity: 0;
+      transform: scale(1.04);
+      transition: opacity .6s var(--ease), transform 1.4s var(--ease);
+    }
+
+    .sc-view > img.on {
       opacity: 1;
       transform: none;
     }
 
-    .dial-window:hover img.on {
-      transform: scale(1.05);
-    }
-
-    .dial-window::after {
-      content: "";
+    /* before/after: the before shot sits on top, cut off at --pos */
+    .sc-compare {
       position: absolute;
       inset: 0;
-      background: linear-gradient(0deg, rgba(13, 13, 12, .92) 0%, rgba(13, 13, 12, .45) 40%, transparent 62%);
+      cursor: ew-resize;
+      touch-action: pan-y;
+      user-select: none;
     }
 
-    .dial-caption {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 11%;
-      z-index: 1;
-      padding: 0 16%;
-      text-align: center;
-    }
-
-    .dial-caption .mono {
-      color: var(--lime);
-    }
-
-    .dial-caption h3 {
-      margin: 4px 0 0;
-      font-family: var(--f-display);
-      font-weight: 600;
-      font-size: clamp(24px, 2.6vw, 38px);
-      line-height: 1.05;
-      letter-spacing: -.04em;
-    }
-
-    .dial-caption .tags {
-      justify-content: center;
-      margin-top: 10px;
-    }
-
-    .dial-caption .tag {
-      background: rgba(13, 13, 12, .5);
-    }
-
-    .dial-cta {
-      display: inline-block;
-      margin-top: 14px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      border: 1px solid var(--line-2);
-      font-size: 13px;
-      font-weight: 600;
-      transition: background .3s, color .3s, border-color .3s;
-    }
-
-    .dial-window:not([href]) .dial-cta {
+    .sc-compare[hidden] {
       display: none;
     }
 
-    .dial-window:hover .dial-cta {
-      background: var(--lime);
-      border-color: var(--lime);
-      color: var(--bg);
+    .sc-compare img {
+      clip-path: inset(0 calc(100% - var(--pos)) 0 0);
     }
 
-    .dial-items {
-      list-style: none;
+    .sc-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: var(--pos);
+      width: 2px;
+      background: var(--lime);
+      transform: translateX(-1px);
+      pointer-events: none;
+    }
+
+    .sc-handle::after {
+      content: "\2039\00a0\203A";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--lime);
+      color: var(--bg);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, .35);
+    }
+
+    .sc-lbl {
+      position: absolute;
+      top: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(13, 13, 12, .78);
+      color: var(--ink);
+      font-size: 10.5px;
+      pointer-events: none;
+    }
+
+    .sc-lbl.before {
+      left: 12px;
+    }
+
+    .sc-lbl.after {
+      right: 12px;
+    }
+
+    /* kept for keyboards and screen readers; pointer dragging is handled on the whole picture */
+    .sc-range {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    .sc-compare:has(.sc-range:focus-visible) .sc-handle::after {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .sc-meta {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 22px;
+    }
+
+    .sc-meta .mono {
+      color: var(--lime);
+      font-size: 12px;
+    }
+
+    .sc-meta h3 {
+      margin: 6px 0 0;
+      font-family: var(--f-display);
+      font-weight: 700;
+      font-size: clamp(28px, 3vw, 42px);
+      letter-spacing: -.04em;
+      line-height: 1;
+    }
+
+    .sc-list {
+      position: relative;
       margin: 0;
       padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--line);
     }
 
-    /* each name sits on the circle at its angle, anchored so it grows away from the dial */
-    .dial-items li {
-      --a: calc(var(--i) * 360deg / var(--n, 12) - 90deg);
-      position: absolute;
-      left: calc(50% + cos(var(--a)) * var(--r));
-      top: calc(50% + sin(var(--a)) * var(--r));
-      transform: translate(calc(-50% + 50% * cos(var(--a))), calc(-50% + 50% * sin(var(--a))));
+    .sc-list li {
+      border-bottom: 1px solid var(--line);
     }
 
-    .dial-items button {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      padding: 6px 4px;
+    .sc-list button {
+      position: relative;
+      display: grid;
+      grid-template-columns: 30px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      padding: 13px 10px;
       border: 0;
       background: none;
+      color: var(--ink-3);
       font: inherit;
       text-align: left;
-      white-space: nowrap;
-      color: var(--ink-3);
       cursor: pointer;
-      transition: color .3s;
+      transition: padding .4s var(--ease), background .4s;
     }
 
-    .dial-items .idx {
+    .sc-list button::before {
+      content: "";
+      position: absolute;
+      top: 10px;
+      bottom: 10px;
+      left: 0;
+      width: 2px;
+      background: var(--lime);
+      transform: scaleY(0);
+      transition: transform .4s var(--ease);
+    }
+
+    .sc-list .idx {
       font-family: var(--f-mono);
       font-size: 11px;
     }
 
-    .dial-items .name {
+    .sc-list .name {
+      overflow: hidden;
+      color: var(--ink-2);
       font-family: var(--f-display);
       font-weight: 600;
       font-size: 19px;
-      letter-spacing: -.03em;
+      letter-spacing: -.02em;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      transition: color .3s;
     }
 
-    .dial-items button:hover {
+    .sc-list .what {
+      font-size: 12.5px;
+      white-space: nowrap;
+    }
+
+    .sc-list button:hover .name {
       color: var(--ink);
     }
 
-    .dial-items button.is-active {
+    .sc-list button.is-active {
+      padding-left: 20px;
+      background: linear-gradient(90deg, var(--lime-dim), transparent 75%);
+    }
+
+    .sc-list button.is-active::before {
+      transform: none;
+    }
+
+    .sc-list button.is-active .name,
+    .sc-list button.is-active .idx {
       color: var(--lime);
+    }
+
+    .sc-list button:focus-visible {
+      outline: 2px solid var(--lime);
+      outline-offset: -2px;
+    }
+
+    @media (max-width: 980px) {
+      .showcase {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+      }
+
+      .sc-stage {
+        position: static;
+      }
+
+      .sc-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 16px;
+      }
+
+      .sc-meta .tags {
+        justify-content: flex-start;
+      }
+
+      .sc-list {
+        display: flex;
+        gap: 10px;
+        margin: 0 calc(var(--gutter, 20px) * -1);
+        padding: 2px var(--gutter, 20px) 8px;
+        overflow-x: auto;
+        border-top: 0;
+        scroll-snap-type: x mandatory;
+        scroll-padding-inline: var(--gutter, 20px);
+        scrollbar-width: none;
+      }
+
+      .sc-list::-webkit-scrollbar {
+        display: none;
+      }
+
+      .sc-list li {
+        flex: none;
+        border: 0;
+        scroll-snap-align: start;
+      }
+
+      .sc-list button,
+      .sc-list button.is-active {
+        grid-template-columns: auto auto;
+        gap: 4px 8px;
+        padding: 12px 14px;
+        border: 1px solid var(--line-2);
+        border-radius: 14px;
+      }
+
+      .sc-list button.is-active {
+        border-color: rgba(193, 255, 114, .5);
+      }
+
+      .sc-list button::before {
+        display: none;
+      }
+
+      .sc-list .name {
+        font-size: 16px;
+      }
+
+      .sc-list .what {
+        grid-column: 1 / -1;
+        font-size: 11.5px;
+      }
     }
 
     .tags {
@@ -2855,6 +2938,415 @@
       margin-bottom: 16px;
     }
 
+    /* inline link in a section intro (pricing: free store audit) */
+    .intro-link {
+      color: var(--lime);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* inline link to the section library inside plan lists */
+    .lib-link {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: var(--lime);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 4px;
+      transition: color .2s;
+    }
+    .lib-link:hover { color: var(--lime); }
+    .retainer .lib-link { text-decoration-color: currentColor; }
+    .retainer .lib-link:hover { color: inherit; text-decoration-thickness: 2.5px; }
+
+    /* "More ways to work together": Section Store + Team support cards, after the plans */
+    .extras {
+      margin-top: clamp(56px, 7vw, 96px);
+    }
+
+    .extras-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 22px;
+      color: var(--ink-3);
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .extras-head::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .extras-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .extra {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        radial-gradient(420px 240px at 100% 0%, rgba(193, 255, 114, .07), transparent 70%),
+        var(--bg-2);
+      overflow: hidden;
+      isolation: isolate;
+      transition: border-color .35s var(--ease), transform .45s var(--ease);
+    }
+
+    .extra:hover {
+      border-color: rgba(193, 255, 114, .55);
+      transform: translateY(-4px);
+    }
+
+    .ex-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ex-ico {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--lime-dim);
+      color: var(--lime);
+    }
+
+    .ex-ico .ico {
+      width: 20px;
+      height: 20px;
+    }
+
+    .ex-tag {
+      color: var(--ink-2);
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .ex-go {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      margin-left: auto;
+      border: 1px solid var(--line-2);
+      border-radius: 50%;
+      transition: background .35s var(--ease), color .35s, border-color .35s, transform .45s var(--ease);
+    }
+
+    .extra:hover .ex-go {
+      background: var(--lime);
+      border-color: var(--lime);
+      color: var(--bg);
+      transform: rotate(-45deg);
+    }
+
+    .ex-title {
+      margin: 0;
+      font-family: var(--f-display);
+      font-size: clamp(26px, 2.6vw, 34px);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -.03em;
+      text-wrap: balance;
+    }
+
+    .ex-title em {
+      font-family: var(--f-serif);
+      font-weight: 400;
+      font-style: italic;
+      color: var(--lime);
+      letter-spacing: 0;
+    }
+
+    .ex-desc {
+      margin: 0;
+      max-width: 46ch;
+      color: var(--ink-2);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    /* preview strip: same height in both cards */
+    .ex-visual {
+      height: 132px;
+      margin-top: auto;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--bg);
+    }
+
+    /* wide variant: text on the left, preview on the right */
+    .extra.wide {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      align-items: stretch;
+      gap: 24px 48px;
+    }
+
+    .ex-main {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .extra.wide .ex-visual {
+      height: auto;
+      min-height: 170px;
+      margin-top: 0;
+    }
+
+    .svc-feature {
+      margin-top: clamp(28px, 4vw, 44px);
+    }
+
+    @media (max-width: 900px) {
+      .extra.wide { grid-template-columns: 1fr; }
+      .extra.wide .ex-visual { min-height: 132px; }
+    }
+
+    /* Section Store preview: mini section wireframes */
+    .ex-tiles {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      padding: 14px;
+    }
+
+    .ex-tiles i {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--bg-3);
+      transition: transform .5s var(--ease), border-color .35s;
+    }
+
+    .ex-tiles i b {
+      display: block;
+      height: 6px;
+      border-radius: 3px;
+      background: var(--line-2);
+    }
+
+    .ex-tiles i b.img {
+      flex: 1;
+      border-radius: 5px;
+      background: linear-gradient(135deg, rgba(193, 255, 114, .28), rgba(193, 255, 114, .06));
+    }
+
+    .ex-tiles i b.short { width: 55%; }
+    .ex-tiles i b.lime { width: 40%; background: var(--lime); }
+
+    .ex-tiles i.split { flex-direction: row; }
+    .ex-tiles i.split > b.img { height: auto; }
+    .ex-tiles i.split > span { flex: 1; display: flex; flex-direction: column; gap: 5px; }
+
+    /* FAQ-style tile: rows with a divider */
+    .ex-tiles i.faq b.row {
+      flex: 1;
+      height: auto;
+      min-height: 12px;
+      border-radius: 0;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(var(--line-2), var(--line-2)) left center / 62% 5px no-repeat;
+    }
+
+    .ex-tiles i.faq b.row:last-child { border-bottom: 0; }
+
+    /* Install loop: each tile starts as an empty dashed slot, then its section slides in, the border
+       flashes lime and a check pops up. Tiles run one after another (--i), so it plays as a wave.
+       The resting styles above are the "installed" state, so without animation everything just shows. */
+    .ex-tiles i,
+    .ex-tiles i > *,
+    .ex-tiles i::after {
+      animation-duration: 6.4s;
+      animation-iteration-count: infinite;
+      animation-timing-function: cubic-bezier(.2, .8, .2, 1);
+      animation-delay: calc(var(--i, 0) * .55s);
+      animation-fill-mode: both;
+    }
+
+    .ex-tiles i { animation-name: exSlot; }
+    .ex-tiles i > * { animation-name: exFill; }
+
+    .ex-tiles i::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border: 1.5px dashed var(--line-2);
+      border-radius: inherit;
+      opacity: 0;
+      animation: exDash 6.4s infinite both;
+      animation-delay: calc(var(--i, 0) * .55s);
+      pointer-events: none;
+    }
+
+    .ex-tiles i::after {
+      content: "";
+      position: absolute;
+      top: -7px;
+      right: -7px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12.5 4 4 8-9' fill='none' stroke='%230d0d0c' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 12px no-repeat;
+      box-shadow: 0 0 0 3px var(--bg);
+      transform: scale(0);
+      animation-name: exCheck;
+    }
+
+    @keyframes exSlot {
+      0%, 4% { background-color: transparent; border-color: transparent; box-shadow: none; }
+      11% { background-color: var(--bg-3); border-color: var(--lime); box-shadow: 0 0 0 3px rgba(193, 255, 114, .12), 0 10px 24px -10px rgba(193, 255, 114, .45); }
+      26%, 78% { background-color: var(--bg-3); border-color: var(--line); box-shadow: none; }
+      90%, 100% { background-color: transparent; border-color: transparent; box-shadow: none; }
+    }
+
+    @keyframes exDash {
+      0%, 4% { opacity: 1; }
+      9%, 84% { opacity: 0; }
+      92%, 100% { opacity: 1; }
+    }
+
+    @keyframes exFill {
+      0%, 4% { opacity: 0; transform: translateY(10px); }
+      12%, 78% { opacity: 1; transform: none; }
+      88%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+
+    @keyframes exCheck {
+      0%, 9% { transform: scale(0); }
+      13% { transform: scale(1.2); }
+      16%, 30% { transform: scale(1); }
+      36%, 100% { transform: scale(0); }
+    }
+
+    /* soft shimmer across the image blocks */
+    .ex-tiles i b.img { position: relative; overflow: hidden; }
+    .ex-tiles i b.img::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, .1) 50%, transparent 65%);
+      transform: translateX(-100%);
+      animation: exShine 2.6s ease-in-out infinite;
+      animation-delay: calc(var(--i, 0) * .3s);
+    }
+
+    @keyframes exShine { 60%, 100% { transform: translateX(100%); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ex-tiles i, .ex-tiles i > *, .ex-tiles i::before, .ex-tiles i::after, .ex-tiles i b.img::after { animation: none !important; }
+    }
+
+    .extra:hover .ex-tiles i:nth-child(odd) { transform: translateY(-5px); border-color: rgba(193, 255, 114, .35); }
+    .extra:hover .ex-tiles i:nth-child(even) { transform: translateY(5px); }
+
+    /* Team preview: avatars + who does what */
+    .ex-team {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 0 22px;
+    }
+
+    .ex-avatars {
+      display: flex;
+      flex: none;
+    }
+
+    .ex-avatars > * {
+      display: grid;
+      place-items: center;
+      width: 56px;
+      height: 56px;
+      margin-left: -14px;
+      border: 3px solid var(--bg);
+      border-radius: 50%;
+      background: var(--bg-3);
+      color: var(--ink-2);
+      font-family: var(--f-mono);
+      font-size: 12px;
+      transition: transform .5s var(--ease);
+    }
+
+    .ex-avatars > :first-child {
+      margin-left: 0;
+      object-fit: cover;
+      box-shadow: 0 0 0 2px var(--lime);
+    }
+
+    .extra:hover .ex-avatars > :nth-child(2) { transform: translateX(4px); }
+    .extra:hover .ex-avatars > :nth-child(3) { transform: translateX(8px); }
+    .extra:hover .ex-avatars > :nth-child(4) { transform: translateX(12px); }
+    .extra:hover .ex-avatars > :nth-child(5) { transform: translateX(16px); }
+
+    .ex-team p {
+      color: var(--ink-2);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .ex-team p b {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .ex-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .ex-facts li {
+      padding: 7px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink-2);
+      font-size: 12px;
+    }
+
+    .ex-facts li b {
+      color: var(--lime);
+      font-weight: 500;
+    }
+
+    @media (max-width: 900px) {
+      .extras-grid { grid-template-columns: 1fr; }
+      .extra { padding: 24px; border-radius: 24px; }
+    }
+
+    @media (max-width: 480px) {
+      .ex-tiles { grid-template-columns: repeat(3, 1fr); }
+      .ex-tiles i:nth-child(4) { display: none; }
+      .ex-team { gap: 14px; padding: 0 16px; }
+      .ex-avatars > * { width: 46px; height: 46px; margin-left: -12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .extra, .extra *, .extra:hover, .extra:hover * { transition: none !important; transform: none !important; }
+    }
+
     .plan {
       position: relative;
       display: flex;
@@ -2991,11 +3483,21 @@
       background: var(--lime);
       color: var(--bg);
       padding: clamp(32px, 5vw, 72px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* each tab of the card is its own two-column panel */
+    .retainer-panel {
+      position: relative;
+      z-index: 1;
       display: grid;
       grid-template-columns: 1.2fr 1fr;
       gap: 48px;
-      position: relative;
-      overflow: hidden;
+    }
+
+    .retainer-panel[hidden] {
+      display: none;
     }
 
     .retainer::after {
@@ -3188,6 +3690,128 @@
     .retainer.glowing {
       box-shadow: 0 0 0 1px rgba(193, 255, 114, .4), 0 30px 120px -20px rgba(193, 255, 114, .45);
       transition: box-shadow 1.2s var(--ease);
+    }
+
+    /* tabs across the top of the card: Shopify Theme Insurance / Monthly Dev Retainer */
+    .retainer-tabs {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 5px;
+      margin-bottom: clamp(28px, 4vw, 48px);
+      border-radius: 999px;
+      background: rgba(13, 13, 12, .1);
+    }
+
+    .retainer-tabs[hidden] {
+      display: none;
+    }
+
+    .retainer-tabs button,
+    .ins-tiers button {
+      font: inherit;
+      border: 0;
+      cursor: pointer;
+      border-radius: 999px;
+      transition: background .3s, color .3s;
+    }
+
+    .retainer-tabs button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      background: transparent;
+      color: var(--bg);
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .retainer-tabs button:hover {
+      background: rgba(13, 13, 12, .08);
+    }
+
+    .retainer-tabs button[aria-selected="true"] {
+      background: var(--bg);
+      color: var(--lime);
+    }
+
+    .retainer-tabs .tab-new {
+      padding: 3px 7px;
+      border-radius: 999px;
+      background: var(--lime);
+      color: var(--bg);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    .retainer-tabs button[aria-selected="false"] .tab-new {
+      background: var(--bg);
+      color: var(--lime);
+    }
+
+    .retainer-tabs button:focus-visible,
+    .ins-tiers button:focus-visible {
+      outline: 2px solid var(--bg);
+      outline-offset: 2px;
+    }
+
+    /* insurance tier picker: 5 or 10 quick fixes a month */
+    .ins-tiers {
+      display: inline-flex;
+      gap: 4px;
+      margin-top: 28px;
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid rgba(13, 13, 12, .22);
+    }
+
+    .ins-tiers button {
+      padding: 9px 16px;
+      background: transparent;
+      color: var(--bg);
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .ins-tiers button[aria-pressed="true"] {
+      background: var(--bg);
+      color: var(--lime);
+    }
+
+    #plan-insurance .price {
+      margin-top: 20px;
+    }
+
+    .retainer-panel .fine {
+      margin-top: 14px;
+      font-size: 14px;
+      opacity: .7;
+    }
+
+    /* small screens: the two tabs sit side by side as equal halves instead of wrapping */
+    @media (max-width: 600px) {
+      .retainer-tabs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+        border-radius: 20px;
+      }
+
+      .retainer-tabs button {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding: 10px 8px;
+        border-radius: 16px;
+        font-size: 13.5px;
+        line-height: 1.25;
+        text-align: center;
+      }
     }
 
     /* ---------- Testimonials ---------- */
@@ -4327,41 +4951,10 @@
 
     /* ---------- Responsive ---------- */
     @media (max-width: 1080px) {
-      .dial {
-        --S: min(440px, 100%);
-        height: auto;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 40px;
-      }
 
-      .dial-face {
-        position: relative;
-        left: auto;
-        top: auto;
-        height: auto;
-        aspect-ratio: 1;
-        transform: none;
-      }
 
-      .dial-items {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 0 20px;
-        width: 100%;
-      }
 
-      .dial-items li {
-        position: static;
-        transform: none;
-        border-top: 1px solid var(--line);
-      }
 
-      .dial-items button {
-        width: 100%;
-        padding: 14px 0;
-      }
 
       .nav-links {
         display: none;
@@ -4405,7 +4998,7 @@
         grid-row: auto;
       }
 
-      .retainer {
+      .retainer-panel {
         grid-template-columns: 1fr;
       }
     }
@@ -4511,20 +5104,6 @@
         padding: 120px 0 64px;
       }
 
-      .vf {
-        inset: 84px 12px 14px;
-      }
-
-      .vf .tr,
-      .vf .br {
-        display: none;
-      }
-
-      .vf .tl,
-      .vf .bl {
-        left: 34px;
-      }
-
       .poster-type {
         top: 12%;
         font-size: 30vw;
@@ -4576,25 +5155,10 @@
         border-left: 1px solid var(--line);
       }
 
-      .dial-window {
-        inset: 12%;
-      }
 
-      .dial-caption {
-        padding: 0 12%;
-      }
 
-      .dial-caption h3 {
-        font-size: 22px;
-      }
 
-      .dial-cta {
-        display: none;
-      }
 
-      .dial-items .name {
-        font-size: 17px;
-      }
 
       .tags {
         justify-content: flex-start;
@@ -4720,6 +5284,7 @@
       <symbol id="i-timer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5M18.5 6.5l1.5-1.5"/></g></symbol>
       <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.5 2.5 5 13.5h6l-1 8 8.5-11h-6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
       <symbol id="i-blocks" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M17 3.5v7M13.5 7h7"/></g></symbol>
+      <symbol id="i-store" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 4.6 4.5A1.5 1.5 0 0 1 6 3.5h12a1.5 1.5 0 0 1 1.4 1L21 9.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M4.5 12v7a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-7"/><path d="M9.5 20.5v-5h5v5"/></g></symbol>
       <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 2.8v4M16 2.8v4"/></g><circle cx="12" cy="15" r="1.6" fill="currentColor"/></symbol>
       <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
       <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 8.2a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6 1v.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="13.6" r="1" fill="currentColor"/></symbol>
@@ -4743,6 +5308,8 @@
         <li><a href="#process">Process</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#pricing">Pricing</a></li>
+        <li><a class="nav-store" href="./shopify-sections/"><svg class="ico" aria-hidden="true"><use href="#i-store"/></svg>Section Store</a></li>
+        <li><a href="./team/">Team</a></li>
         <li><a href="#contact">Contact</a></li>
         <li class="nav-pill" id="navPill" aria-hidden="true"></li>
         <li class="menu-actions">
@@ -4784,14 +5351,6 @@
           </span>
         </span>
         <span class="hero-scrim"></span>
-      </div>
-
-      <div class="vf" aria-hidden="true">
-        <b></b><b></b><b></b><b></b>
-        <span class="meta tl"><span class="rec-dot"></span>Rec</span>
-        <span class="meta tr">sajaath_intro.mp4</span>
-        <span class="meta bl" id="timecode">00:00:00:00</span>
-        <span class="meta br">4K · 25fps · <svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg> sound on</span>
       </div>
 
       <div class="wrap hero-content">
@@ -4936,63 +5495,70 @@
           </div>
         </div>
 
-        <div class="dial" id="dial">
-          <div class="dial-face">
-            <svg class="dial-ticks" viewBox="-100 -100 200 200" aria-hidden="true">
-              <circle class="ring" r="80" />
-              <g id="dialTicks"></g>
-              <!-- outer group is spun by the entrance animation; inner marker by hover -->
-              <g id="dialSweep">
-                <g class="dial-marker" id="dialMarker">
-                  <line x1="0" y1="-73" x2="0" y2="-99" />
-                  <circle cx="0" cy="-99" r="2.2" />
-                </g>
-              </g>
-            </svg>
-            <a class="dial-window" id="dialWindow" href="https://fuxlshop.com/" target="_blank" rel="noopener">
-              <img src="./assets/images/stores/dial/fuxlshop.jpg" alt="Fuxlshop storefront" class="on">
-              <img data-src="./assets/images/stores/dial/beargrillz.jpg" alt="Beargrillz storefront">
-              <img data-src="./assets/images/stores/dial/kbs.jpg" alt="KBS — Welt der Steine storefront">
-              <img data-src="./assets/images/stores/dial/scalesolutions.jpg" alt="Scale Solutions storefront">
-              <img data-src="./assets/images/stores/dial/larrys.jpg" alt="Larrys storefront">
-              <img data-src="./assets/images/stores/dial/salzkultur.jpg" alt="Salz Kultur storefront">
-              <img data-src="./assets/images/stores/dial/fingersscrossed.jpg" alt="Fingerscrossed storefront">
-              <img data-src="./assets/images/stores/dial/littlecub.jpg" alt="Littlecub storefront">
-              <img data-src="./assets/images/stores/dial/schuldner.jpg" alt="Schuldner Insolvenz Centrum storefront">
-              <img data-src="./assets/images/stores/dial/easyheizen.jpg" alt="EasyHeizen storefront">
-              <img data-src="./assets/images/stores/dial/klickandsafe.jpg" alt="Klickandsafe storefront">
-              <img data-src="./assets/images/stores/dial/laximor.jpg" alt="Laximor storefront">
-              <img data-src="./assets/images/stores/dial/staygolden.jpg" alt="Staygolden storefront">
-              <img data-src="./assets/images/stores/dial/alfreds.jpg" alt="Alfred's Apartment storefront">
-              <img data-src="./assets/images/stores/dial/scalesolutionslive.jpg" alt="Scale Solutions Live storefront">
-              <img data-src="./assets/images/stores/dial/bohle.jpg" alt="Bohle gitterrost-profi storefront">
-              <img data-src="./assets/images/stores/dial/bolzr.jpg" alt="Bolzr storefront">
-              <div class="dial-caption">
-                <span class="mono" id="dialNum">01 / 17</span>
-                <h3 id="dialName">Fuxlshop</h3>
-                <span class="tags" id="dialTags"><span class="tag">Store redesign</span><span class="tag">CRO</span></span>
-                <span class="dial-cta" id="dialCta">Visit store <svg class="ico" aria-hidden="true"><use href="#i-arrow-out"/></svg></span>
+        <!-- Featured stores: the browser window shows the store picked in the list. Hover or tap a row to switch;
+             a row with data-before gets a before/after slider. Add a store with one <li> and one <img> in the same order. -->
+        <div class="showcase" id="showcase">
+          <div class="sc-stage rv">
+            <div class="sc-browser">
+              <div class="sc-chrome">
+                <i></i><i></i><i></i>
+                <span class="sc-url mono" id="scUrl">fuxlshop.com</span>
+                <a class="sc-visit" id="scVisit" href="https://fuxlshop.com/" target="_blank" rel="noopener">Visit store <svg class="ico" aria-hidden="true"><use href="#i-arrow-out"/></svg></a>
               </div>
-            </a>
+              <div class="sc-view" id="scView">
+                <img src="./assets/images/stores/dial/fuxlshop.jpg" alt="Fuxlshop storefront" class="on" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/livdor.jpg" alt="Livdor storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/beargrillz.jpg" alt="Beargrillz storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/kbs.jpg" alt="KBS — Welt der Steine storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/scalesolutions.jpg" alt="Scale Solutions storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/larrys.jpg" alt="Larrys storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/salzkultur.jpg" alt="Salz Kultur storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/fingersscrossed.jpg" alt="Fingerscrossed storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/littlecub.jpg" alt="Littlecub storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/schuldner.jpg" alt="Schuldner Insolvenz Centrum storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/easyheizen.jpg" alt="EasyHeizen storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/klickandsafe.jpg" alt="Klickandsafe storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/laximor.jpg" alt="Laximor storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/staygolden.jpg" alt="Staygolden storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/alfreds.jpg" alt="Alfred's Apartment storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/scalesolutionslive.jpg" alt="Scale Solutions Live storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/bohle.jpg" alt="Bohle gitterrost-profi storefront" width="1100" height="620">
+                <img data-src="./assets/images/stores/dial/bolzr.jpg" alt="Bolzr storefront" width="1100" height="620">
+                <div class="sc-compare" id="scCompare" style="--pos:50%">
+                  <img src="./assets/images/stores/dial/fuxlshop-before.jpg" alt="The same store before the redesign" width="1100" height="620">
+                  <span class="sc-lbl before mono">Before</span><span class="sc-lbl after mono">After</span>
+                  <span class="sc-handle" aria-hidden="true"></span>
+                  <input class="sc-range" type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+                </div>
+              </div>
+            </div>
+            <div class="sc-meta">
+              <div>
+                <span class="mono" id="scNum">01 / 18</span>
+                <h3 id="scName">Fuxlshop</h3>
+              </div>
+              <span class="tags" id="scTags"><span class="tag">Store redesign</span><span class="tag">CRO</span></span>
+            </div>
           </div>
-          <ol class="dial-items" style="--n:17">
-          <li style="--i:0"><button type="button" data-href="https://fuxlshop.com/" class="is-active" data-name="Fuxlshop" data-tags="Store redesign|CRO"><span class="idx">01</span><span class="name">Fuxlshop</span></button></li>
-          <li style="--i:1"><button type="button" data-href="https://beargrillz.de/" data-name="Beargrillz" data-tags="Redesign|CRO|Horizon"><span class="idx">02</span><span class="name">Beargrillz</span></button></li>
-          <li style="--i:2"><button type="button" data-href="https://kbs-shop.com/" data-name="KBS — Welt der Steine" data-tags="Store build|Automation"><span class="idx">03</span><span class="name">KBS</span></button></li>
-          <li style="--i:3"><button type="button" data-href="https://scalesolutions.de/" data-name="Scale Solutions" data-tags="Relaunch|Custom sections"><span class="idx">04</span><span class="name">Scale Solutions</span></button></li>
-          <li style="--i:4"><button type="button" data-href="https://larrys0711.de/" data-name="Larrys" data-tags="Store build|Optimisation"><span class="idx">05</span><span class="name">Larrys</span></button></li>
-          <li style="--i:5"><button type="button" data-href="https://salz-kultur.de/" data-name="Salz Kultur" data-tags="Shopware to Shopify|Dawn"><span class="idx">06</span><span class="name">Salz Kultur</span></button></li>
-          <li style="--i:6"><button type="button" data-href="https://fingerscrossed.design/" data-name="Fingerscrossed" data-tags="Custom sections|Focal"><span class="idx">07</span><span class="name">Fingerscrossed</span></button></li>
-          <li style="--i:7"><button type="button" data-href="https://littlecub.de/" data-name="Littlecub" data-tags="Store build|Horizon"><span class="idx">08</span><span class="name">Littlecub</span></button></li>
-          <li style="--i:8"><button type="button" data-href="https://www.schuldner-insolvenz-centrum.de/" data-name="Schuldner Insolvenz Centrum" data-tags="Relaunch|Page migration"><span class="idx">09</span><span class="name">Schuldner</span></button></li>
-          <li style="--i:9"><button type="button" data-name="EasyHeizen" data-tags="Store build|Optimisation"><span class="idx">10</span><span class="name">EasyHeizen</span></button></li>
-          <li style="--i:10"><button type="button" data-href="https://www.klickandsafe.de/" data-name="Klickandsafe" data-tags="CRO|Custom sections"><span class="idx">11</span><span class="name">Klickandsafe</span></button></li>
-          <li style="--i:11"><button type="button" data-href="https://laximor.de/" data-name="Laximor" data-tags="Store build"><span class="idx">12</span><span class="name">Laximor</span></button></li>
-          <li style="--i:12"><button type="button" data-href="https://staygoldenhi.com/" data-name="Staygolden" data-tags="Ongoing dev support"><span class="idx">13</span><span class="name">Staygolden</span></button></li>
-          <li style="--i:13"><button type="button" data-href="https://alfredsapartment.com/" data-name="Alfred's" data-tags="Redesign|CRO"><span class="idx">14</span><span class="name">Alfred's</span></button></li>
-          <li style="--i:14"><button type="button" data-href="https://scalesolutions.live/" data-name="Scale Solutions Live" data-tags="Store build|Horizon"><span class="idx">15</span><span class="name">Scale Solutions Live</span></button></li>
-          <li style="--i:15"><button type="button" data-href="https://gitterrost-profi.de/" data-name="Bohle" data-tags="Product configurator|App build"><span class="idx">16</span><span class="name">Bohle</span></button></li>
-          <li style="--i:16"><button type="button" data-href="https://bolzr.store/" data-name="Bolzr Red" data-tags="CRO"><span class="idx">17</span><span class="name">Bolzr Red</span></button></li>
+          <ol class="sc-list rv">
+            <li><button type="button" class="is-active" aria-current="true" data-href="https://fuxlshop.com/" data-name="Fuxlshop" data-tags="Store redesign|CRO" data-before="./assets/images/stores/dial/fuxlshop-before.jpg"><span class="idx">01</span><span class="name">Fuxlshop</span><span class="what">Store redesign · CRO</span></button></li>
+            <li><button type="button" data-href="https://www.livdor.com/" data-name="Livdor" data-tags="Store redesign|CRO" data-before="./assets/images/stores/dial/livdor-before.jpg"><span class="idx">02</span><span class="name">Livdor</span><span class="what">Store redesign · CRO</span></button></li>
+            <li><button type="button" data-href="https://beargrillz.de/" data-name="Beargrillz" data-tags="Redesign|CRO|Horizon" data-before="./assets/images/stores/dial/beargrillz-before.jpg"><span class="idx">03</span><span class="name">Beargrillz</span><span class="what">Redesign · CRO · Horizon</span></button></li>
+            <li><button type="button" data-href="https://kbs-shop.com/" data-name="KBS — Welt der Steine" data-tags="Store build|Automation"><span class="idx">04</span><span class="name">KBS</span><span class="what">Store build · Automation</span></button></li>
+            <li><button type="button" data-href="https://scalesolutions.de/" data-name="Scale Solutions" data-tags="Relaunch|Custom sections"><span class="idx">05</span><span class="name">Scale Solutions</span><span class="what">Relaunch · Custom sections</span></button></li>
+            <li><button type="button" data-href="https://larrys0711.de/" data-name="Larrys" data-tags="Store build|Optimisation"><span class="idx">06</span><span class="name">Larrys</span><span class="what">Store build · Optimisation</span></button></li>
+            <li><button type="button" data-href="https://salz-kultur.de/" data-name="Salz Kultur" data-tags="Shopware to Shopify|Dawn"><span class="idx">07</span><span class="name">Salz Kultur</span><span class="what">Shopware to Shopify · Dawn</span></button></li>
+            <li><button type="button" data-href="https://fingerscrossed.design/" data-name="Fingerscrossed" data-tags="Custom sections|Focal"><span class="idx">08</span><span class="name">Fingerscrossed</span><span class="what">Custom sections · Focal</span></button></li>
+            <li><button type="button" data-href="https://littlecub.de/" data-name="Littlecub" data-tags="Store build|Horizon"><span class="idx">09</span><span class="name">Littlecub</span><span class="what">Store build · Horizon</span></button></li>
+            <li><button type="button" data-href="https://www.schuldner-insolvenz-centrum.de/" data-name="Schuldner Insolvenz Centrum" data-tags="Relaunch|Page migration"><span class="idx">10</span><span class="name">Schuldner</span><span class="what">Relaunch · Page migration</span></button></li>
+            <li><button type="button" data-name="EasyHeizen" data-tags="Store build|Optimisation"><span class="idx">11</span><span class="name">EasyHeizen</span><span class="what">Store build · Optimisation</span></button></li>
+            <li><button type="button" data-href="https://www.klickandsafe.de/" data-name="Klickandsafe" data-tags="CRO|Custom sections"><span class="idx">12</span><span class="name">Klickandsafe</span><span class="what">CRO · Custom sections</span></button></li>
+            <li><button type="button" data-href="https://laximor.de/" data-name="Laximor" data-tags="Store build"><span class="idx">13</span><span class="name">Laximor</span><span class="what">Store build</span></button></li>
+            <li><button type="button" data-href="https://staygoldenhi.com/" data-name="Staygolden" data-tags="Ongoing dev support"><span class="idx">14</span><span class="name">Staygolden</span><span class="what">Ongoing dev support</span></button></li>
+            <li><button type="button" data-href="https://alfredsapartment.com/" data-name="Alfred's" data-tags="Redesign|CRO"><span class="idx">15</span><span class="name">Alfred's</span><span class="what">Redesign · CRO</span></button></li>
+            <li><button type="button" data-href="https://scalesolutions.live/" data-name="Scale Solutions Live" data-tags="Store build|Horizon"><span class="idx">16</span><span class="name">Scale Solutions Live</span><span class="what">Store build · Horizon</span></button></li>
+            <li><button type="button" data-href="https://gitterrost-profi.de/" data-name="Bohle" data-tags="Product configurator|App build"><span class="idx">17</span><span class="name">Bohle</span><span class="what">Product configurator · App build</span></button></li>
+            <li><button type="button" data-href="https://bolzr.store/" data-name="Bolzr Red" data-tags="CRO"><span class="idx">18</span><span class="name">Bolzr Red</span><span class="what">CRO</span></button></li>
           </ol>
         </div>
       </div>
@@ -5084,8 +5650,8 @@
           <span class="sec-label mono"><b>04</b> / Process</span>
           <div>
             <h2 class="sec-title">From first message to <em>live.</em></h2>
-            <p class="sec-intro">Eight clear steps. You always know where your change is, and nothing ships without
-              your yes.</p>
+            <p class="sec-intro">Eight clear steps. An itemised estimate with an hour cap, built on a copy of your theme,
+              tested on real devices. Nothing ships without your yes.</p>
           </div>
         </div>
 
@@ -5106,9 +5672,10 @@
               <button class="flow-btn" aria-expanded="false"><span class="flow-dot"></span><span
                   class="flow-n mono">02</span><span class="flow-title">Analyse</span><span class="flow-when mono">1 day max</span></button>
               <div class="flow-body"><div>
-                <p>I go through the store, theme and apps to check the change is possible, and find the cleanest
-                  way to do it.</p>
-                <div class="tags"><span class="tag">Feasibility</span><span class="tag">Theme &amp; app check</span>
+                <p>A free store audit: I go through the store, theme and apps to check the change is possible and find
+                  the cleanest way to do it. Small features get lightweight custom code: no monthly app fee, no extra script slowing
+                  the page. Where an app owns the data, like reviews, I use its own widgets so it stays in sync.</p>
+                <div class="tags"><span class="tag">Free store audit</span><span class="tag">Feasibility</span><span class="tag">App or custom code</span>
                 </div>
               </div></div>
               <span class="flow-progress"><i></i></span>
@@ -5116,23 +5683,25 @@
             <li class="flow-step">
               <button class="flow-btn" aria-expanded="false"><span class="flow-dot"></span><span
                   class="flow-n mono">03</span><span class="flow-title">Estimate</span><span
-                  class="flow-when mono">Projects only</span></button>
+                  class="flow-when mono">Hourly work</span></button>
               <div class="flow-body"><div>
-                <p>For a one-off project you get a clear estimate in hours and cost. On a long-term retainer
-                  there's no estimate: the work simply starts.</p>
-                <div class="tags"><span class="tag">Hours &amp; cost</span><span class="tag">Skipped on
-                    retainer</span></div>
+                <p>Every change gets its own line with the hours and what's involved, testing included. You also get
+                  an hour cap with room for your feedback. Go over it and I cover the difference; finish under and
+                  you only pay for the hours used. On a monthly plan there's no estimate: the work simply starts.</p>
+                <div class="tags"><span class="tag">Itemised hours</span><span class="tag">Hour cap</span><span
+                    class="tag">Optional extras</span></div>
               </div></div>
               <span class="flow-progress"><i></i></span>
             </li>
             <li class="flow-step">
               <button class="flow-btn" aria-expanded="false"><span class="flow-dot"></span><span
-                  class="flow-n mono">04</span><span class="flow-title">Details</span><span
+                  class="flow-n mono">04</span><span class="flow-title">Agree</span><span
                   class="flow-when mono">Before code</span></button>
               <div class="flow-body"><div>
-                <p>I collect anything still missing (designs, copy, images, store access) so nothing blocks the
-                  build later.</p>
-                <div class="tags"><span class="tag">Figma</span><span class="tag">Content</span><span
+                <p>You pick the items, and I send a short agreement covering the scope, hour cap, timeline and payment
+                  terms. Hourly work starts with a $100 deposit, deducted from your final bill. Then I collect
+                  anything still missing (designs, copy, images, store access) so nothing blocks the build.</p>
+                <div class="tags"><span class="tag">Agreement</span><span class="tag">Content</span><span
                     class="tag">Access</span></div>
               </div></div>
               <span class="flow-progress"><i></i></span>
@@ -5142,10 +5711,11 @@
                   class="flow-n mono">05</span><span class="flow-title">Build</span><span class="flow-when mono">Git
                   flow</span></button>
               <div class="flow-body"><div>
-                <p>Every change is built on its own branch using my Git flow, or your team's flow if you already
-                  have one.</p>
-                <div class="tags"><span class="tag">Feature branches</span><span class="tag">Your flow or
-                    mine</span></div>
+                <p>Built on a duplicate of your live theme, never the live one. Custom code goes in its own snippets
+                  and sections, so the theme's core files stay untouched and updates stay simple. Anything you'll
+                  want to change is editable from your Shopify admin, no code needed.</p>
+                <div class="tags"><span class="tag">Duplicate theme</span><span class="tag">Core files
+                    untouched</span><span class="tag">Git flow</span></div>
               </div></div>
               <span class="flow-progress"><i></i></span>
             </li>
@@ -5154,10 +5724,11 @@
                   class="flow-n mono">06</span><span class="flow-title">Test</span><span class="flow-when mono">Real
                   devices</span></button>
               <div class="flow-body"><div>
-                <p>Tested on real phones, tablets and desktops, not just a resized browser, so it works for every
-                  customer.</p>
-                <div class="tags"><span class="tag">Mobile</span><span class="tag">Tablet</span><span
-                    class="tag">Desktop</span></div>
+                <p>Tested on a real iPhone, Android phone, iPad and desktop. Emulators miss things like the iPhone's
+                  bottom bar covering a sticky button, tap areas that are too small, or layouts shifting while images
+                  load. I also check it with your apps, at every screen width and across your products.</p>
+                <div class="tags"><span class="tag">iPhone</span><span class="tag">Android</span><span
+                    class="tag">iPad</span><span class="tag">Desktop</span></div>
               </div></div>
               <span class="flow-progress"><i></i></span>
             </li>
@@ -5166,8 +5737,8 @@
                   class="flow-n mono">07</span><span class="flow-title">Review</span><span class="flow-when mono">Your
                   feedback</span></button>
               <div class="flow-body"><div>
-                <p>You review it on a preview theme and leave feedback. Any changes go back through the same flow.
-                </p>
+                <p>You review it on a preview theme and leave feedback. Small adjustments are covered by the hour
+                  cap, and every change goes back through the same flow.</p>
                 <div class="tags"><span class="tag">Preview link</span><span class="tag">Your comments</span></div>
               </div></div>
               <span class="flow-progress"><i></i></span>
@@ -5177,8 +5748,10 @@
                   class="flow-n mono">08</span><span class="flow-title">Live</span><span class="flow-when mono">After
                   your yes</span></button>
               <div class="flow-body"><div>
-                <p>Once you confirm the review, it goes live on your store. Nothing ships without your yes.</p>
-                <div class="tags"><span class="tag">Your approval</span><span class="tag">Release</span></div>
+                <p>A final full test across every device, then a walkthrough with you before publishing. Once you
+                  confirm, it goes live on your store. Nothing ships without your yes.</p>
+                <div class="tags"><span class="tag">Final test</span><span class="tag">Walkthrough</span><span
+                    class="tag">Your approval</span></div>
               </div></div>
               <span class="flow-progress"><i></i></span>
             </li>
@@ -5241,12 +5814,12 @@
                 <text class="dk ph7 f" x="455" y="255" text-anchor="middle">Possible</text>
               </g>
 
-              <!-- 03 Estimate: project gets hours; retainer skips it -->
+              <!-- 03 Estimate: hourly work gets itemised hours; monthly plans skip it -->
               <g class="scene">
                 <rect class="ln ph1 d" pathLength="1" x="200" y="36" width="160" height="30" rx="15" />
                 <rect class="lime knob ph1 p" x="203" y="39" width="77" height="24" rx="12" />
                 <text class="dk lbl-proj ph1 f" x="241" y="55" text-anchor="middle">Project</text>
-                <text class="tx lbl-ret ph1 f" x="320" y="55" text-anchor="middle">Retainer</text>
+                <text class="tx lbl-ret ph1 f" x="320" y="55" text-anchor="middle">Monthly</text>
                 <g class="cardA">
                   <rect class="ln ph2 d" pathLength="1" x="60" y="86" width="200" height="226" rx="12" />
                   <text class="tx ph2 f" x="80" y="114">One-off project</text>
@@ -5266,23 +5839,23 @@
                 <g class="cardB">
                   <rect class="ln ph2 d" pathLength="1" x="300" y="86" width="200" height="226" rx="12" />
                   <rect class="lm cardB-ring" x="300" y="86" width="200" height="226" rx="12" opacity="0" />
-                  <text class="txl ph2 f" x="320" y="114">Long-term retainer</text>
+                  <text class="txl ph2 f" x="320" y="114">Monthly plan</text>
                   <text class="big ph3 f" x="320" y="186">No</text>
                   <text class="big ph3 f" x="320" y="222">estimate</text>
                   <text class="tx ph4 f" x="320" y="282">Work just starts</text>
                 </g>
               </g>
 
-              <!-- 04 Details: everything collected before the build -->
+              <!-- 04 Agree: agreement signed, everything collected before the build -->
               <g class="scene">
                 <rect class="ln ph1 d" pathLength="1" x="150" y="40" width="240" height="284" rx="14" />
                 <rect class="ln ph1 d" pathLength="1" x="230" y="30" width="80" height="22" rx="6" />
                 <rect class="ln ph2 d" pathLength="1" x="178" y="86" width="20" height="20" rx="5" />
-                <text class="tx ph2 f" x="214" y="100">Designs · Figma</text>
+                <text class="tx ph2 f" x="214" y="100">Agreement signed</text>
                 <rect class="ln ph2 d" pathLength="1" x="178" y="146" width="20" height="20" rx="5" />
-                <text class="tx ph2 f" x="214" y="160">Copy &amp; content</text>
+                <text class="tx ph2 f" x="214" y="160">Designs · Figma</text>
                 <rect class="ln ph2 d" pathLength="1" x="178" y="206" width="20" height="20" rx="5" />
-                <text class="tx ph2 f" x="214" y="220">Images &amp; assets</text>
+                <text class="tx ph2 f" x="214" y="220">Copy &amp; images</text>
                 <rect class="ln ph2 d" pathLength="1" x="178" y="266" width="20" height="20" rx="5" />
                 <text class="tx ph2 f" x="214" y="280">Store access</text>
                 <path class="lm ph3 d" pathLength="1" d="M182 96l5 5 9-10" />
@@ -5315,7 +5888,7 @@
                   <rect class="lime" x="472" y="58" width="56" height="22" rx="11" />
                   <text class="dk" x="500" y="73" text-anchor="middle">v1.4</text>
                 </g>
-                <text class="txl ph4 f" x="300" y="318" text-anchor="middle">Your Git flow, or mine</text>
+                <text class="txl ph4 f" x="300" y="318" text-anchor="middle">Duplicate theme · your Git flow or mine</text>
               </g>
 
               <!-- 06 Test: real desktop, tablet and phone -->
@@ -5528,76 +6101,186 @@
             <p>The generalist side: day-to-day Shopify admin like products, collections and settings, installing
               and setting up apps, and testing the options side by side before you commit to one.</p>
           </div>
+          <div class="svc-row rv">
+            <span class="idx mono">(06)</span>
+            <h3>Custom software &amp; Shopify apps</h3>
+            <p>Custom Shopify apps, portals, integrations and automation, built by my team: a senior tech
+              lead, senior software engineers, a Shopify Plus developer and an automation expert. I stay your single point of contact.
+              Fixed price, paid in milestones. <a class="intro-link" href="./team/">Meet the team</a></p>
+          </div>
+        </div>
+
+        <!-- Team support feature card: links to /team/ -->
+        <div class="svc-feature">
+          <a class="extra wide rv" href="./team/">
+            <div class="ex-main">
+              <div class="ex-top">
+                <span class="ex-ico"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+                <span class="ex-tag mono">Team support</span>
+                <span class="ex-go" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span>
+              </div>
+              <h3 class="ex-title">Custom software, <em>built by a team.</em></h3>
+              <p class="ex-desc">Custom apps, portals, integrations and automation, for Shopify and beyond. Built by a senior tech lead, senior software engineers, a Shopify Plus developer and an automation expert.</p>
+              <ul class="ex-facts mono">
+                <li><b>12+</b> yrs experience</li>
+                <li>Fixed price</li>
+                <li>Paid in milestones</li>
+              </ul>
+            </div>
+            <div class="ex-visual ex-team" aria-hidden="true">
+              <div class="ex-avatars">
+                <img src="./assets/images/team/sajaath-profile.jpg" alt="" width="56" height="56" loading="lazy">
+                <span>TL</span><span>SE</span><span>SP</span><span>AE</span>
+              </div>
+              <p><b>You talk to me, the team builds.</b> One point of contact from the first call to launch.</p>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ===== Pricing: hourly plans + the monthly retainer ===== -->
+    <!-- ===== Pricing: hourly rate, Care + Growth monthly plans, and the On-call development plan ===== -->
     <section class="section" id="pricing" style="padding-top:0;padding-bottom:clamp(88px,12vw,160px)">
       <div class="wrap">
         <div class="sec-head rv">
           <span class="sec-label mono"><b>06</b> / Pricing</span>
           <div>
             <h2 class="sec-title">Rates for agencies <em>&amp; stores</em></h2>
-            <p class="sec-intro">Freelance by the hour, or one flat monthly rate. Pick what fits the work. All prices in USD.</p>
+            <p class="sec-intro">By the hour, or a monthly plan with support and the <a class="intro-link" href="./shopify-sections/">section library</a> included. Month to month, cancel anytime. All prices in USD.
+              Not sure what you need? <a class="intro-link" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener">Start with a free store audit</a>.</p>
           </div>
         </div>
 
         <div class="plans">
           <article class="plan rv">
-            <div class="plan-top"><span class="plan-name mono">Short-term</span></div>
+            <div class="plan-top"><span class="plan-name mono">Hourly</span></div>
             <div class="plan-price"><b>$40</b><span>/ hour</span></div>
-            <p class="plan-desc">For one-off fixes, small features and quick jobs.</p>
+            <p class="plan-desc">For one-off fixes, small features and bigger builds.</p>
             <ul>
               <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>No minimum hours</li>
               <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Billed for the hours worked</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>For agencies and stores</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Bigger builds quoted up front</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>$100 deposit to start, deducted from your bill</li>
             </ul>
             <button class="btn btn-ghost" type="button" data-open-inquiry>Start a project <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
           </article>
-          <article class="plan featured rv">
-            <div class="plan-top"><span class="plan-name mono">Long-term</span><span class="plan-badge mono">Best rate</span></div>
-            <div class="plan-price"><b>$30</b><span>/ hour</span></div>
-            <p class="plan-desc">For agencies and stores with ongoing Shopify work.</p>
-            <ul>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Minimum 20 hours per month</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>The lower rate for steady work</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>For agencies and stores</li>
-            </ul>
-            <button class="btn btn-lime" type="button" data-open-inquiry>Start a project <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          </article>
           <article class="plan rv">
-            <div class="plan-top"><span class="plan-name mono">Custom</span></div>
-            <div class="plan-price"><b>Custom</b></div>
-            <p class="plan-desc">For bigger builds or a setup that doesn't fit an hourly plan.</p>
+            <div class="plan-top"><span class="plan-name mono">Care</span></div>
+            <div class="plan-price"><b>$249</b><span>/ month</span></div>
+            <p class="plan-desc">Ongoing support for stores with small, regular changes.</p>
             <ul>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Scope agreed together first</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>A quote once everything is clear</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Hourly, fixed or a mix</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Up to 10 hours of work a month</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>2 installs from the <a class="lib-link" href="./shopify-sections/">section library</a> a month</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Reply within 48 hours</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Monthly store health check</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Paid upfront each month</li>
             </ul>
-            <button class="btn btn-ghost" type="button" data-open-inquiry>Request a quote <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <a class="btn btn-ghost" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener">Let's chat <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="plan featured rv">
+            <div class="plan-top"><span class="plan-name mono">Growth</span><span class="plan-badge mono">Most popular</span></div>
+            <div class="plan-price"><b>$899</b><span>/ month</span></div>
+            <p class="plan-desc">Steady support for stores that keep improving.</p>
+            <ul>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Up to 20 hours of work a month</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Any section from the <a class="lib-link" href="./shopify-sections/">library</a></span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Reply within 24 hours</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Health check + 1 conversion idea a month</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Paid upfront each month</li>
+            </ul>
+            <a class="btn btn-lime" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener">Let's chat <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
         </div>
 
+        <!-- Monthly plans card: one tab per plan. The tab script below switches the panels. -->
         <div class="retainer rv">
-          <div style="position:relative;z-index:1">
-            <span class="mono">Monthly retainer</span>
-            <h2>Unlimited Shopify development. One flat rate.</h2>
-            <p>For stores that need regular dev work but don't want to hire in-house or manage a rotating cast
-              of freelancers.</p>
-            <div class="price"><b>$1,499</b><span>/ month</span></div>
-            <a class="btn" href="https://calendly.com/hello-sajaath/30min" target="_blank"
-              rel="noopener">Let's chat <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <!-- Tabs and the Shopify Theme Insurance panel are hidden for now (kept for later).
+               To bring them back: remove `hidden` from this tab bar and from #plan-insurance,
+               then set aria-selected/tabindex on the tabs and `hidden` on #plan-unlimited as before. -->
+          <div class="retainer-tabs" role="tablist" aria-label="Monthly plans" hidden>
+            <button type="button" role="tab" id="tab-insurance" aria-controls="plan-insurance"
+              aria-selected="false" tabindex="-1">Shopify Theme Insurance <span class="tab-new">New</span></button>
+            <button type="button" role="tab" id="tab-unlimited" aria-controls="plan-unlimited"
+              aria-selected="true">On-call Development</button>
           </div>
-          <ul>
-            <li class="lead">Available 12h a day, 5 days a week (IST) for support with anything Shopify</li>
-            <li>Custom sections</li>
-            <li>Landing pages</li>
-            <li>Product templates</li>
-            <li>Theme updates</li>
-            <li>App styling &amp; integrations</li>
-            <li>Bug fixes &amp; storefront improvements</li>
-          </ul>
+
+          <div class="retainer-panel" role="tabpanel" id="plan-unlimited" aria-labelledby="tab-unlimited">
+            <div>
+              <span class="mono">On-call plan</span>
+              <h2>On-call Shopify development. One flat rate.</h2>
+              <p>For stores that need regular dev work but don't want to hire in-house or keep switching
+                between developers.</p>
+              <div class="price"><b>$2,499</b><span>/ month</span></div>
+              <a class="btn" href="https://calendly.com/hello-sajaath/30min" target="_blank"
+                rel="noopener">Let's chat <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <ul>
+              <li class="lead">On call Monday to Friday, with a reply within 3 hours on anything Shopify</li>
+              <li><span>Custom sections + the full <a class="lib-link" href="./shopify-sections/">section library</a></span></li>
+              <li>Landing pages</li>
+              <li>Product templates</li>
+              <li>Theme updates</li>
+              <li>App styling &amp; integrations</li>
+              <li>Bug fixes &amp; storefront improvements</li>
+              <li>Paid in 3 milestone payments each month</li>
+            </ul>
+          </div>
+
+          <div class="retainer-panel" role="tabpanel" id="plan-insurance" aria-labelledby="tab-insurance" hidden>
+            <div>
+              <span class="mono">Shopify app · Monthly plan</span>
+              <h2>Shopify Theme Insurance.</h2>
+              <p>Insure your theme with my Shopify app. Your store is backed up to your own GitHub repository,
+                restored when something breaks, and quick fixes are included every month.</p>
+              <div class="ins-tiers" role="group" aria-label="Quick fixes per month">
+                <button type="button" aria-pressed="true" data-price="$50" data-fixes="5">5 fixes / month</button>
+                <button type="button" aria-pressed="false" data-price="$100" data-fixes="10">10 fixes / month</button>
+              </div>
+              <div class="price" aria-live="polite"><b id="insPrice">$50</b><span>/ month</span></div>
+              <p class="fine">Quick fixes cover bugs and small corrections to what you already have. New sections
+                and new features aren't included.</p>
+              <a class="btn" href="https://calendly.com/hello-sajaath/30min" target="_blank"
+                rel="noopener">Insure my theme <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <ul>
+              <li class="lead">Our developers take on every case within 3 hours of it being reported</li>
+              <li>GitHub setup for your store</li>
+              <li>Constant backups to your own backup repository</li>
+              <li>Your selected theme, every resource and every metafield</li>
+              <li>Everything Shopify lets you back up, ready to restore</li>
+              <li><span><b id="insFixes">5</b> quick fixes every month</span></li>
+              <li>Free unlimited fixes over BFCM: before, during and after the sale</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- More ways to work together: Section Store (/shopify-sections/) + Team support (/team/) -->
+        <div class="extras">
+          <div class="extras-head mono">Also available</div>
+          <div class="extras-grid">
+            <a class="extra wide rv" href="./shopify-sections/">
+              <div class="ex-main">
+                <div class="ex-top">
+                  <span class="ex-ico"><svg class="ico" aria-hidden="true"><use href="#i-blocks"/></svg></span>
+                  <span class="ex-tag mono">Section Store</span>
+                  <span class="ex-go" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span>
+                </div>
+                <h3 class="ex-title">Ready-made sections, <em>installed for you.</em></h3>
+                <p class="ex-desc">100+ Shopify sections you buy once and keep. I install them on your theme, so there's no app and no monthly fee. Included in the Care and Growth plans.</p>
+                <ul class="ex-facts mono">
+                  <li><b>100+</b> sections</li>
+                  <li>From <b>$24</b>, one-time</li>
+                  <li><b>0</b> apps needed</li>
+                </ul>
+              </div>
+              <div class="ex-visual ex-tiles" aria-hidden="true">
+                <i style="--i:0"><b class="img"></b><b></b><b class="short"></b></i>
+                <i class="split" style="--i:1"><span><b></b><b class="short"></b><b class="lime"></b></span><b class="img"></b></i>
+                <i class="faq" style="--i:2"><b></b><b class="short"></b><b class="row"></b><b class="row"></b><b class="row"></b><b class="row"></b></i>
+                <i style="--i:3"><b class="img"></b><b class="lime"></b></i>
+              </div>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -5622,7 +6305,7 @@
               redesign the website and achieve the tight deadline. Really pleased with the final outcome, communication
               throughout and I would definitely recommend him.</blockquote>
             <figcaption><span class="initials" aria-hidden="true">AB</span>
-              <div><b>Adam B</b><span>Livdol</span></div>
+              <div><b>Adam B</b><span>Livdor</span></div>
             </figcaption>
           </figure>
           <figure class="quote">
@@ -5970,6 +6653,7 @@
       <nav class="socials" aria-label="Social">
         <a href="./experience/">Experience</a>
         <a href="./certification/">Certifications</a>
+        <a href="./shopify-sections/">Section Store</a>
         <a href="https://www.linkedin.com/in/sajaathmohamed/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/mohamedsajaath" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.instagram.com/sajaath.mohamed/" target="_blank" rel="noopener">Instagram</a>
@@ -6182,18 +6866,6 @@
           kick();
         });
         hero.addEventListener('pointerleave', () => { tx = 0; ty = 0; kick(); });
-      }
-
-      // Ticking viewfinder timecode
-      const tc = $('#timecode');
-      if (!reduce) {
-        const t0 = performance.now();
-        const pad = n => String(n).padStart(2, '0');
-        setInterval(() => {
-          if (hero.classList.contains('is-playing')) return;
-          const f = Math.floor((performance.now() - t0) / 40);
-          tc.textContent = `${pad(Math.floor(f / 90000))}:${pad(Math.floor(f / 1500) % 60)}:${pad(Math.floor(f / 25) % 60)}:${pad(f % 25)}`;
-        }, 40);
       }
 
       // Review carousels: repeat the cards until one set is wider than the screen, then double it,
@@ -6513,8 +7185,8 @@
       const flowScenes = $$('.stage-svg .scene', flow);
       const flowLeds = $$('.stage-leds i', flow);
       const FLOW_STATUS = [
-        'Request received', 'Change is possible', 'Estimate sent · retainer: none', 'Everything collected',
-        'On a feature branch', 'Passed on real devices', 'Waiting for your yes', 'Live on your store',
+        'Request received', 'Change is possible', 'Estimate sent · hour cap set', 'Agreed · everything collected',
+        'Built on a duplicate theme', 'Passed on real devices', 'Waiting for your yes', 'Live on your store',
       ];
       const STEP_SECONDS = 6.5;
       const canAnimate = !!window.gsap && !reduce;
@@ -6628,95 +7300,175 @@
         startFlow();
       }
 
-      // Featured stores dial: hover (or tap) a name to show that store in the centre window
-      const dial = $('#dial');
-      const dialLinks = $$('.dial-items button', dial);
-      const dialImgs = $$('.dial-window img', dial);
-      const dialWindow = $('#dialWindow');
-      const dialMarker = $('#dialMarker');
-      const dialCount = dialLinks.length;
-      const canHover = matchMedia('(hover: hover)').matches;
-      let dialIndex = 0, markerAngle = 0, lastTouch = 0, dialHeld = false, dialVisible = false, dialReady = true;
+      // Featured stores: the browser window shows the store picked in the list. Hover, focus or tap a row
+      // to switch; a swipe on the picture goes to the next store on phones. Stores with data-before get a
+      // before/after slider. It turns through the stores on its own until someone interacts.
+      const showcase = $('#showcase');
+      if (showcase) {
+        const rows = $$('.sc-list button', showcase);
+        const shots = $$('.sc-view > img', showcase);
+        const list = $('.sc-list', showcase);
+        const view = $('#scView');
+        const visit = $('#scVisit');
+        const compare = $('#scCompare');
+        const beforeImg = $('img', compare);
+        const range = $('.sc-range', compare);
+        const canHover = matchMedia('(hover: hover)').matches;
+        let cur = 0, held = false, visible = false, touched = 0;
 
-      // a major tick at each store, four minor ones between
-      $('#dialTicks').innerHTML = Array.from({ length: dialCount * 5 }, (_, t) => {
-        const major = t % 5 === 0;
-        return `<line class="${major ? 'major' : ''}" x1="0" y1="${major ? -86 : -89}" x2="0" y2="-94" transform="rotate(${t * 72 / dialCount})" />`;
-      }).join('');
+        const load = img => {
+          if (img && img.dataset.src) {
+            img.src = img.dataset.src;
+            delete img.dataset.src;
+          }
+        };
+        const setPos = v => {
+          v = Math.max(0, Math.min(100, v));
+          compare.style.setProperty('--pos', v + '%');
+          range.value = v;
+        };
 
-      const loadImg = i => {
-        const img = dialImgs[i];
-        if (img.dataset.src) {
-          img.src = img.dataset.src;
-          delete img.dataset.src;
+        const show = (i, byUser) => {
+          if (byUser) touched = Date.now();
+          if (i === cur) return;
+          rows[cur].classList.remove('is-active');
+          rows[cur].removeAttribute('aria-current');
+          shots[cur].classList.remove('on');
+          cur = i;
+          const row = rows[i], d = row.dataset;
+          row.classList.add('is-active');
+          row.setAttribute('aria-current', 'true');
+          load(shots[i]);
+          shots[i].classList.add('on');
+          load(shots[(i + 1) % rows.length]);
+          // a store without a live site (data-href left out) shows without the Visit button
+          if (d.href) {
+            visit.href = d.href;
+            $('#scUrl').textContent = new URL(d.href).hostname.replace(/^www\./, '');
+          } else {
+            visit.removeAttribute('href');
+            $('#scUrl').textContent = d.name;
+          }
+          $('#scNum').textContent = `${String(i + 1).padStart(2, '0')} / ${rows.length}`;
+          $('#scName').textContent = d.name;
+          $('#scTags').replaceChildren(...d.tags.split('|').map(t =>
+            Object.assign(document.createElement('span'), { className: 'tag', textContent: t })));
+          compare.hidden = !d.before;
+          if (d.before) {
+            beforeImg.src = d.before;
+            setPos(50);
+          }
+          // phones: keep the active chip in view in the swipe row, without moving the page
+          if (list.scrollWidth > list.clientWidth) {
+            const li = row.parentElement;
+            list.scrollTo({ left: li.offsetLeft - (list.clientWidth - li.offsetWidth) / 2, behavior: reduce ? 'auto' : 'smooth' });
+          }
+        };
+
+        rows.forEach((row, i) => {
+          if (canHover) row.addEventListener('pointerenter', () => show(i, true));
+          row.addEventListener('focus', () => show(i, true));
+          row.addEventListener('click', () => show(i, true));
+        });
+
+        // before/after: drag anywhere on the picture, or use the arrow keys on the hidden range
+        let dragging = false;
+        const fromPointer = e => {
+          const r = compare.getBoundingClientRect();
+          setPos((e.clientX - r.left) / r.width * 100);
+          touched = Date.now();
+        };
+        compare.addEventListener('pointerdown', e => {
+          dragging = true;
+          compare.setPointerCapture(e.pointerId);
+          fromPointer(e);
+        });
+        compare.addEventListener('pointermove', e => dragging && fromPointer(e));
+        ['pointerup', 'pointercancel'].forEach(t => compare.addEventListener(t, () => (dragging = false)));
+        range.addEventListener('input', () => {
+          setPos(+range.value);
+          touched = Date.now();
+        });
+
+        // phones: swipe the picture to go to the next or previous store (not while comparing)
+        let startX = null;
+        view.addEventListener('touchstart', e => {
+          startX = compare.hidden ? e.touches[0].clientX : null;
+        }, { passive: true });
+        view.addEventListener('touchend', e => {
+          if (startX === null) return;
+          const dx = e.changedTouches[0].clientX - startX;
+          startX = null;
+          if (Math.abs(dx) > 50) show((cur + (dx < 0 ? 1 : rows.length - 1)) % rows.length, true);
+        });
+
+        showcase.addEventListener('pointerenter', () => (held = true));
+        showcase.addEventListener('pointerleave', () => (held = false));
+        showcase.addEventListener('focusin', () => (held = true));
+        showcase.addEventListener('focusout', () => (held = false));
+        new IntersectionObserver(([en]) => {
+          visible = en.isIntersecting;
+          // the window copies are small (~1.5 MB total): fetch them all once it's near the screen
+          if (visible) shots.forEach(load);
+        }, { rootMargin: '300px 0px' }).observe(showcase);
+        if (!reduce) {
+          setInterval(() => {
+            if (visible && !held && !dragging && Date.now() - touched > 10000) show((cur + 1) % rows.length);
+          }, 4000);
         }
-      };
-
-      const selectStore = i => {
-        if (i === dialIndex) return;
-        // turn the marker the short way round
-        let delta = ((i - dialIndex) * 360 / dialCount) % 360;
-        if (delta > 180) delta -= 360;
-        if (delta < -180) delta += 360;
-        markerAngle += delta;
-        dialMarker.style.transform = `rotate(${markerAngle}deg)`;
-
-        dialLinks[dialIndex].classList.remove('is-active');
-        dialImgs[dialIndex].classList.remove('on');
-        loadImg(i);
-        dialImgs[i].classList.add('on');
-        loadImg((i + 1) % dialCount);
-
-        const link = dialLinks[i];
-        link.classList.add('is-active');
-        // a store without a live site (data-href left out) shows without the button
-        if (link.dataset.href) dialWindow.href = link.dataset.href;
-        else dialWindow.removeAttribute('href');
-        $('#dialNum').textContent = `${String(i + 1).padStart(2, '0')} / ${dialCount}`;
-        $('#dialName').textContent = link.dataset.name;
-        $('#dialTags').replaceChildren(...link.dataset.tags.split('|').map(t =>
-          Object.assign(document.createElement('span'), { className: 'tag', textContent: t })));
-        dialIndex = i;
-      };
-
-      dialLinks.forEach((link, i) => {
-        if (canHover) {
-          link.addEventListener('pointerenter', () => selectStore(i));
-          link.addEventListener('focus', () => selectStore(i));
-        } else {
-          // touch: a tap shows that store in the window
-          link.addEventListener('click', () => {
-            lastTouch = Date.now();
-            selectStore(i);
-          });
-        }
-      });
-      loadImg(1);
-
-      // turn through the stores on its own until someone interacts
-      dial.addEventListener('pointerenter', () => (dialHeld = true));
-      dial.addEventListener('pointerleave', () => (dialHeld = false));
-      dial.addEventListener('focusin', () => (dialHeld = true));
-      dial.addEventListener('focusout', () => (dialHeld = false));
-      new IntersectionObserver(([en]) => {
-        dialVisible = en.isIntersecting;
-        // the dial copies are small (~1.2 MB total): fetch them all once it's on screen so switching is instant
-        if (dialVisible) dialImgs.forEach((_, i) => loadImg(i));
-      }, { rootMargin: '300px 0px' }).observe(dial);
-      if (!reduce) {
-        setInterval(() => {
-          if (dialReady && dialVisible && !dialHeld && Date.now() - lastTouch > 8000) selectStore((dialIndex + 1) % dialCount);
-        }, 3200);
       }
 
       // Retainer entrance: the price counts up from 0, the points come in one by one, and when the
       // price lands the card gets a bloom, a sheen and a sprinkle of sparkles.
       const retainer = $('.retainer');
+
+      // Monthly plans tabs: Shopify Theme Insurance / Monthly Dev Retainer.
+      const planTabs = retainer ? $$('[role="tab"]', retainer) : [];
+      const showPlan = tab => {
+        planTabs.forEach(t => {
+          const on = t === tab;
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        if (window.gsap && !reduce) {
+          gsap.fromTo($$(':scope > div > *', panel), { opacity: 0, y: 14 },
+            { opacity: 1, y: 0, duration: .5, ease: 'power3.out', stagger: .04, clearProps: 'opacity,transform' });
+          gsap.fromTo($$('li', panel), { opacity: 0, x: 24 },
+            { opacity: 1, x: 0, '--pop': 1, '--line': 1, duration: .6, ease: 'expo.out', stagger: .06 });
+        }
+      };
+      planTabs.forEach((tab, i) => {
+        tab.addEventListener('click', () => showPlan(tab));
+        tab.addEventListener('keydown', e => {
+          const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (!step) return;
+          e.preventDefault();
+          const next = planTabs[(i + step + planTabs.length) % planTabs.length];
+          next.focus();
+          showPlan(next);
+        });
+      });
+
+      // Insurance tiers: 5 quick fixes for $50 or 10 for $100 a month.
+      const tierBtns = $$('.ins-tiers button');
+      tierBtns.forEach(btn => btn.addEventListener('click', () => {
+        tierBtns.forEach(b => b.setAttribute('aria-pressed', b === btn));
+        $('#insPrice').textContent = btn.dataset.price;
+        $('#insFixes').textContent = btn.dataset.fixes;
+        if (window.gsap && !reduce) gsap.fromTo('#insPrice', { scale: .9 }, { scale: 1, duration: .4, ease: 'back.out(3)' });
+      }));
+
       if (retainer && window.gsap && window.ScrollTrigger && !reduce) {
         gsap.registerPlugin(ScrollTrigger);
-        const priceEl = $('.price b', retainer);
-        const points = $$('li', retainer);
-        const finalText = priceEl.textContent;
+        // animate whichever panel is open on load (Monthly Dev Retainer while Insurance is hidden)
+        const openPanel = $('.retainer-panel:not([hidden])', retainer);
+        const priceEl = $('.price b', openPanel);
+        const points = $$('li', openPanel);
+        let finalText = priceEl.textContent;
+        // if a tier is picked while the price is still counting up, land on that tier's price
+        tierBtns.forEach(btn => btn.addEventListener('click', () => (finalText = btn.dataset.price)));
         const amount = Number(finalText.replace(/[^\d]/g, ''));
         const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
         priceEl.style.minWidth = `${priceEl.offsetWidth}px`; // the number grows without the layout shifting
@@ -6782,52 +7534,6 @@
           .to(points, { opacity: 1, x: 0, duration: .8, ease: 'expo.out', stagger: .1 }, .35)
           .to(points, { '--pop': 1, duration: .6, ease: 'back.out(2.4)', stagger: .1 }, .45)
           .to(points, { '--line': 1, duration: .9, ease: 'power3.inOut', stagger: .1 }, .5);
-      }
-
-      // Dial entrance (GSAP + ScrollTrigger): it opens from the centre outward the first time it scrolls into view.
-      // If the CDN scripts fail to load, the dial simply shows without the intro.
-      if (window.gsap && window.ScrollTrigger && !reduce) {
-        gsap.registerPlugin(ScrollTrigger);
-        const face = $('.dial-face', dial);
-        const ticksSvg = $('.dial-ticks', dial);
-        const tickLines = $$('#dialTicks line', dial);
-        const caption = $$('.dial-caption > *', dial);
-        const labels = $$('.dial-items button', dial);
-        dialReady = false;
-
-        const intro = () => gsap.timeline({
-          defaults: { ease: 'expo.out' },
-          scrollTrigger: { trigger: dial, start: 'top 72%', once: true },
-          onComplete: () => (dialReady = true),
-        })
-          // iris opens from the centre
-          .fromTo(face, { clipPath: 'circle(0% at 50% 50%)' },
-            { clipPath: 'circle(75% at 50% 50%)', duration: 1.4, ease: 'expo.inOut', clearProps: 'clipPath' }, 0)
-          .from(ticksSvg, { rotation: -140, scale: .55, duration: 1.8 }, 0)
-          .from($('#dialWindow'), { scale: 0, duration: 1.3 }, .2)
-          // ticks grow outward one after another round the ring
-          .from(tickLines, {
-            attr: { y2: (i, el) => el.getAttribute('y1') },
-            opacity: 0, duration: .5, ease: 'power2.out', stagger: .012,
-          }, .35)
-          // needle spins a full turn, then settles on the current store
-          .from('#dialSweep', { rotation: -360, svgOrigin: '0 0', duration: 1.8, ease: 'expo.inOut' }, .2)
-          .from(caption, { y: 18, opacity: 0, duration: .8, stagger: .08 }, 1);
-
-        gsap.matchMedia().add({ desktop: '(min-width: 1081px)', compact: '(max-width: 1080px)' }, ctx => {
-          const tl = intro();
-          if (ctx.conditions.desktop) {
-            // names fly out from the centre to their place on the ring
-            const dialRect = () => dial.getBoundingClientRect();
-            tl.from(labels, {
-              x: (i, el) => { const r = el.getBoundingClientRect(), d = dialRect(); return d.left + d.width / 2 - (r.left + r.width / 2); },
-              y: (i, el) => { const r = el.getBoundingClientRect(), d = dialRect(); return d.top + d.height / 2 - (r.top + r.height / 2); },
-              scale: .3, opacity: 0, duration: 1.2, stagger: .06,
-            }, .55);
-          } else {
-            tl.from(labels, { y: 24, opacity: 0, duration: .8, stagger: .05, ease: 'power3.out' }, .7);
-          }
-        });
       }
 
       // Project inquiry walkthrough: the active step's progress bar runs, its scene plays on the screen,

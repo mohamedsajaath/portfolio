@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="3D Tilt Product Cards mobile preview">
+<defs>
+  <linearGradient id="tc-m-model" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe5d6"/><stop offset="1" stop-color="#b9c6ad"/></linearGradient>
+  <linearGradient id="tc-m-sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+  <clipPath id="tc-m-clip"><rect x="190" y="136" width="148" height="180" rx="12"/></clipPath>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.tc-b{animation:tc-sw 5s ease-in-out infinite}@keyframes tc-sw{0%,45%{opacity:1}55%,90%{opacity:0}100%{opacity:1}}.tc-d2{animation:tc-sw 5s ease-in-out infinite}.tc-d1{animation:tc-sw2 5s ease-in-out infinite}.tc-sh{animation:tc-sheen 5s ease-in-out infinite}@keyframes tc-sheen{0%,45%{transform:translateX(0)}70%{transform:translateX(160px)}71%{transform:translateX(-170px)}100%{transform:translateX(0)}}@keyframes tc-sw2{0%,45%{opacity:.35}55%,90%{opacity:1}100%{opacity:.35}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="24" y="22" font-size="13" font-weight="600">9:41</text><rect x="284" y="18" width="3" height="5" rx="1" fill="#161614"/><rect x="289" y="16" width="3" height="7" rx="1" fill="#161614"/><rect x="294" y="14" width="3" height="9" rx="1" fill="#161614"/><rect x="299" y="12" width="3" height="11" rx="1" fill="#161614" opacity=".35"/><rect x="309.5" y="12.5" width="22" height="11" rx="3" fill="none" stroke="#161614" opacity=".5"/><rect x="312" y="15" width="15" height="6" rx="1.5" fill="#161614"/><rect x="333" y="16" width="2" height="4" rx="1" fill="#161614" opacity=".5"/>
+<rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><line x1="0" y1="86.5" x2="360" y2="86.5" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><path d="M321.5 55.5h17l-1.6 14.5h-13.8z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M326 55.5v-1.5a4 4 0 0 1 8 0v1.5" fill="none" stroke="#161614" stroke-width="1.6"/>
+
+<text x="16" y="116" font-family="Georgia, serif" font-size="21" fill="#161614">Best sellers</text>
+<text x="344" y="115" font-size="11" fill="#161614" text-anchor="end">View all →</text>
+
+<!-- card 1 -->
+<rect x="16" y="130" width="160" height="262" rx="16" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="22" y="136" width="148" height="180" rx="12" fill="#e3e8dc"/>
+<g transform="translate(30 160) scale(3)"><path d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z" fill="#8f9c7c"/></g>
+<text x="28" y="338" font-size="12" font-weight="600" fill="#161614">Waffle Henley</text>
+<text x="28" y="356" font-size="11" fill="#8b877c">$64</text>
+<circle cx="34" cy="376" r="6" fill="#8f9c7c" stroke="#161614"/><circle cx="50" cy="376" r="6" fill="#cfc4ab"/><circle cx="66" cy="376" r="6" fill="#161614"/>
+
+<!-- card 2: second image on tap/swipe -->
+<rect x="184" y="130" width="160" height="262" rx="16" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="190" y="136" width="148" height="180" rx="12" fill="#efe3d6"/>
+<g transform="translate(198 160) scale(3)"><path d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z" fill="#b5835f"/></g>
+<g class="tc-b">
+  <rect x="190" y="136" width="148" height="180" rx="12" fill="url(#tc-m-model)"/>
+  <g transform="translate(199 140) scale(.55)">
+    <circle cx="118" cy="76" r="17" fill="#e6cdb3"/>
+    <rect x="112" y="90" width="12" height="9" fill="#e6cdb3"/>
+    <path d="M84 98h68l18 14 8 84-16 2-6-66v76H80v-76l-6 66-16-2 8-84z" fill="#b5835f"/>
+    <g stroke="#9c6e4e" stroke-width="2"><path d="M92 110v90M102 110v90M134 110v90M144 110v90"/></g>
+    <path d="M118 100v106" stroke="#8d6145" stroke-width="2"/>
+    <path d="M82 204h72l-4 92h-26l-6-68-6 68H86z" fill="#5d5a52"/>
+  </g>
+</g>
+<g clip-path="url(#tc-m-clip)"><rect class="tc-sh" x="214" y="110" width="70" height="240" fill="url(#tc-m-sheen)" transform="rotate(18 185 230)"/></g>
+<circle class="tc-d1" cx="258" cy="306" r="3" fill="#161614" opacity=".35"/><circle class="tc-d2" cx="270" cy="306" r="3" fill="#161614"/>
+<circle cx="322" cy="300" r="12" fill="#161614"/><path d="M316.5 300h11M322 294.5v11" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="196" y="338" font-size="12" font-weight="600" fill="#161614">Cord Overshirt</text>
+<text x="196" y="356" font-size="11" fill="#8b877c">$118</text>
+<circle cx="202" cy="376" r="6" fill="#b5835f" stroke="#161614"/><circle cx="218" cy="376" r="6" fill="#5d5a52"/><circle cx="234" cy="376" r="6" fill="#efe6c9"/>
+
+<!-- card 3 -->
+<rect x="16" y="404" width="160" height="262" rx="16" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="22" y="410" width="148" height="180" rx="12" fill="#efe6d6"/>
+<g transform="translate(30 434) scale(3)"><path d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z" fill="#cfc4ab"/></g>
+<text x="28" y="612" font-size="12" font-weight="600" fill="#161614">Merino Crew</text>
+<text x="28" y="630" font-size="11" fill="#8b877c">$84</text>
+<circle cx="34" cy="650" r="6" fill="#cfc4ab" stroke="#161614"/><circle cx="50" cy="650" r="6" fill="#b3c6a8"/><circle cx="66" cy="650" r="6" fill="#aebccf"/>
+
+<!-- card 4 -->
+<rect x="184" y="404" width="160" height="262" rx="16" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="190" y="410" width="148" height="180" rx="12" fill="#f0e4d8"/>
+<path d="M230 484h68l-7 84h-54z" fill="#d9cb9c"/><path d="M248 484v-16a16 16 0 0 1 32 0v16" fill="none" stroke="#c9b886" stroke-width="4"/>
+<text x="196" y="612" font-size="12" font-weight="600" fill="#161614">Canvas Tote</text>
+<text x="196" y="630" font-size="11" fill="#8b877c">$42</text>
+<circle cx="202" cy="650" r="6" fill="#d9cb9c" stroke="#161614"/><circle cx="218" cy="650" r="6" fill="#161614"/>
+</g>
+</svg>

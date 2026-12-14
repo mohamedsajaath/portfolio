@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Best-Seller Charts mobile preview">
+<defs>
+<filter id="bc-sh" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#161614" flood-opacity=".07"/></filter>
+<linearGradient id="bc-hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe3d3"/><stop offset="1" stop-color="#d9c4ae"/></linearGradient>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.bc-up{animation:bc-bob 1.8s ease-in-out infinite}@keyframes bc-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}.bc-new{transform-box:fill-box;transform-origin:50% 50%;animation:bc-pop 2.4s ease-in-out infinite}@keyframes bc-pop{0%,60%,100%{transform:scale(1)}75%{transform:scale(1.14)}}.bc-add{animation:bc-ok 4s ease-in-out infinite}@keyframes bc-ok{0%,55%,100%{opacity:0}62%,90%{opacity:1}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text><g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/><rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+<rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><path d="M0 86.5H360" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+<text x="16" y="118" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">THE CHART · WEEK 50</text>
+<text x="16" y="150" font-family="Georgia, serif" font-size="27" fill="#161614">Top 10 this week</text>
+<!-- #1 -->
+<rect x="16" y="168" width="328" height="152" rx="16" fill="#161614"/>
+<rect x="30" y="182" width="124" height="124" rx="11" fill="url(#bc-hero)"/>
+<ellipse cx="92" cy="290" rx="38" ry="5" fill="#161614" opacity=".08"/>
+<rect x="70" y="232" width="44" height="56" rx="8" fill="#d4b5a5"/>
+<rect x="66" y="222" width="52" height="12" rx="4" fill="#bf9a88"/>
+<rect x="77" y="248" width="30" height="22" rx="3" fill="#f5f2ea"/>
+<text x="92" y="262.5" font-family="Georgia, serif" font-size="8.5" fill="#8b877c" text-anchor="middle">Fig</text>
+<text x="168" y="224" font-family="Georgia, serif" font-size="46" fill="#c1ff72">1</text>
+<text x="200" y="204" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#a9a598">NO. 1</text>
+<text x="200" y="220" font-size="10" fill="#f5f2ea">2 weeks on top</text>
+<text x="168" y="252" font-size="13.5" font-weight="600" fill="#f5f2ea">Fig Leaf Candle</text>
+<text x="168" y="268" font-size="10.5" fill="#a9a598">Soy wax · 60 hr burn</text>
+<text x="168" y="299" font-size="13.5" fill="#f5f2ea">$38</text>
+<rect x="244" y="280" width="86" height="28" rx="14" fill="#c1ff72"/>
+<text x="287" y="298" font-size="11" font-weight="600" fill="#161614" text-anchor="middle">Quick add</text>
+<!-- rows -->
+<g filter="url(#bc-sh)" fill="#ffffff"><rect x="16" y="334" width="328" height="50" rx="12"/><rect x="16" y="390" width="328" height="50" rx="12"/><rect x="16" y="446" width="328" height="50" rx="12"/><rect x="16" y="502" width="328" height="50" rx="12"/><rect x="16" y="558" width="328" height="50" rx="12"/><rect x="16" y="614" width="328" height="50" rx="12"/></g>
+<g font-family="Georgia, serif" font-size="20" fill="#161614" text-anchor="middle"><text x="36" y="366">2</text><text x="36" y="422">3</text><text x="36" y="478">4</text><text x="36" y="534">5</text><text x="36" y="590">6</text><text x="36" y="646">7</text></g>
+<circle cx="62" cy="359" r="8" fill="#161614"/><path class="bc-up" d="M58 361.5l4-5.5 4 5.5z" fill="#c1ff72"/>
+<rect class="bc-new" x="49" y="408" width="26" height="14" rx="7" fill="#c1ff72"/><text x="62" y="418" font-size="7.5" font-weight="700" fill="#161614" text-anchor="middle">NEW</text>
+<circle cx="62" cy="471" r="8" fill="#ffffff" stroke="#ddd7c9"/><path d="M58.5 471h7" stroke="#8b877c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="62" cy="527" r="8" fill="#ffffff" stroke="#ddd7c9"/><path d="M58 524.5l4 5.5 4-5.5z" fill="#e8964a"/>
+<circle cx="62" cy="583" r="8" fill="#161614"/><path class="bc-up" d="M58 585.5l4-5.5 4 5.5z" fill="#c1ff72"/>
+<circle cx="62" cy="639" r="8" fill="#ffffff" stroke="#ddd7c9"/><path d="M58 636.5l4 5.5 4-5.5z" fill="#e8964a"/>
+<g transform="translate(80 343)"><rect width="32" height="32" rx="7" fill="#e2dccf"/><rect x="8" y="12" width="16" height="15" rx="3" fill="#8f8577"/><rect x="7" y="8" width="18" height="5" rx="2" fill="#6f665a"/></g>
+<g transform="translate(80 399)"><rect width="32" height="32" rx="7" fill="#d9e3d3"/><rect x="10" y="13" width="12" height="14" rx="3" fill="#a9bd9e"/><rect x="13" y="6" width="6" height="7" rx="1.5" fill="#93a988"/></g>
+<g transform="translate(80 455)"><rect width="32" height="32" rx="7" fill="#efe6c9"/><path d="M16 17l-4-11M16 17l0-12M16 17l4-11" stroke="#9e8a6c" stroke-width="1.2" stroke-linecap="round"/><rect x="9" y="16" width="14" height="11" rx="3" fill="#d9cb9c"/></g>
+<g transform="translate(80 511)"><rect width="32" height="32" rx="7" fill="#d6dde8"/><rect x="10" y="13" width="12" height="14" rx="3" fill="#97a6bf"/><rect x="14.5" y="8" width="3" height="5" fill="#7f8fa8"/><path d="M14 8h8" stroke="#7f8fa8" stroke-width="2" stroke-linecap="round"/></g>
+<g transform="translate(80 567)"><rect width="32" height="32" rx="7" fill="#f3e3d0"/><g fill="#e8b98c"><rect x="7" y="8" width="8" height="7" rx="1.5"/><rect x="17" y="8" width="8" height="7" rx="1.5"/><rect x="7" y="17" width="8" height="7" rx="1.5"/><rect x="17" y="17" width="8" height="7" rx="1.5"/></g></g>
+<g transform="translate(80 623)"><rect width="32" height="32" rx="7" fill="#efe6c9"/><path d="M9 24l12-14" stroke="#b8975a" stroke-width="2.4" stroke-linecap="round"/><path d="M19 9l5 2-2 3" fill="none" stroke="#b8975a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g font-size="12" font-weight="600" fill="#161614"><text x="122" y="356">Cedar &amp; Smoke Candle</text><text x="122" y="412">Linen Room Spray</text><text x="122" y="468">Amber Reed Diffuser</text><text x="122" y="524">Sea Salt Hand Wash</text><text x="122" y="580">Neroli Wax Melts</text><text x="122" y="636">Wick Trimmer</text></g>
+<g font-size="10" fill="#8b877c"><text x="122" y="371">Up 3 · $38</text><text x="122" y="427">New entry · $24</text><text x="122" y="483">8 weeks · $46</text><text x="122" y="539">Down 2 · $18</text><text x="122" y="595">Up 1 · $14</text><text x="122" y="651">Down 1 · $22</text></g>
+<g fill="#161614"><circle cx="318" cy="359" r="13"/><circle cx="318" cy="415" r="13"/><circle cx="318" cy="471" r="13"/><circle cx="318" cy="527" r="13"/><circle cx="318" cy="583" r="13"/><circle cx="318" cy="639" r="13"/></g>
+<path d="M318 353v12M312 359h12M318 409v12M312 415h12M318 465v12M312 471h12M318 521v12M312 527h12M318 577v12M312 583h12M318 633v12M312 639h12" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<g class="bc-add" opacity="0"><circle cx="318" cy="415" r="13" fill="#c1ff72"/><path d="M312 415.5l4 4 7.5-8" fill="none" stroke="#161614" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="16" y="676" width="328" height="36" rx="18" fill="none" stroke="#161614"/>
+<text x="180" y="698.5" font-size="12" font-weight="600" fill="#161614" text-anchor="middle">See 8–10 in the chart</text>
+</g>
+</svg>

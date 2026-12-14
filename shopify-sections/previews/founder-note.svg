@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Founder's Letter preview">
+<defs>
+<filter id="fn-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#161614" flood-opacity=".08"/></filter>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.fn-sig{stroke-dasharray:1;animation:fn-draw 5s ease-in-out infinite}@keyframes fn-draw{0%,8%{stroke-dashoffset:1}55%,100%{stroke-dashoffset:0}}}</style>
+<rect width="640" height="400" fill="#f5f2ea"/>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="34" fill="#ffffff" opacity=".7"/>
+<line x1="0" y1="34.5" x2="640" y2="34.5" stroke="#ddd7c9"/>
+<circle cx="32" cy="17" r="6" fill="#161614"/><rect x="42" y="13" width="34" height="8" rx="4" fill="#161614"/>
+<rect x="250" y="15" width="30" height="4" rx="2" fill="#ddd7c9"/><rect x="292" y="15" width="38" height="4" rx="2" fill="#ddd7c9"/><rect x="342" y="15" width="26" height="4" rx="2" fill="#ddd7c9"/>
+<circle cx="592" cy="17" r="5" fill="none" stroke="#ddd7c9" stroke-width="1.5"/><circle cx="612" cy="17" r="5" fill="none" stroke="#ddd7c9" stroke-width="1.5"/>
+
+<!-- paper -->
+<rect x="56" y="54" width="528" height="326" rx="12" fill="#fffdf8" stroke="#ddd7c9" filter="url(#fn-sh)"/>
+<path d="M556 54h16a12 12 0 0 1 12 12v16z" fill="#f1ece0"/>
+
+<!-- polaroid -->
+<g transform="rotate(-3 168 190)">
+<rect x="84" y="84" width="168" height="206" rx="4" fill="#fff" stroke="#ddd7c9" filter="url(#fn-sh)"/>
+<rect x="94" y="94" width="148" height="152" rx="2" fill="#d9e3d3"/>
+<circle cx="200" cy="130" r="26" fill="#fff" opacity=".45"/>
+<rect x="94" y="208" width="148" height="38" fill="#c3d2bc"/>
+<rect x="94" y="206" width="148" height="3" fill="#a3b89c"/>
+<path d="M126 206c-6-10-4-22 4-28M131 206c2-14 10-26 20-30M128 206c-12-6-18-16-16-26" fill="none" stroke="#7f9878" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="130" cy="178" rx="5" ry="10" transform="rotate(20 130 178)" fill="#8fa688"/>
+<ellipse cx="150" cy="176" rx="5" ry="10" transform="rotate(60 150 176)" fill="#8fa688"/>
+<ellipse cx="112" cy="180" rx="4.5" ry="9" transform="rotate(-30 112 180)" fill="#8fa688"/>
+<path d="M118 206l2-14h20l2 14z" fill="#8fa688"/>
+<rect x="168" y="168" width="40" height="10" rx="3" fill="#7f9878"/>
+<rect x="170" y="176" width="36" height="32" rx="6" fill="#8fa688"/>
+<rect x="170" y="186" width="36" height="10" fill="#d9e3d3" opacity=".6"/>
+<rect x="212" y="186" width="16" height="22" rx="4" fill="#a3b89c"/>
+<text x="168" y="272" font-family="Georgia, serif" font-style="italic" font-size="11" fill="#8b877c" text-anchor="middle">The first batch, 2019</text>
+<rect x="138" y="76" width="60" height="16" fill="#efe6c9" opacity=".85" transform="rotate(4 168 84)"/>
+</g>
+
+<!-- letter -->
+<text x="292" y="96" font-size="9.5" font-weight="600" fill="#8b877c" letter-spacing="2">A NOTE FROM OUR FOUNDER</text>
+<text x="292" y="128" font-family="Georgia, serif" font-style="italic" font-size="25" fill="#161614">Why we started</text>
+<g font-family="Georgia, serif" font-size="12.5" fill="#3b3a35">
+<text x="292" y="158">I started this at my kitchen table,</text>
+<text x="292" y="177">mixing small batches for friends who</text>
+<text x="292" y="196">couldn't find skincare that felt gentle</text>
+<text x="292" y="215">and honest. Every jar is still poured</text>
+<text x="292" y="234">by hand in our little studio.</text>
+<text x="292" y="259">Thank you for being part of it.</text>
+</g>
+<text x="292" y="286" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#8b877c">With love,</text>
+<path class="fn-sig" pathLength="1" d="M296 330c6-16 10-30 13-28 3 2-2 24 0 26 3 1 10-28 14-26 3 2-1 22 2 24 4 2 7-14 12-15-7 1-10 13-4 14 5 1 7-11 9-13 0 6 0 13 4 13 4 0 6-10 8-12 2 9-1 26-7 30-6 4-8-3-1-8 10-7 18-12 26-15-6 1-9 11-3 12 5 1 7-10 9-12 0 6 1 12 6 12 12 0 34-10 70-18" fill="none" stroke="#161614" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="292" y1="342.5" x2="470" y2="342.5" stroke="#ddd7c9"/>
+<text x="292" y="360" font-size="10.5" font-weight="600" fill="#161614">Maya <tspan font-weight="400" fill="#8b877c">· Founder &amp; formulator</tspan></text>
+<g transform="rotate(-12 530 318)"><circle cx="530" cy="318" r="27" fill="none" stroke="#161614" stroke-width="1" stroke-dasharray="2 3"/>
+<circle cx="530" cy="318" r="23" fill="#c1ff72"/>
+<text x="530" y="315" font-size="9" font-weight="800" fill="#161614" text-anchor="middle" letter-spacing=".6">SMALL</text>
+<text x="530" y="326" font-size="9" font-weight="800" fill="#161614" text-anchor="middle" letter-spacing=".6">BATCH</text></g>
+</g>
+</svg>

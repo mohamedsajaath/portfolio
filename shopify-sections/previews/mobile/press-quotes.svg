@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Press Wall with Quote Reveal mobile preview">
+<defs>
+<filter id="pq-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#161614" flood-opacity=".07"/></filter>
+<clipPath id="pq-row"><rect x="17" y="420" width="326" height="60"/></clipPath>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.pq-prog{transform-box:view-box;transform-origin:152px 466px;animation:pq-fill 5s linear infinite}@keyframes pq-fill{0%{transform:scaleX(0);opacity:1}90%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="26" y="22" font-size="13" font-weight="600" fill="#161614">9:41</text>
+<g fill="#161614"><rect x="284" y="16" width="3" height="6" rx="1"/><rect x="289" y="14" width="3" height="8" rx="1"/><rect x="294" y="12" width="3" height="10" rx="1"/><rect x="299" y="10" width="3" height="12" rx="1" opacity=".3"/><rect x="312" y="10" width="22" height="12" rx="3.5" fill="none" stroke="#161614" stroke-opacity=".4"/><rect x="314" y="12" width="15" height="8" rx="2"/><rect x="335.5" y="14" width="2" height="4" rx="1" opacity=".4"/></g>
+<rect y="34" width="360" height="52" fill="#fff"/><line x1="0" y1="85.5" x2="360" y2="85.5" stroke="#ddd7c9"/>
+<path d="M20 53h18M20 60h18M20 67h12" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="161" cy="60" r="6" fill="#161614"/><rect x="171" y="56" width="34" height="8" rx="4" fill="#161614"/>
+<circle cx="300" cy="59" r="6" fill="none" stroke="#161614" stroke-width="1.6"/><path d="M304.5 63.5l4 4" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M326 54h16l-1.5 15h-13z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M330 54a4 4 0 0 1 8 0" fill="none" stroke="#161614" stroke-width="1.6"/>
+
+<rect x="16" y="104" width="328" height="396" rx="14" fill="#fff" stroke="#ddd7c9" filter="url(#pq-sh)"/>
+<text x="180" y="144" font-size="10" font-weight="600" fill="#8b877c" text-anchor="middle" letter-spacing="2.5">AS SEEN IN</text>
+<circle cx="180" cy="184" r="18" fill="#c1ff72"/>
+<text x="180" y="206" font-family="Georgia, serif" font-size="38" fill="#161614" text-anchor="middle">“</text>
+<g font-family="Georgia, serif" font-size="24" fill="#161614" text-anchor="middle">
+<text x="180" y="250">The only serum I've</text>
+<text x="180" y="282">repurchased five</text>
+<text x="180" y="314">times this year.”</text>
+</g>
+<text x="180" y="350" font-size="10" fill="#8b877c" text-anchor="middle" letter-spacing="1.2">THE DAILY EDIT · BEAUTY ISSUE</text>
+<text x="180" y="376" font-size="12" font-weight="600" fill="#161614" text-anchor="middle" text-decoration="underline">Read the article →</text>
+
+<path d="M32 404.5H172l8-8 8 8H328" fill="none" stroke="#ddd7c9"/>
+
+<!-- logo swipe row, centred snap -->
+<g clip-path="url(#pq-row)">
+<g fill="#8b877c" opacity=".55">
+<circle cx="40" cy="446" r="5.5" fill="none" stroke="#8b877c" stroke-width="2.2"/>
+<text x="51" y="450.5" font-size="13" font-weight="800" letter-spacing="2.5">NOON</text>
+<text x="314" y="451" font-family="Georgia, serif" font-size="15" font-style="italic" text-anchor="middle">Modern Home</text>
+</g>
+<text x="180" y="451" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#161614" text-anchor="middle">The Daily Edit</text>
+<rect x="40" y="466" width="56" height="3" rx="1.5" fill="#ddd7c9"/>
+<rect x="152" y="466" width="56" height="3" rx="1.5" fill="#ddd7c9"/>
+<rect class="pq-prog" x="152" y="466" width="56" height="3" rx="1.5" fill="#c1ff72" transform="matrix(.55 0 0 1 68.4 0)"/>
+<rect x="286" y="466" width="56" height="3" rx="1.5" fill="#ddd7c9"/>
+</g>
+<!-- tap hint -->
+<circle cx="204" cy="484" r="13" fill="none" stroke="#161614" stroke-opacity=".25" stroke-width="1.2"/>
+<circle cx="204" cy="484" r="8" fill="#161614" opacity=".14"/>
+<circle cx="204" cy="484" r="4.5" fill="#fff" stroke="#161614" stroke-width="1.5"/>
+
+<text x="180" y="528" font-size="10.5" fill="#8b877c" text-anchor="middle">Swipe the logos · tap one to see its headline</text>
+<g fill="#ddd7c9"><circle cx="166" cy="546" r="3"/><circle cx="194" cy="546" r="3"/><circle cx="208" cy="546" r="3"/></g>
+<rect x="174" y="543" width="14" height="6" rx="3" fill="#161614"/>
+
+<!-- next section (cut off) -->
+<line x1="16" y1="578.5" x2="344" y2="578.5" stroke="#ddd7c9"/>
+<text x="16" y="612" font-size="17" font-weight="700" fill="#161614">Shop the serum</text>
+<rect x="16" y="628" width="328" height="140" rx="14" fill="#efe6c9"/>
+<rect x="166" y="652" width="28" height="60" rx="8" fill="#cdbd8e"/><rect x="172" y="640" width="16" height="14" rx="3" fill="#b3a06a"/>
+</g>
+</svg>

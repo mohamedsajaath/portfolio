@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Bento Promo Grid mobile preview">
+<defs>
+  <linearGradient id="bg-m-sage" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3eadc"/><stop offset="1" stop-color="#b7c8aa"/></linearGradient>
+  <linearGradient id="bg-m-clay" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e0d6"/><stop offset="1" stop-color="#d9b9a8"/></linearGradient>
+  <linearGradient id="bg-m-vid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a4a3a"/><stop offset="1" stop-color="#161614"/></linearGradient>
+  <linearGradient id="bg-m-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5f2ea" stop-opacity="0"/><stop offset="1" stop-color="#f5f2ea" stop-opacity=".92"/></linearGradient>
+  <clipPath id="bg-m-big"><rect x="16" y="134" width="328" height="240" rx="18"/></clipPath>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.bg-zoom{transform-box:view-box;transform-origin:180px 210px;animation:bg-z 9s ease-in-out infinite}@keyframes bg-z{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}.bg-prog{transform-box:view-box;transform-origin:198px 0;animation:bg-p 6s linear infinite}@keyframes bg-p{0%{transform:scaleX(.35)}100%{transform:scaleX(1)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="24" y="22" font-size="13" font-weight="600">9:41</text><rect x="284" y="18" width="3" height="5" rx="1" fill="#161614"/><rect x="289" y="16" width="3" height="7" rx="1" fill="#161614"/><rect x="294" y="14" width="3" height="9" rx="1" fill="#161614"/><rect x="299" y="12" width="3" height="11" rx="1" fill="#161614" opacity=".35"/><rect x="309.5" y="12.5" width="22" height="11" rx="3" fill="none" stroke="#161614" opacity=".5"/><rect x="312" y="15" width="15" height="6" rx="1.5" fill="#161614"/><rect x="333" y="16" width="2" height="4" rx="1" fill="#161614" opacity=".5"/>
+<rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><line x1="0" y1="86.5" x2="360" y2="86.5" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><path d="M321.5 55.5h17l-1.6 14.5h-13.8z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M326 55.5v-1.5a4 4 0 0 1 8 0v1.5" fill="none" stroke="#161614" stroke-width="1.6"/>
+
+<text x="16" y="118" font-family="Georgia, serif" font-size="20" fill="#161614">This week at Fernhill</text>
+<text x="344" y="117" font-size="11" fill="#161614" text-anchor="end">Shop all →</text>
+
+<g clip-path="url(#bg-m-big)">
+  <rect x="16" y="134" width="328" height="240" fill="url(#bg-m-sage)"/>
+  <g class="bg-zoom"><g transform="translate(20 42) scale(.9)">
+    <path d="M62 118.5H288" stroke="#8b877c" stroke-width="3" stroke-linecap="round"/>
+    <g fill="none" stroke="#8b877c" stroke-width="1.6"><path d="M108 119v8M108 127l-22 12h44z"/><path d="M178 119v8M178 127l-22 12h44z"/><path d="M248 119v8M248 127l-22 12h44z"/></g>
+    <path d="M88 136l20-6 20 6 14 30-12 6-6-12v96H92v-96l-6 12-12-6z" fill="#efe6c9"/>
+    <path d="M158 136l20-6 20 6 14 30-12 6-6-12v104h-32V160l-6 12-12-6z" fill="#ffffff"/>
+    <path d="M228 136l20-6 20 6 14 30-12 6-6-12v90h-32v-90l-6 12-12-6z" fill="#d4b5a5"/>
+  </g></g>
+  <rect x="16" y="250" width="328" height="124" fill="url(#bg-m-fade)"/>
+</g>
+<text x="36" y="296" font-size="10" font-weight="600" letter-spacing="1.6" fill="#6f8566">NEW SEASON</text>
+<text x="36" y="323" font-family="Georgia, serif" font-size="25" fill="#161614">The Linen Edit</text>
+<rect x="36" y="334" width="98" height="28" rx="14" fill="#161614"/>
+<text x="85" y="352" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">Shop linen</text>
+
+<rect x="16" y="384" width="160" height="168" rx="18" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="26" y="394" width="140" height="96" rx="12" fill="#efe6d6"/>
+<path d="M114 430a10 10 0 0 1 0 20" fill="none" stroke="#bf9a88" stroke-width="4"/>
+<rect x="80" y="424" width="36" height="40" rx="6" fill="#d4b5a5"/><rect x="80" y="424" width="36" height="5" rx="2.5" fill="#bf9a88"/>
+<text x="28" y="514" font-size="12" font-weight="600" fill="#161614">Ridge Mug</text>
+<text x="28" y="533" font-size="11" fill="#8b877c">$28</text>
+<circle cx="150" cy="526" r="13" fill="#161614"/><path d="M144.5 526h11M150 520.5v11" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+
+<rect x="184" y="384" width="160" height="168" rx="18" fill="url(#bg-m-vid)"/>
+<g stroke="#c9b886" stroke-opacity=".5" stroke-width="1.2"><path d="M204 402v80M216 402v80M228 402v80M240 402v80M252 402v80M264 402v80M276 402v80M288 402v80M300 402v80M312 402v80M324 402v80"/></g>
+<path d="M196 440h136" stroke="#d4b5a5" stroke-width="6" opacity=".7"/>
+<circle cx="264" cy="448" r="18" fill="#ffffff" opacity=".92"/><path d="M258.5 439.5v17l13.5-8.5z" fill="#161614"/>
+<rect x="302" y="394" width="32" height="17" rx="8.5" fill="#161614" opacity=".6"/><text x="318" y="406" font-size="9.5" fill="#ffffff" text-anchor="middle">0:42</text>
+<text x="198" y="518" font-size="12" font-weight="600" fill="#ffffff">Behind the loom</text>
+<rect x="198" y="532" width="132" height="3" rx="1.5" fill="#ffffff" opacity=".2"/>
+<rect class="bg-prog" x="198" y="532" width="132" height="3" rx="1.5" fill="#c1ff72"/>
+
+<rect x="16" y="562" width="160" height="140" rx="18" fill="#c1ff72"/>
+<text x="34" y="612" font-size="36" font-weight="700" fill="#161614" letter-spacing="-1">4.9</text>
+<g fill="#161614" transform="translate(-306 324)"><path d="M346 306l2 4.2 4.6.6-3.3 3.2.8 4.6-4.1-2.2-4.1 2.2.8-4.6-3.3-3.2 4.6-.6z"/><path d="M360 306l2 4.2 4.6.6-3.3 3.2.8 4.6-4.1-2.2-4.1 2.2.8-4.6-3.3-3.2 4.6-.6z"/><path d="M374 306l2 4.2 4.6.6-3.3 3.2.8 4.6-4.1-2.2-4.1 2.2.8-4.6-3.3-3.2 4.6-.6z"/><path d="M388 306l2 4.2 4.6.6-3.3 3.2.8 4.6-4.1-2.2-4.1 2.2.8-4.6-3.3-3.2 4.6-.6z"/><path d="M402 306l2 4.2 4.6.6-3.3 3.2.8 4.6-4.1-2.2-4.1 2.2.8-4.6-3.3-3.2 4.6-.6z"/></g>
+<text x="34" y="676" font-size="11" fill="#161614">from 12,480 reviews</text>
+
+<rect x="184" y="562" width="160" height="140" rx="18" fill="url(#bg-m-clay)"/>
+<text x="200" y="590" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b5f4a">COLLECTION</text>
+<text x="200" y="616" font-family="Georgia, serif" font-size="20" fill="#161614">Bedding</text>
+<rect x="276" y="628" width="54" height="14" rx="5" fill="#ffffff" opacity=".8"/>
+<rect x="272" y="642" width="60" height="15" rx="5" fill="#efe6c9"/>
+<rect x="277" y="657" width="52" height="14" rx="5" fill="#d9e3d3"/>
+<rect x="270" y="671" width="62" height="17" rx="5" fill="#c9a593"/>
+<text x="200" y="686" font-size="10.5" fill="#161614">86 items →</text>
+</g>
+</svg>
