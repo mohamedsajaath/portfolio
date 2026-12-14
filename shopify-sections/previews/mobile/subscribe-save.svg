@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Subscribe &amp; Save Toggle mobile preview">
+<defs><linearGradient id="ss-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe7d8"/><stop offset="1" stop-color="#e0d3bd"/></linearGradient><filter id="ss-sh" x="-10%" y="-20%" width="120%" height="140%"><feDropShadow dx="0" dy="-4" stdDeviation="8" flood-color="#161614" flood-opacity=".08"/></filter></defs>
+<style>@media (prefers-reduced-motion: no-preference){.ss-pill{animation:ss-move 7s cubic-bezier(.5,0,.2,1) infinite}@keyframes ss-move{0%,18%{transform:translateX(-101px)}28%,58%{transform:translateX(0)}68%,88%{transform:translateX(101px)}98%,100%{transform:translateX(-101px)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="24" y="22" font-size="13" font-weight="600" fill="#161614">9:41</text><rect x="284" y="18" width="3" height="5" rx="1" fill="#161614"/><rect x="289" y="16" width="3" height="7" rx="1" fill="#161614"/><rect x="294" y="14" width="3" height="9" rx="1" fill="#161614"/><rect x="299" y="12" width="3" height="11" rx="1" fill="#161614" opacity=".35"/><rect x="309.5" y="12.5" width="22" height="11" rx="3" fill="none" stroke="#161614" opacity=".5"/><rect x="312" y="15" width="15" height="6" rx="1.5" fill="#161614"/><rect x="333" y="16" width="2" height="4" rx="1" fill="#161614" opacity=".5"/><rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><line x1="0" y1="86.5" x2="360" y2="86.5" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.8" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><path d="M321.5 55.5h17l-1.6 14.5h-13.8z" fill="none" stroke="#161614" stroke-width="1.6" stroke-linejoin="round"/><path d="M326 55.5v-1.5a4 4 0 0 1 8 0v1.5" fill="none" stroke="#161614" stroke-width="1.6"/>
+<rect x="16" y="98" width="328" height="214" rx="14" fill="url(#ss-bg)"/>
+<g transform="translate(180 205) scale(.72) translate(-162 -225)">
+<ellipse cx="162" cy="334" rx="78" ry="8" fill="#161614" opacity=".08"/>
+<path d="M110 142H214L222 332H102Z" fill="#b89f7e"/><path d="M106 118H218L214 142H110Z" fill="#9c8364"/><path d="M118 118L124 106H200L206 118Z" fill="#b89f7e"/>
+<rect x="124" y="196" width="76" height="84" rx="6" fill="#f5f2ea"/><circle cx="162" cy="222" r="11" fill="none" stroke="#9c8364" stroke-width="1.5"/><path d="M162 213c-4 6-4 12 0 18" fill="none" stroke="#9c8364" stroke-width="1.4"/>
+<text x="162" y="252" font-size="8" font-weight="700" fill="#161614" text-anchor="middle" letter-spacing="1.4">HOUSE</text><text x="162" y="264" font-size="7" fill="#8b877c" text-anchor="middle" letter-spacing="1">BLEND · 340G</text>
+</g>
+<g fill="#7c6449"><ellipse cx="66" cy="286" rx="6" ry="4.2" transform="rotate(-20 66 286)"/><ellipse cx="292" cy="282" rx="6" ry="4.2" transform="rotate(25 292 282)"/><ellipse cx="306" cy="294" rx="6" ry="4.2" transform="rotate(-35 306 294)"/></g>
+<rect x="28" y="110" width="74" height="22" rx="11" fill="#161614"/><text x="65" y="125" font-size="10" font-weight="600" fill="#c1ff72" text-anchor="middle">Subscribe</text>
+<circle cx="168" cy="300" r="3" fill="#161614"/><circle cx="180" cy="300" r="3" fill="#161614" opacity=".25"/><circle cx="192" cy="300" r="3" fill="#161614" opacity=".25"/>
+<text x="16" y="338" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6">HEARTH ROASTERS</text>
+<text x="16" y="364" font-size="22" fill="#161614" font-family="Georgia, serif">House Blend Coffee</text>
+<rect x="16" y="380" width="328" height="48" rx="12" fill="#ffffff" stroke="#ddd7c9"/>
+<circle cx="38" cy="404" r="7.5" fill="#ffffff" stroke="#b9b4a6" stroke-width="1.4"/>
+<text x="56" y="408.5" font-size="13" fill="#161614">One-time purchase</text><text x="328" y="408.5" font-size="13" fill="#161614" text-anchor="end">$18.00</text>
+<rect x="16" y="438" width="328" height="186" rx="12" fill="#ffffff" stroke="#161614" stroke-width="1.5"/>
+<circle cx="38" cy="464" r="7.5" fill="#ffffff" stroke="#161614" stroke-width="1.4"/><circle cx="38" cy="464" r="4" fill="#161614"/>
+<text x="56" y="468.5" font-size="13" fill="#161614" font-weight="700">Subscribe &amp; save</text>
+<rect x="56" y="478" width="58" height="18" rx="9" fill="#161614"/><text x="85" y="490.5" font-size="9.5" font-weight="700" fill="#c1ff72" text-anchor="middle">Save 15%</text>
+<text x="328" y="468.5" font-size="13" fill="#161614" font-weight="700" text-anchor="end">$15.30</text>
+<text x="328" y="484" font-size="10" fill="#a9a598" text-anchor="end" text-decoration="line-through">$18.00</text>
+<text x="32" y="516" font-size="10.5" fill="#8b877c">Deliver every</text>
+<rect x="32" y="526" width="94" height="36" rx="18" fill="#f5f2ea" stroke="#ddd7c9"/><rect x="133" y="526" width="94" height="36" rx="18" fill="#f5f2ea" stroke="#ddd7c9"/><rect x="234" y="526" width="94" height="36" rx="18" fill="#f5f2ea" stroke="#ddd7c9"/>
+<rect class="ss-pill" x="133" y="526" width="94" height="36" rx="18" fill="#c1ff72" stroke="#161614"/>
+<g font-size="12" fill="#161614" text-anchor="middle"><text x="79" y="548">2 weeks</text><text x="180" y="548" font-weight="600">4 weeks</text><text x="281" y="548">6 weeks</text></g>
+<g fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M33 583l3 3 5-6"/><path d="M33 605l3 3 5-6"/></g>
+<g font-size="11" fill="#161614"><text x="48" y="587">Skip, pause or cancel any time</text><text x="48" y="609">Free shipping on every delivery</text></g>
+<rect x="0" y="640" width="360" height="80" fill="#ffffff" filter="url(#ss-sh)"/>
+<rect x="16" y="652" width="328" height="46" rx="23" fill="#161614"/>
+<text x="180" y="680" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">Subscribe · $15.30 every 4 weeks</text>
+<text x="180" y="713" font-size="9.5" fill="#8b877c" text-anchor="middle">You save $2.70 on every bag</text>
+</g>
+</svg>

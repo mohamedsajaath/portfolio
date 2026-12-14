@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Shop the Room: Day / Night preview">
+<defs>
+  <filter id="ss-sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#161614" flood-opacity=".2"/></filter>
+  <linearGradient id="ss-day" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1e9da"/><stop offset="1" stop-color="#e0d1ba"/></linearGradient>
+  <linearGradient id="ss-night" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3149"/><stop offset="1" stop-color="#1a1f33"/></linearGradient>
+  <linearGradient id="ss-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe0ec"/><stop offset="1" stop-color="#f1f5f4"/></linearGradient>
+  <linearGradient id="ss-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="ss-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset=".45" stop-color="#e8964a" stop-opacity=".25"/><stop offset="1" stop-color="#e8964a" stop-opacity="0"/></radialGradient>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.ss-n{animation:ss-n 8s ease-in-out infinite}.ss-d{animation:ss-d 8s ease-in-out infinite}.ss-k{animation:ss-k 8s ease-in-out infinite}@keyframes ss-n{0%,40%{opacity:0}50%,88%{opacity:1}98%,100%{opacity:0}}@keyframes ss-d{0%,40%{opacity:1}50%,88%{opacity:0}98%,100%{opacity:1}}@keyframes ss-k{0%,40%{transform:translateX(0)}50%,88%{transform:translateX(56px)}98%,100%{transform:translateX(0)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<!-- walls -->
+<rect y="36" width="640" height="364" fill="url(#ss-day)"/>
+<rect class="ss-n" opacity="0" y="36" width="640" height="364" fill="url(#ss-night)"/>
+<!-- window -->
+<rect x="426" y="96" width="150" height="160" rx="4" fill="#ffffff"/>
+<rect x="434" y="104" width="134" height="144" fill="url(#ss-sky)"/>
+<g class="ss-n" opacity="0"><rect x="434" y="104" width="134" height="144" fill="#0e1326"/><path d="M540 128a14 14 0 1 0 10 24 11 11 0 1 1-10-24z" fill="#f1e9da"/><g fill="#f1e9da"><circle cx="458" cy="124" r="1.2"/><circle cx="480" cy="150" r="1"/><circle cx="512" cy="118" r="1.2"/><circle cx="470" cy="196" r="1"/><circle cx="548" cy="200" r="1.2"/></g></g>
+<path d="M501 104v144M434 176h134" stroke="#ffffff" stroke-width="5"/>
+<path class="ss-d" d="M434 256h134l40 144H360z" fill="url(#ss-beam)"/>
+<!-- floor -->
+<rect y="330" width="640" height="70" fill="#d6c3a3"/>
+<ellipse cx="300" cy="352" rx="190" ry="20" fill="#e9dcc6"/>
+<!-- arc lamp -->
+<ellipse cx="104" cy="332" rx="22" ry="5" fill="#8f7a55"/>
+<path d="M104 330V170q0-60 80-62q40 0 52 22" fill="none" stroke="#a88b5a" stroke-width="3.5"/>
+<path d="M216 128h40l10 26h-60z" fill="#efe6c9"/>
+<path class="ss-n" opacity="0" d="M216 128h40l10 26h-60z" fill="#ffd98f"/>
+<!-- sofa -->
+<rect x="150" y="236" width="280" height="64" rx="18" fill="#93a988"/>
+<rect x="138" y="262" width="304" height="58" rx="16" fill="#a9bd9e"/>
+<rect x="164" y="248" width="66" height="44" rx="12" fill="#efe6c9"/>
+<rect x="352" y="248" width="66" height="44" rx="12" fill="#d4b5a5"/>
+<rect x="154" y="318" width="10" height="16" rx="3" fill="#6f8566"/><rect x="416" y="318" width="10" height="16" rx="3" fill="#6f8566"/>
+<path d="M250 262h110l-6 32H256z" fill="#c9b886" opacity=".7"/>
+<!-- side table -->
+<rect x="470" y="296" width="70" height="8" rx="3" fill="#8f7a55"/><path d="M478 304v28M532 304v28" stroke="#8f7a55" stroke-width="4"/>
+<path d="M494 296c-6-18 0-34 10-40h6c10 6 16 22 10 40z" fill="#c9a593"/>
+<path d="M506 256c-8-16-4-30 6-38M508 256c6-14 16-20 24-22" fill="none" stroke="#6f8566" stroke-width="1.6"/>
+
+<!-- night tint and lamp glow -->
+<g class="ss-n" opacity="0">
+  <rect y="36" width="640" height="364" fill="#121733" opacity=".38"/>
+  <circle cx="240" cy="190" r="170" fill="url(#ss-glow)"/>
+  <path d="M206 154h60l40 176H166z" fill="#ffd27a" opacity=".12"/>
+</g>
+
+<!-- header -->
+<rect width="640" height="36" fill="#ffffff" opacity=".75"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+
+<!-- copy card -->
+<rect x="24" y="52" width="176" height="74" rx="12" fill="#ffffff" opacity=".92"/>
+<text x="40" y="74" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">SHOP THE ROOM</text>
+<text class="ss-d" x="40" y="99" font-family="Georgia, serif" font-size="19" fill="#161614">Morning light</text>
+<text class="ss-n" opacity="0" x="40" y="99" font-family="Georgia, serif" font-size="19" fill="#161614">After dark</text>
+<text x="40" y="116" font-size="10.5" fill="#8b877c">6 pieces in this room</text>
+
+<!-- toggle -->
+<rect x="484" y="52" width="124" height="32" rx="16" fill="#161614"/>
+<rect class="ss-k" x="488" y="56" width="60" height="24" rx="12" fill="#c1ff72"/>
+<g class="ss-d"><circle cx="503" cy="68" r="3.5" fill="none" stroke="#161614" stroke-width="1.4"/><path d="M503 61.5v1.6M503 72.9v1.6M496.5 68h1.6M507.9 68h1.6" stroke="#161614" stroke-width="1.3" stroke-linecap="round"/><text x="513" y="72" font-size="10.5" font-weight="600" fill="#161614">Day</text><path d="M562 63.5a5 5 0 1 0 5.5 7 4 4 0 0 1-5.5-7z" fill="#f5f2ea"/><text x="572" y="72" font-size="10.5" font-weight="600" fill="#f5f2ea">Night</text></g>
+<g class="ss-n" opacity="0"><circle cx="503" cy="68" r="3.5" fill="none" stroke="#f5f2ea" stroke-width="1.4"/><path d="M503 61.5v1.6M503 72.9v1.6M496.5 68h1.6M507.9 68h1.6" stroke="#f5f2ea" stroke-width="1.3" stroke-linecap="round"/><text x="513" y="72" font-size="10.5" font-weight="600" fill="#f5f2ea">Day</text><path d="M562 63.5a5 5 0 1 0 5.5 7 4 4 0 0 1-5.5-7z" fill="#161614"/><text x="572" y="72" font-size="10.5" font-weight="600" fill="#161614">Night</text></g>
+
+<!-- hotspots -->
+<g filter="url(#ss-sh)" fill="#ffffff"><circle cx="384" cy="270" r="7"/><circle cx="508" cy="276" r="7"/><circle cx="196" cy="268" r="7"/></g>
+<g fill="#161614"><circle cx="384" cy="270" r="2.5"/><circle cx="508" cy="276" r="2.5"/><circle cx="196" cy="268" r="2.5"/></g>
+<circle cx="241" cy="146" r="7.5" fill="#c1ff72" stroke="#161614" stroke-width="1.5"/><circle cx="241" cy="146" r="2.5" fill="#161614"/>
+
+<!-- product card -->
+<g filter="url(#ss-sh)"><rect x="262" y="96" width="150" height="122" rx="12" fill="#ffffff"/><path d="M262 138l-8 8 8 8z" fill="#ffffff"/></g>
+<rect x="272" y="106" width="40" height="40" rx="8" fill="#efe6c9"/>
+<path d="M286 116h12l4 10h-20z" fill="#d9cb9c"/><path d="M292 126v14" stroke="#a88b5a" stroke-width="2"/><rect x="286" y="139" width="12" height="3" rx="1.5" fill="#a88b5a"/>
+<text x="320" y="120" font-size="11" font-weight="600" fill="#161614">Arc Floor Lamp</text>
+<text x="320" y="134" font-size="10" fill="#8b877c">Dimmable</text>
+<text x="320" y="148" font-size="11.5" font-weight="700" fill="#161614">$189</text>
+<g font-size="9.5" text-anchor="middle">
+  <rect x="272" y="158" width="42" height="20" rx="10" fill="#161614"/><text x="293" y="171.5" fill="#ffffff">Brass</text>
+  <rect x="318" y="158" width="42" height="20" rx="10" fill="none" stroke="#ddd7c9"/><text x="339" y="171.5" fill="#161614">Black</text>
+</g>
+<rect x="272" y="186" width="130" height="24" rx="12" fill="#161614"/>
+<text x="337" y="202" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">Quick add +</text>
+</g>
+</svg>

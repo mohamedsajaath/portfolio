@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="What's-in-the-Box Value Stack mobile preview">
+  <defs>
+    <filter id="bc-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#161614" flood-opacity=".08"/></filter>
+    <clipPath id="bc-band"><rect x="16" y="156" width="328" height="150" rx="14"/></clipPath>
+  </defs>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="360" height="720" fill="#f5f2ea"/>
+    <text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text>
+    <g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/>
+      <rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+    <rect y="34" width="360" height="52" fill="#ffffff" opacity=".75"/>
+    <path d="M0 86.5H360" stroke="#ddd7c9"/>
+    <path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="154" y="54.5" width="52" height="11" rx="5.5" fill="#161614"/>
+    <circle cx="290" cy="59" r="5.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M294 63l4 4" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <text x="16" y="124" font-family="Georgia, serif" font-size="23" fill="#161614">What's in the box</text>
+    <text x="16" y="144" font-size="11.5" fill="#8b877c">The Daily Ritual Kit · 4 items</text>
+    <g clip-path="url(#bc-band)">
+      <rect x="16" y="156" width="328" height="150" fill="#efe6c9"/>
+      <g transform="translate(69.75 52) scale(.75)">
+        <circle cx="147" cy="210" r="86" fill="#ffffff" opacity=".35"/>
+        <ellipse cx="147" cy="330" rx="84" ry="9" fill="#d9cb9c" opacity=".6"/>
+        <rect x="94" y="168" width="30" height="96" rx="9" fill="#b9c9b0"/>
+        <rect x="101" y="154" width="16" height="18" rx="3" fill="#93a988"/>
+        <rect x="130" y="186" width="36" height="78" rx="6" fill="#d4b5a5"/>
+        <rect x="138" y="178" width="20" height="10" rx="3" fill="#bf9a88"/>
+        <rect x="170" y="210" width="44" height="54" rx="10" fill="#b4c0d3"/>
+        <rect x="168" y="202" width="48" height="12" rx="5" fill="#97a6bf"/>
+        <path d="M76 246l28-22h86l28 22z" fill="#c9b886"/>
+        <path d="M76 246l-14 26 50 2 14-28z" fill="#e2d4a8"/>
+        <path d="M218 246l14 26-50 2-14-28z" fill="#e2d4a8"/>
+        <rect x="76" y="246" width="142" height="80" rx="4" fill="#d9cb9c"/>
+        <rect x="76" y="246" width="142" height="8" fill="#c9b886"/>
+        <rect x="124" y="278" width="46" height="18" rx="9" fill="#efe6c9"/>
+        <text x="147" y="291" font-size="11" fill="#8b877c" text-anchor="middle" letter-spacing=".8">KIT</text>
+      </g>
+    </g>
+    <!-- value stack -->
+    <g filter="url(#bc-sh)"><rect x="16" y="320" width="328" height="392" rx="14" fill="#ffffff"/></g>
+    <rect x="32" y="336" width="36" height="36" rx="9" fill="#d9e3d3"/>
+    <rect x="44" y="343" width="12" height="23" rx="3" fill="#a9bd9e"/>
+    <text x="80" y="351" font-size="13" font-weight="600" fill="#161614">Gentle Cleanser</text>
+    <text x="80" y="366" font-size="10.5" fill="#8b877c">150 ml</text>
+    <text x="328" y="359" font-size="13" fill="#161614" text-anchor="end">$28</text>
+    <rect x="32" y="388" width="36" height="36" rx="9" fill="#e9d6cc"/>
+    <rect x="43" y="397" width="14" height="21" rx="2" fill="#d4b5a5"/><rect x="46" y="392" width="8" height="6" rx="1" fill="#bf9a88"/>
+    <text x="80" y="403" font-size="13" font-weight="600" fill="#161614">Daily Serum</text>
+    <text x="80" y="418" font-size="10.5" fill="#8b877c">30 ml</text>
+    <text x="328" y="411" font-size="13" fill="#161614" text-anchor="end">$42</text>
+    <rect x="32" y="440" width="36" height="36" rx="9" fill="#d6dde8"/>
+    <rect x="39" y="454" width="22" height="14" rx="4" fill="#b4c0d3"/><rect x="38" y="449" width="24" height="6" rx="2" fill="#97a6bf"/>
+    <text x="80" y="455" font-size="13" font-weight="600" fill="#161614">Night Cream</text>
+    <text x="80" y="470" font-size="10.5" fill="#8b877c">50 ml</text>
+    <text x="328" y="463" font-size="13" fill="#161614" text-anchor="end">$36</text>
+    <rect x="24" y="490" width="312" height="56" rx="11" fill="#f3ffe4" stroke="#c1ff72"/>
+    <rect x="32" y="500" width="36" height="36" rx="9" fill="#efe6c9"/>
+    <path d="M40 511h20l-2 17h-16z" fill="#d9cb9c"/><path d="M45 511a5 5 0 0 1 10 0" fill="none" stroke="#c9b886" stroke-width="1.5"/>
+    <text x="80" y="514" font-size="13" font-weight="600" fill="#161614">Cotton Pouch</text>
+    <rect x="80" y="521" width="46" height="16" rx="8" fill="#c1ff72"/>
+    <text x="103" y="532.5" font-size="9.5" font-weight="600" fill="#161614" text-anchor="middle">BONUS</text>
+    <text x="328" y="523" font-size="13" fill="#161614" text-anchor="end">$14</text>
+    <g stroke="#ddd7c9"><path d="M32 380.5H328M32 432.5H328M32 560.5H328"/></g>
+    <text x="32" y="586" font-size="11.5" fill="#8b877c">Total value</text>
+    <text x="328" y="586" font-size="13" fill="#8b877c" text-anchor="end">$120</text>
+    <path d="M298 581.5h31" stroke="#8b877c" stroke-width="1.2"/>
+    <text x="32" y="620" font-size="13" fill="#161614">Kit price</text>
+    <rect x="186" y="605" width="68" height="20" rx="10" fill="#d17a22"/>
+    <text x="220" y="619" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">Save $41</text>
+    <text x="328" y="624" font-family="Georgia, serif" font-size="26" fill="#161614" text-anchor="end">$79</text>
+    <rect x="32" y="642" width="296" height="46" rx="23" fill="#161614"/>
+    <text x="180" y="669.5" font-size="13" fill="#ffffff" text-anchor="middle">Add the kit to cart</text>
+  </g>
+</svg>

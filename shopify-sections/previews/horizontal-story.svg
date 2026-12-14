@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Horizontal Scroll Story preview">
+<style>@media (prefers-reduced-motion: no-preference){.hs-track{animation:hs-x 6s infinite}@keyframes hs-x{0%,18%{transform:translateX(0);animation-timing-function:cubic-bezier(.45,0,.25,1)}58%,86%{transform:translateX(-320px);animation-timing-function:ease-in}100%{transform:translateX(0)}}.hs-fill{transform-box:view-box;transform-origin:32px 0;animation:hs-f 6s infinite}@keyframes hs-f{0%,18%{transform:scaleX(1);animation-timing-function:cubic-bezier(.45,0,.25,1)}58%,86%{transform:scaleX(1.5);animation-timing-function:ease-in}100%{transform:scaleX(1)}}.hs-thumb{animation:hs-y 6s infinite}@keyframes hs-y{0%,18%{transform:translateY(0);animation-timing-function:cubic-bezier(.45,0,.25,1)}58%,86%{transform:translateY(60px);animation-timing-function:ease-in}100%{transform:translateY(0)}}.hs-n2{animation:hs-o2 6s infinite}.hs-n3{animation:hs-o3 6s infinite}@keyframes hs-o2{0%,36%{opacity:1}42%,92%{opacity:0}98%,100%{opacity:1}}@keyframes hs-o3{0%,36%{opacity:0}42%,92%{opacity:1}98%,100%{opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<text x="32" y="64" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">FROM FLEECE TO SWEATER</text>
+<text class="hs-n2" x="578" y="64" font-size="11" font-weight="600" fill="#161614" text-anchor="end">02</text>
+<text class="hs-n3" x="578" y="64" font-size="11" font-weight="600" fill="#161614" text-anchor="end" opacity="0">03</text>
+<text x="582" y="64" font-size="11" fill="#8b877c">/ 04</text>
+<g class="hs-track">
+<rect x="-150" y="80" width="300" height="180" rx="14" fill="#dfe6d6"/>
+<circle cx="100" cy="124.0" r="16" fill="#f5f2ea" opacity=".8"/>
+<path d="M-150 210.0C-60.0 175.0 30.0 230.0 150 190.0V246a14 14 0 0 1-14 14H-136a14 14 0 0 1-14-14z" fill="#c8d6bd"/>
+<g fill="#ffffff"><circle cx="32.0" cy="200.0" r="14.0"/><circle cx="50.0" cy="194.0" r="17.0"/><circle cx="68.0" cy="200.0" r="14.0"/><circle cx="50.0" cy="208.0" r="14.0"/></g>
+<path d="M38.0 218.0v12.0M62.0 218.0v12.0" stroke="#6f665a" stroke-width="3.0" stroke-linecap="round"/>
+<ellipse cx="86.0" cy="194.0" rx="8.0" ry="10.0" fill="#6f665a"/>
+<text x="-150" y="300" font-family="Georgia, serif" font-size="34" fill="#161614">01</text>
+<text x="-97" y="298" font-family="Georgia, serif" font-size="20" fill="#161614">Sourced</text>
+<text x="-150" y="323" font-size="10.5" fill="#8b877c">Merino from one farm in the Cotswolds,</text>
+<text x="-150" y="339" font-size="10.5" fill="#8b877c">sheared by hand each spring.</text>
+<rect x="170" y="80" width="300" height="180" rx="14" fill="#efe3cc"/>
+<path d="M226.0 230.0L239.0 142.0H261.0L274.0 230.0z" fill="#d9cb9c"/>
+<path d="M230.0 208.0H270.0M234.0 184.0H266.0M237.0 162.0H263.0" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.0"/>
+<rect x="247.5" y="132.0" width="5.0" height="102.0" rx="2.5" fill="#b8ab90"/>
+<path d="M296.0 230.0L309.0 142.0H331.0L344.0 230.0z" fill="#bf9a88"/>
+<path d="M300.0 208.0H340.0M304.0 184.0H336.0M307.0 162.0H333.0" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.0"/>
+<rect x="317.5" y="132.0" width="5.0" height="102.0" rx="2.5" fill="#b8ab90"/>
+<path d="M366.0 230.0L379.0 142.0H401.0L414.0 230.0z" fill="#a9bd9e"/>
+<path d="M370.0 208.0H410.0M374.0 184.0H406.0M377.0 162.0H403.0" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.0"/>
+<rect x="387.5" y="132.0" width="5.0" height="102.0" rx="2.5" fill="#b8ab90"/>
+<path d="M250.0 140.0C280.0 102.0 360.0 102.0 390.0 140.0" fill="none" stroke="#bf9a88" stroke-width="1.2"/>
+<text x="170" y="300" font-family="Georgia, serif" font-size="34" fill="#161614">02</text>
+<text x="223" y="298" font-family="Georgia, serif" font-size="20" fill="#161614">Spun</text>
+<text x="170" y="323" font-size="10.5" fill="#8b877c">Spun slowly in a Yorkshire mill so</text>
+<text x="170" y="339" font-size="10.5" fill="#8b877c">the yarn stays soft and strong.</text>
+<rect x="490" y="80" width="300" height="180" rx="14" fill="#ecd6c8"/>
+<circle cx="568.0" cy="190.0" r="31.0" fill="#f5f2ea"/><circle cx="568.0" cy="190.0" r="25.0" fill="#c47d55"/><ellipse cx="562.0" cy="182.0" rx="9.0" ry="5.0" fill="#d99a74"/>
+<circle cx="640.0" cy="190.0" r="31.0" fill="#f5f2ea"/><circle cx="640.0" cy="190.0" r="25.0" fill="#93a988"/><ellipse cx="634.0" cy="182.0" rx="9.0" ry="5.0" fill="#a9bd9e"/>
+<circle cx="712.0" cy="190.0" r="31.0" fill="#f5f2ea"/><circle cx="712.0" cy="190.0" r="25.0" fill="#7f8fa8"/><ellipse cx="706.0" cy="182.0" rx="9.0" ry="5.0" fill="#97a6bf"/>
+<path d="M510 116.0H770" stroke="#8f8577" stroke-width="2"/>
+<path d="M590.0 116.0v30.0c0 6.0 10.0 6.0 10.0 0v-30.0" fill="none" stroke="#c47d55" stroke-width="5.0"/>
+<path d="M630.0 116.0v30.0c0 6.0 10.0 6.0 10.0 0v-30.0" fill="none" stroke="#93a988" stroke-width="5.0"/>
+<path d="M670.0 116.0v30.0c0 6.0 10.0 6.0 10.0 0v-30.0" fill="none" stroke="#7f8fa8" stroke-width="5.0"/>
+<text x="490" y="300" font-family="Georgia, serif" font-size="34" fill="#161614">03</text>
+<text x="543" y="298" font-family="Georgia, serif" font-size="20" fill="#161614">Dyed</text>
+<text x="490" y="323" font-size="10.5" fill="#8b877c">Coloured in small batches with</text>
+<text x="490" y="339" font-size="10.5" fill="#8b877c">low-impact dyes and rainwater.</text>
+<rect x="810" y="80" width="300" height="180" rx="14" fill="#e8e1d2"/>
+<g transform="translate(885.2 102.0) scale(3.40)"><path d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z" fill="#cfc4ab"/><path d="M14 31.5h16" stroke="#e8e1d2" stroke-width="1.2" opacity=".7"/><path d="M20 9.5Q22 12 24 9.5" fill="none" stroke="#b8ab90" stroke-width=".8"/></g>
+<path d="M1050 230.0l18-18" stroke="#8b877c" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="1069" cy="211.0" rx="2.5" ry="1.4" fill="none" stroke="#8b877c" transform="rotate(-45 1069 211.0)"/>
+<text x="810" y="300" font-family="Georgia, serif" font-size="34" fill="#161614">04</text>
+<text x="863" y="298" font-family="Georgia, serif" font-size="20" fill="#161614">Sewn</text>
+<text x="810" y="323" font-size="10.5" fill="#8b877c">Knitted and finished by hand in</text>
+<text x="810" y="339" font-size="10.5" fill="#8b877c">our Leicester workshop.</text>
+</g>
+<rect x="32" y="372" width="460" height="3" rx="1.5" fill="#ddd7c9"/>
+<rect class="hs-fill" x="32" y="372" width="230" height="3" rx="1.5" fill="#161614"/>
+<text x="512" y="377" font-size="10.5" fill="#8b877c">Keep scrolling</text>
+<path d="M592 368v8l3-3M592 376l-3-3" fill="none" stroke="#8b877c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600 373h8l-3-3M608 373l-3 3" fill="none" stroke="#161614" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="633" y="42" width="4" height="354" rx="2" fill="#ddd7c9" opacity=".6"/>
+<rect class="hs-thumb" x="633" y="150" width="4" height="56" rx="2" fill="#161614" opacity=".45"/>
+</g>
+</svg>

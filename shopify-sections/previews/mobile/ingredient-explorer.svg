@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Ingredient Explorer mobile preview">
+  <defs>
+    <filter id="ie-sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#161614" flood-opacity=".12"/></filter>
+    <linearGradient id="ie-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2eadd"/><stop offset="1" stop-color="#d0dcc9"/></linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .ie-pulse { transform-box: view-box; transform-origin: 196px 280px; animation: ie-ping 2.4s ease-out infinite; }
+      @keyframes ie-ping { 0% { transform: scale(1); opacity: 0; } 10% { transform: scale(1); opacity: .7; } 100% { transform: scale(2.3); opacity: 0; } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="360" height="720" fill="#f5f2ea"/>
+    <text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text>
+    <g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/>
+      <rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+    <rect y="34" width="360" height="52" fill="#ffffff" opacity=".75"/>
+    <path d="M0 86.5H360" stroke="#ddd7c9"/>
+    <path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="154" y="54.5" width="52" height="11" rx="5.5" fill="#161614"/>
+    <circle cx="290" cy="59" r="5.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M294 63l4 4" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <!-- packshot -->
+    <rect x="16" y="98" width="328" height="300" rx="14" fill="url(#ie-bg)"/>
+    <circle cx="180" cy="250" r="104" fill="#ffffff" opacity=".35"/>
+    <g fill="#b9c9b0" opacity=".7">
+      <path d="M50 178c20-30 56-34 70-30-6 30-36 52-70 30z"/>
+      <path d="M54 176l50-22" stroke="#a3b799" stroke-width="1.5" fill="none"/>
+      <circle cx="296" cy="146" r="7"/><circle cx="312" cy="166" r="4"/><circle cx="54" cy="350" r="5"/>
+    </g>
+    <ellipse cx="180" cy="376" rx="62" ry="8" fill="#a3b799" opacity=".45"/>
+    <rect x="160" y="182" width="40" height="34" rx="5" fill="#8fa585"/>
+    <rect x="166" y="142" width="28" height="44" rx="14" fill="#7d9474"/>
+    <rect x="138" y="212" width="84" height="162" rx="16" fill="#b9c9b0"/>
+    <rect x="146" y="220" width="10" height="140" rx="5" fill="#ffffff" opacity=".3"/>
+    <rect x="154" y="256" width="52" height="66" rx="5" fill="#eef3ea"/>
+    <rect x="164" y="270" width="32" height="4" rx="2" fill="#8fa585"/>
+    <rect x="168" y="280" width="24" height="3" rx="1.5" fill="#b9c9b0"/>
+    <rect x="166" y="304" width="28" height="3" rx="1.5" fill="#b9c9b0"/>
+    <rect x="28" y="110" width="104" height="24" rx="12" fill="#ffffff"/>
+    <text x="80" y="126" font-size="10" fill="#161614" text-anchor="middle">Tap a dot to explore</text>
+    <!-- hotspots -->
+    <g font-size="11" font-weight="600" text-anchor="middle" fill="#161614">
+      <circle cx="180" cy="160" r="12" fill="#ffffff" filter="url(#ie-sh)"/><text x="180" y="164">4</text>
+      <circle cx="86" cy="164" r="12" fill="#ffffff" filter="url(#ie-sh)"/><text x="86" y="168">3</text>
+      <circle cx="164" cy="344" r="12" fill="#ffffff" filter="url(#ie-sh)"/><text x="164" y="348">2</text>
+      <circle class="ie-pulse" cx="196" cy="280" r="12" fill="#c1ff72"/>
+      <circle cx="196" cy="280" r="12.5" fill="#c1ff72" stroke="#161614" stroke-width="1.3"/><text x="196" y="284">1</text>
+    </g>
+    <!-- list -->
+    <text x="16" y="432" font-family="Georgia, serif" font-size="21" fill="#161614">What's inside</text>
+    <text x="16" y="451" font-size="11" fill="#8b877c">4 key ingredients · tap to explore</text>
+    <rect x="16" y="466" width="328" height="128" rx="12" fill="#ffffff" stroke="#ddd7c9" filter="url(#ie-sh)"/>
+    <circle cx="42" cy="492" r="12" fill="#c1ff72" stroke="#161614" stroke-width="1"/>
+    <text x="42" y="496" font-size="11" font-weight="600" text-anchor="middle" fill="#161614">1</text>
+    <text x="64" y="489" font-size="13" font-weight="600" fill="#161614">Niacinamide 5%</text>
+    <text x="64" y="505" font-size="10.5" fill="#8b877c">Vitamin B3</text>
+    <path d="M318 494l5-5 5 5" fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 518.5H330" stroke="#ece7dc"/>
+    <circle cx="42" cy="542" r="11" fill="#d9e3d3"/>
+    <path d="M42 535c4 5 6 8 6 10.5a6 6 0 0 1-12 0c0-2.5 2-5.5 6-10.5z" fill="#7d9474"/>
+    <text x="64" y="539" font-size="12" fill="#161614">Evens tone and refines the</text>
+    <text x="64" y="555" font-size="12" fill="#161614">look of pores.</text>
+    <text x="64" y="579" font-size="11" fill="#161614" text-decoration="underline">Read the study ↗</text>
+    <g font-size="11" text-anchor="middle" font-weight="600" fill="#161614">
+      <circle cx="42" cy="626" r="12" fill="#ffffff" stroke="#ddd7c9"/><text x="42" y="630">2</text>
+      <circle cx="42" cy="680" r="12" fill="#ffffff" stroke="#ddd7c9"/><text x="42" y="684">3</text>
+    </g>
+    <g fill="#161614" font-size="13" font-weight="600"><text x="64" y="623">Hyaluronic acid</text><text x="64" y="677">Green tea extract</text><text x="64" y="731">Recycled glass</text></g>
+    <g fill="#8b877c" font-size="10.5"><text x="64" y="639">Holds moisture all day</text><text x="64" y="693">Calms and soothes redness</text></g>
+    <g stroke="#ddd7c9"><path d="M16 653.5H344M16 707.5H344"/></g>
+    <g fill="none" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M318 623l5 5 5-5M318 677l5 5 5-5"/></g>
+    <circle cx="42" cy="734" r="12" fill="#ffffff" stroke="#ddd7c9"/>
+  </g>
+</svg>

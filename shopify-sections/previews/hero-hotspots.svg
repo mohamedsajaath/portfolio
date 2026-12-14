@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Shoppable Hero with Hotspots preview">
+  <defs>
+    <filter id="hh-sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#161614" flood-opacity=".16"/></filter>
+    <linearGradient id="hh-wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1e9da"/><stop offset="1" stop-color="#e2d4bf"/></linearGradient>
+    <linearGradient id="hh-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".6"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .hh-pulse { transform-box: view-box; transform-origin: 506px 252px; animation: hh-ping 2s ease-out infinite; }
+      @keyframes hh-ping { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(2.6); opacity: 0; } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="640" height="400" fill="#f5f2ea"/>
+    <!-- hero scene -->
+    <rect y="36" width="640" height="364" fill="url(#hh-wall)"/>
+    <path d="M380 400V120a90 90 0 0 1 180 0V400z" fill="url(#hh-light)"/>
+    <!-- upper shelf -->
+    <rect x="250" y="270" width="390" height="10" fill="#c9b886"/>
+    <rect x="250" y="280" width="390" height="10" fill="#161614" opacity=".06"/>
+    <!-- vase with branches -->
+    <g fill="none" stroke="#9e8a6c" stroke-width="1.6" stroke-linecap="round">
+      <path d="M302 210c-6-40-24-62-40-80M304 212c4-44 20-70 36-88M303 212c0-30-4-60-2-96"/>
+    </g>
+    <g fill="#a9bd9e"><ellipse cx="270" cy="140" rx="7" ry="3.5" transform="rotate(-40 270 140)"/><ellipse cx="333" cy="132" rx="7" ry="3.5" transform="rotate(40 333 132)"/><ellipse cx="301" cy="126" rx="3.5" ry="7"/><ellipse cx="284" cy="168" rx="6" ry="3" transform="rotate(-30 284 168)"/><ellipse cx="322" cy="160" rx="6" ry="3" transform="rotate(30 322 160)"/></g>
+    <path d="M292 206h22c10 14 12 36 6 64h-34c-6-28-4-50 6-64z" fill="#d4b5a5"/>
+    <rect x="292" y="202" width="22" height="7" rx="3" fill="#bf9a88"/>
+    <!-- books -->
+    <rect x="352" y="256" width="66" height="14" rx="2" fill="#b4c0d3"/>
+    <rect x="356" y="244" width="58" height="12" rx="2" fill="#d9cb9c"/>
+    <rect x="350" y="234" width="62" height="10" rx="2" fill="#d4b5a5"/>
+    <!-- bottle -->
+    <rect x="426" y="206" width="30" height="64" rx="9" fill="#97a6bf"/>
+    <rect x="434" y="192" width="14" height="16" rx="3" fill="#7f8fa8"/>
+    <rect x="432" y="228" width="18" height="22" rx="3" fill="#d6dde8"/>
+    <!-- mug -->
+    <path d="M524 236a14 14 0 0 1 0 22" fill="none" stroke="#93a988" stroke-width="5"/>
+    <rect x="486" y="230" width="40" height="40" rx="7" fill="#a9bd9e"/>
+    <rect x="486" y="230" width="40" height="6" rx="3" fill="#93a988"/>
+    <!-- candle -->
+    <rect x="558" y="232" width="40" height="38" rx="6" fill="#efe6c9"/>
+    <rect x="558" y="232" width="40" height="38" rx="6" fill="none" stroke="#d9cb9c"/>
+    <rect x="566" y="244" width="24" height="14" rx="2" fill="#d9cb9c"/>
+    <!-- lower shelf with linen -->
+    <rect x="250" y="370" width="390" height="10" fill="#c9b886"/>
+    <rect x="276" y="350" width="84" height="20" rx="6" fill="#e9d6cc"/>
+    <rect x="280" y="332" width="78" height="18" rx="6" fill="#d9e3d3"/>
+    <rect x="284" y="316" width="70" height="16" rx="6" fill="#efe6c9"/>
+    <path d="M396 370l8-40h76l8 40z" fill="#cfc4ad"/>
+    <g stroke="#b8ab90" stroke-width="1.2"><path d="M402 342h80M400 354h84"/></g>
+    <rect x="520" y="330" width="56" height="40" rx="10" fill="#d6dde8"/>
+
+    <!-- hero copy -->
+    <text x="40" y="112" font-size="9.5" fill="#8b877c" letter-spacing="1.6">NEW SEASON</text>
+    <text x="40" y="146" font-family="Georgia, serif" font-size="27" fill="#161614">Slow mornings,</text>
+    <text x="40" y="178" font-family="Georgia, serif" font-size="27" fill="#161614">made simple.</text>
+    <text x="40" y="204" font-size="11" fill="#8b877c">Stoneware, linen and small-batch</text>
+    <text x="40" y="219" font-size="11" fill="#8b877c">care for the home.</text>
+    <rect x="40" y="238" width="104" height="34" rx="17" fill="#161614"/>
+    <text x="92" y="259" font-size="11" fill="#ffffff" text-anchor="middle">Shop the look</text>
+    <rect x="152" y="238" width="76" height="34" rx="17" fill="none" stroke="#161614"/>
+    <text x="190" y="259" font-size="11" fill="#161614" text-anchor="middle">Explore</text>
+
+    <!-- header over hero -->
+    <rect width="640" height="36" fill="#ffffff" opacity=".75"/>
+    <path d="M0 36.5H640" stroke="#ddd7c9"/>
+    <rect x="24" y="13" width="46" height="10" rx="5" fill="#161614"/>
+    <g fill="#8b877c" font-size="10"><text x="250" y="22">Shop</text><text x="288" y="22">New in</text><text x="336" y="22">Journal</text></g>
+    <rect x="594" y="14" width="12" height="11" rx="2" fill="none" stroke="#161614" stroke-width="1.3"/>
+    <path d="M597 14v-2a3 3 0 0 1 6 0v2" fill="none" stroke="#161614" stroke-width="1.3"/>
+
+    <!-- hotspots -->
+    <g filter="url(#hh-sh)">
+      <circle cx="303" cy="236" r="7" fill="#ffffff"/>
+      <circle cx="384" cy="250" r="7" fill="#ffffff"/>
+      <circle cx="441" cy="238" r="7" fill="#ffffff"/>
+      <circle cx="578" cy="251" r="7" fill="#ffffff"/>
+      <circle cx="319" cy="341" r="7" fill="#ffffff"/>
+    </g>
+    <g fill="#161614"><circle cx="303" cy="236" r="2.5"/><circle cx="384" cy="250" r="2.5"/><circle cx="441" cy="238" r="2.5"/><circle cx="578" cy="251" r="2.5"/><circle cx="319" cy="341" r="2.5"/></g>
+    <circle class="hh-pulse" cx="506" cy="252" r="7" fill="#c1ff72"/>
+    <circle cx="506" cy="252" r="7.5" fill="#c1ff72" stroke="#161614" stroke-width="1.5"/>
+    <circle cx="506" cy="252" r="2.5" fill="#161614"/>
+
+    <!-- open product card -->
+    <g filter="url(#hh-sh)">
+      <rect x="434" y="134" width="172" height="90" rx="12" fill="#ffffff"/>
+      <path d="M498 223h16l-8 9z" fill="#ffffff"/>
+    </g>
+    <rect x="444" y="144" width="48" height="48" rx="9" fill="#d9e3d3"/>
+    <path d="M482 160a8 8 0 0 1 0 14" fill="none" stroke="#93a988" stroke-width="3"/>
+    <rect x="457" y="156" width="24" height="24" rx="5" fill="#a9bd9e"/>
+    <text x="502" y="157" font-size="11.5" font-weight="600" fill="#161614">Stoneware Mug</text>
+    <text x="502" y="171" font-size="10" fill="#8b877c">Sage glaze · 12 oz</text>
+    <text x="502" y="188" font-size="12" fill="#161614">$24</text>
+    <rect x="444" y="198" width="152" height="18" rx="9" fill="#161614"/>
+    <text x="520" y="210.5" font-size="9.5" fill="#ffffff" text-anchor="middle">View product →</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Live Personalisation Preview preview">
+<defs><linearGradient id="ps-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1e9dc"/><stop offset="1" stop-color="#e2d4bf"/></linearGradient><linearGradient id="ps-leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c08a5f"/><stop offset="1" stop-color="#a06c46"/></linearGradient><linearGradient id="ps-foil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dc9c"/><stop offset=".55" stop-color="#d4ab5a"/><stop offset="1" stop-color="#b98f3f"/></linearGradient><filter id="ps-sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#5a3b22" flood-opacity=".25"/></filter></defs>
+<style>@media (prefers-reduced-motion: no-preference){.ps-l1{animation:ps-l1 6s steps(1) infinite}.ps-l2{animation:ps-l2 6s steps(1) infinite}.ps-l3{animation:ps-l3 6s steps(1) infinite}@keyframes ps-l1{0%,12%{opacity:0}12.01%,90%{opacity:1}90.01%,100%{opacity:0}}@keyframes ps-l2{0%,24%{opacity:0}24.01%,90%{opacity:1}90.01%,100%{opacity:0}}@keyframes ps-l3{0%,36%{opacity:0}36.01%,90%{opacity:1}90.01%,100%{opacity:0}}.ps-caret{animation:ps-blink 1s steps(2) infinite}@keyframes ps-blink{50%{opacity:0}}.ps-cnt{animation:ps-cnt 6s steps(1) infinite}@keyframes ps-cnt{0%,36%{opacity:.35}36.01%,90%{opacity:1}90.01%,100%{opacity:.35}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<rect x="32" y="52" width="320" height="320" rx="14" fill="url(#ps-bg)"/>
+<rect x="48" y="66" width="92" height="22" rx="11" fill="#ffffff"/><circle cx="62" cy="77" r="3.5" fill="#c1ff72" stroke="#161614" stroke-width="1.2"/><text x="72" y="81" font-size="10" font-weight="600" fill="#161614">Live preview</text>
+<g transform="rotate(-6 192 212)" filter="url(#ps-sh)">
+<rect x="82" y="138" width="220" height="148" rx="16" fill="url(#ps-leather)"/>
+<rect x="91" y="147" width="202" height="130" rx="11" fill="none" stroke="#e7c9a6" stroke-width="1.3" stroke-dasharray="4 3" opacity=".8"/>
+<path d="M82 172h220" stroke="#8f5e3c" stroke-width="1" opacity=".35"/>
+<g font-family="Georgia, serif" font-size="40" fill="url(#ps-foil)" text-anchor="middle" letter-spacing="2"><text class="ps-l1" x="152" y="238">A</text><text class="ps-l2" x="192" y="238">J</text><text class="ps-l3" x="232" y="238">M</text></g>
+<g fill="#ffffff" opacity=".7"><circle cx="172" cy="242" r="2"/><circle cx="212" cy="242" r="2"/></g>
+</g>
+<text x="192" y="350" font-size="10" fill="#161614" opacity=".55" text-anchor="middle" letter-spacing="1.6">VEG-TANNED LEATHER · TAN</text>
+<text x="376" y="64" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6">SADDLE &amp; CO</text>
+<text x="376" y="90" font-size="22" fill="#161614" font-family="Georgia, serif">Card Wallet</text>
+<text x="376" y="114" font-size="14" fill="#161614" font-weight="700">$68.00</text><text x="432" y="114" font-size="10.5" fill="#8b877c">+ $8 personalisation</text>
+<text x="376" y="142" font-size="10.5" fill="#8b877c">Your initials</text>
+<rect x="376" y="150" width="232" height="38" rx="10" fill="#ffffff" stroke="#161614" stroke-width="1.5"/>
+<g font-size="15" font-weight="700" fill="#161614" letter-spacing="1"><text class="ps-l1" x="390" y="174">A</text><text class="ps-l2" x="402" y="174">J</text><text class="ps-l3" x="413" y="174">M</text></g>
+<rect class="ps-caret" x="428" y="160" width="1.6" height="18" fill="#161614"/>
+<text class="ps-cnt" x="594" y="173.5" font-size="10.5" fill="#8b877c" text-anchor="end">3 / 3</text>
+<text x="376" y="210" font-size="10.5" fill="#8b877c">Font</text>
+<rect x="376" y="218" width="74" height="30" rx="15" fill="#161614"/><text x="413" y="238" font-size="13" fill="#ffffff" font-family="Georgia, serif" text-anchor="middle">Serif</text>
+<rect x="455" y="218" width="74" height="30" rx="15" fill="#ffffff" stroke="#ddd7c9"/><text x="492" y="238" font-size="13" fill="#161614" font-family="Georgia, serif" font-style="italic" text-anchor="middle">Script</text>
+<rect x="534" y="218" width="74" height="30" rx="15" fill="#ffffff" stroke="#ddd7c9"/><text x="571" y="237.5" font-size="11" fill="#161614" font-weight="800" letter-spacing="1" text-anchor="middle">BLOCK</text>
+<text x="376" y="270" font-size="10.5" fill="#8b877c">Foil: <tspan fill="#161614" font-weight="600">Gold</tspan></text>
+<circle cx="390" cy="290" r="12" fill="url(#ps-foil)"/><circle cx="390" cy="290" r="15.5" fill="none" stroke="#161614" stroke-width="1.5"/>
+<circle cx="424" cy="290" r="12" fill="#cfd2d6"/><circle cx="458" cy="290" r="12" fill="#a06c46"/><circle cx="458" cy="290" r="7" fill="none" stroke="#7d5234" stroke-width="1.5"/>
+<text x="480" y="294" font-size="10" fill="#a9a598">Gold · Silver · Blind</text>
+<rect x="376" y="318" width="232" height="38" rx="19" fill="#161614"/>
+<text x="492" y="341" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">Add to cart · $76.00</text>
+<text x="492" y="378" font-size="9.5" fill="#8b877c" text-anchor="middle">Made to order in 3 days. Personalised items</text>
+<text x="492" y="391" font-size="9.5" fill="#8b877c" text-anchor="middle">are final sale.</text>
+</g>
+</svg>

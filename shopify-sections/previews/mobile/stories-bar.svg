@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Shoppable Stories Bar mobile preview">
+<defs>
+<linearGradient id="sb-gv" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#e3ebdd"/><stop offset="1" stop-color="#95ad8e"/></linearGradient>
+<linearGradient id="sb-sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161614" stop-opacity=".35"/><stop offset=".16" stop-color="#161614" stop-opacity="0"/><stop offset=".7" stop-color="#161614" stop-opacity="0"/><stop offset="1" stop-color="#161614" stop-opacity=".45"/></linearGradient>
+<path id="sb-tee" d="M432 148l-28 12-16 30 18 10 10-14v80h68v-80l10 14 18-10-16-30-28-12q-18 14-36 0z"/>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.sb-prog{transform-box:view-box;transform-origin:126px 44px;animation:sb-fill 4s linear infinite}@keyframes sb-fill{0%{transform:scaleX(0);opacity:1}90%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#161614"/>
+<!-- status bar over the full-screen viewer -->
+<text x="26" y="22" font-size="13" font-weight="600" fill="#fff">9:41</text>
+<g fill="#fff"><rect x="284" y="16" width="3" height="6" rx="1"/><rect x="289" y="14" width="3" height="8" rx="1"/><rect x="294" y="12" width="3" height="10" rx="1"/><rect x="299" y="10" width="3" height="12" rx="1" opacity=".3"/><rect x="312" y="10" width="22" height="12" rx="3.5" fill="none" stroke="#fff" stroke-opacity=".5"/><rect x="314" y="12" width="15" height="8" rx="2"/><rect x="335.5" y="14" width="2" height="4" rx="1" opacity=".5"/></g>
+
+<!-- slide media -->
+<rect y="34" width="360" height="700" rx="14" fill="url(#sb-gv)"/>
+<g transform="translate(-810 -121) scale(2.2)">
+<circle cx="494" cy="140" r="54" fill="#fff" opacity=".28"/>
+<circle cx="394" cy="268" r="34" fill="#fff" opacity=".14"/>
+<ellipse cx="450" cy="270" rx="56" ry="9" fill="#6f8869" opacity=".35"/>
+<use href="#sb-tee" fill="#7f9878"/>
+<path d="M432 148l18 22 18-22" fill="none" stroke="#6f8869" stroke-width="3" stroke-linejoin="round"/>
+<path d="M450 170v92" stroke="#6f8869" stroke-width="1.5"/>
+<circle cx="456" cy="186" r="1.8" fill="#e3ebdd"/><circle cx="456" cy="206" r="1.8" fill="#e3ebdd"/><circle cx="456" cy="226" r="1.8" fill="#e3ebdd"/>
+</g>
+<rect y="34" width="360" height="700" rx="14" fill="url(#sb-sc)"/>
+
+<!-- progress per slide -->
+<rect x="10" y="44" width="108" height="3" rx="1.5" fill="#fff"/>
+<rect x="126" y="44" width="108" height="3" rx="1.5" fill="#fff" opacity=".4"/>
+<rect class="sb-prog" x="126" y="44" width="108" height="3" rx="1.5" fill="#c1ff72" transform="matrix(.45 0 0 1 69.3 0)"/>
+<rect x="242" y="44" width="108" height="3" rx="1.5" fill="#fff" opacity=".4"/>
+
+<!-- story header -->
+<circle cx="30" cy="74" r="15" fill="none" stroke="#c1ff72" stroke-width="2.2"/><circle cx="30" cy="74" r="11.5" fill="#d9e3d3"/>
+<use href="#sb-tee" fill="#8fa688" transform="translate(30 74) scale(.15) translate(-450 -205)"/>
+<text x="54" y="78.5" font-size="13" font-weight="600" fill="#fff">New in <tspan font-weight="400" fill-opacity=".75">· 2h</tspan></text>
+<path d="M291 70h3l4-3.5v15l-4-3.5h-3z" fill="#fff"/><path d="M301.5 70.5c1.6 1.8 1.6 5.2 0 7" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M326 68l12 12M338 68l-12 12" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/>
+
+<!-- tap zones -->
+<path d="M22 318l-7 8 7 8M338 318l7 8-7 8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<rect x="268" y="356" width="76" height="24" rx="12" fill="#161614" fill-opacity=".35"/>
+<text x="306" y="372" font-size="10" fill="#fff" text-anchor="middle">Tap to skip</text>
+
+<!-- product card -->
+<rect x="12" y="548" width="336" height="116" rx="16" fill="#fff"/>
+<rect x="24" y="560" width="66" height="92" rx="10" fill="#d9e3d3"/>
+<use href="#sb-tee" fill="#8fa688" transform="translate(57 606) scale(.36) translate(-450 -205)"/>
+<text x="104" y="584" font-size="15" font-weight="600" fill="#161614">Linen Shirt</text>
+<text x="104" y="603" font-size="12" fill="#8b877c">$68 · 4 colours</text>
+<rect x="104" y="616" width="92" height="36" rx="18" fill="#fff" stroke="#161614" stroke-width="1.2"/>
+<text x="150" y="638.5" font-size="12" font-weight="600" fill="#161614" text-anchor="middle">View</text>
+<rect x="204" y="616" width="132" height="36" rx="18" fill="#161614"/>
+<text x="270" y="638.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">Add to cart</text>
+
+<path d="M174 690l6-5 6 5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<text x="180" y="708" font-size="10" fill="#fff" fill-opacity=".85" text-anchor="middle">Swipe up for details</text>
+</g>
+</svg>

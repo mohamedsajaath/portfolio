@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Sticky Filter Chips with Live Counts preview">
+<defs>
+<filter id="fch-sh" x="-5%" y="-40%" width="110%" height="200%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#161614" flood-opacity=".08"/></filter>
+<path id="fch-sw" d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z"/>
+<g id="fch-bn"><path d="M10 30a12 12 0 0 1 24 0z"/><rect x="9" y="28" width="26" height="7" rx="3.5"/><circle cx="22" cy="15" r="3.2"/></g>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.fch-on{animation:fch-t 6s ease-in-out infinite}.fch-off{animation:fch-f 6s ease-in-out infinite}.fch-grid{animation:fch-dip 6s ease-in-out infinite}.fch-load{transform-box:view-box;transform-origin:0 143px;animation:fch-ld 6s ease-in-out infinite}@keyframes fch-t{0%,30%{opacity:0}36%,72%{opacity:1}78%,100%{opacity:0}}@keyframes fch-f{0%,30%{opacity:1}36%,72%{opacity:0}78%,100%{opacity:1}}@keyframes fch-dip{0%,28%,40%,70%,82%,100%{opacity:1}33%,76%{opacity:.35}}@keyframes fch-ld{0%,27%{transform:scaleX(0);opacity:1}36%{transform:scaleX(1);opacity:1}40%,69%{transform:scaleX(1);opacity:0}70%{transform:scaleX(0);opacity:1}79%{transform:scaleX(1);opacity:1}83%,100%{transform:scaleX(1);opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<text x="32" y="58" font-size="10" fill="#a9a598">Home  /  Knitwear</text>
+<text x="32" y="84" font-size="22" fill="#161614" font-family="Georgia, serif">Knitwear</text>
+<text x="608" y="84" font-size="11" fill="#8b877c" text-anchor="end">48 products</text>
+<!-- sticky chip bar -->
+<rect x="0" y="96" width="640" height="48" fill="#ffffff" filter="url(#fch-sh)"/>
+<path d="M0 96.5H640M0 143.5H640" stroke="#ddd7c9"/>
+<rect x="32.5" y="106.5" width="91" height="27" rx="13.5" fill="#ffffff" stroke="#161614"/>
+<path d="M44 115h12M44 120h12M44 125h12" stroke="#161614" stroke-width="1.4" stroke-linecap="round"/><circle cx="52" cy="115" r="2" fill="#ffffff" stroke="#161614" stroke-width="1.3"/><circle cx="47" cy="120" r="2" fill="#ffffff" stroke="#161614" stroke-width="1.3"/><circle cx="53" cy="125" r="2" fill="#ffffff" stroke="#161614" stroke-width="1.3"/>
+<text x="62" y="124" font-size="11" font-weight="600" fill="#161614">All filters</text>
+<path d="M134.5 110V130" stroke="#ddd7c9"/>
+<rect x="144" y="106" width="82" height="28" rx="14" fill="#161614"/>
+<text x="156" y="124" font-size="11" font-weight="600" fill="#ffffff">Merino</text>
+<rect x="198" y="111" width="22" height="18" rx="9" fill="#c1ff72"/><text x="209" y="123.5" font-size="10" font-weight="700" fill="#161614" text-anchor="middle">18</text>
+<g class="fch-off">
+<rect x="234.5" y="106.5" width="105" height="27" rx="13.5" fill="#ffffff" stroke="#ddd7c9"/>
+<text x="246" y="124" font-size="11" fill="#161614">Under $100</text>
+<rect x="312" y="111" width="22" height="18" rx="9" fill="#f5f2ea"/><text x="323" y="123.5" font-size="10" font-weight="600" fill="#8b877c" text-anchor="middle">16</text>
+</g>
+<g class="fch-on" opacity="0">
+<rect x="234" y="106" width="106" height="28" rx="14" fill="#161614"/>
+<text x="246" y="124" font-size="11" font-weight="600" fill="#ffffff">Under $100</text>
+<rect x="312" y="111" width="22" height="18" rx="9" fill="#c1ff72"/><text x="323" y="123.5" font-size="10" font-weight="700" fill="#161614" text-anchor="middle">16</text>
+</g>
+<rect x="348.5" y="106.5" width="93" height="27" rx="13.5" fill="#ffffff" stroke="#ddd7c9"/>
+<text x="360" y="124" font-size="11" fill="#161614">In stock</text>
+<rect x="414" y="111" width="22" height="18" rx="9" fill="#f5f2ea"/><text x="425" y="123.5" font-size="10" font-weight="600" fill="#8b877c" text-anchor="middle">17</text>
+<rect x="450.5" y="106.5" width="65" height="27" rx="13.5" fill="#ffffff" stroke="#ddd7c9"/>
+<text x="462" y="124" font-size="11" fill="#161614">Oat</text>
+<rect x="488" y="111" width="22" height="18" rx="9" fill="#f5f2ea"/><text x="499" y="123.5" font-size="10" font-weight="600" fill="#8b877c" text-anchor="middle">5</text>
+<rect x="524" y="106" width="84" height="28" rx="14" fill="#f5f2ea"/>
+<path d="M537 116.5l7 7M544 116.5l-7 7" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+<text x="551" y="124" font-size="11" font-weight="600" fill="#161614">Clear all</text>
+<rect class="fch-load" x="0" y="142" width="640" height="2" fill="#c1ff72" opacity="0"/>
+<!-- results meta -->
+<text class="fch-off" x="32" y="170" font-size="11" fill="#8b877c">Showing <tspan fill="#161614" font-weight="600">18</tspan> of 48</text>
+<text class="fch-on" x="32" y="170" font-size="11" fill="#8b877c" opacity="0">Showing <tspan fill="#161614" font-weight="600">16</tspan> of 48</text>
+<text x="594" y="170" font-size="11" fill="#161614" text-anchor="end">Sort: Featured</text>
+<path d="M600 164.5l3.5 3.5 3.5-3.5" fill="none" stroke="#8b877c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- grid -->
+<g class="fch-grid">
+<rect x="32" y="184" width="135" height="150" rx="10" fill="#e8e1d2"/><use href="#fch-sw" fill="#cfc4ab" transform="translate(42.5 202) scale(2.6)"/>
+<text x="32" y="352" font-size="11.5" font-weight="600" fill="#161614">Merino Crew</text><text x="32" y="368" font-size="11" fill="#8b877c">$84</text>
+<rect x="179" y="184" width="135" height="150" rx="10" fill="#d9e3d3"/><use href="#fch-sw" fill="#b3c6a8" transform="translate(189.5 202) scale(2.6)"/>
+<text x="179" y="352" font-size="11.5" font-weight="600" fill="#161614">Merino Cardigan</text><text x="179" y="368" font-size="11" fill="#8b877c">$96</text>
+<rect x="326" y="184" width="135" height="150" rx="10" fill="#e9d6cc"/><use href="#fch-bn" fill="#d4b3a2" transform="translate(336.5 202) scale(2.6)"/>
+<text x="326" y="352" font-size="11.5" font-weight="600" fill="#161614">Merino Beanie</text><text x="326" y="368" font-size="11" fill="#8b877c">$38</text>
+<rect x="473" y="184" width="135" height="150" rx="10" fill="#d6dde8"/><use href="#fch-sw" fill="#aebccf" transform="translate(483.5 202) scale(2.6)"/>
+<text x="473" y="352" font-size="11.5" font-weight="600" fill="#161614">Merino Polo</text><text x="473" y="368" font-size="11" fill="#8b877c">$78</text>
+</g>
+<rect x="32" y="386" width="135" height="30" rx="10" fill="#e8e1d2" opacity=".6"/><rect x="179" y="386" width="135" height="30" rx="10" fill="#efe6c9" opacity=".6"/><rect x="326" y="386" width="135" height="30" rx="10" fill="#d9e3d3" opacity=".6"/><rect x="473" y="386" width="135" height="30" rx="10" fill="#e9d6cc" opacity=".6"/>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="3D &amp; AR Viewer preview">
+<defs><radialGradient id="ar-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fbf9f4"/><stop offset="1" stop-color="#e6dfd1"/></radialGradient><clipPath id="ar-clip"><rect x="32" y="52" width="360" height="320" rx="14"/></clipPath><filter id="ar-sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#161614" flood-opacity=".14"/></filter>
+<g id="ar-chair"><path d="M-59 68l-6 32M59 68l6 32M-31 68l-2 20M31 68l2 20" stroke="#b08d57" stroke-width="5" stroke-linecap="round"/><rect x="-55" y="-70" width="110" height="92" rx="30" fill="#c98f74"/><rect x="-75" y="-22" width="32" height="82" rx="15" fill="#bb8167"/><rect x="43" y="-22" width="32" height="82" rx="15" fill="#bb8167"/><rect x="-49" y="10" width="98" height="40" rx="13" fill="#dba78e"/><rect x="-69" y="46" width="138" height="22" rx="8" fill="#b97d63"/></g></defs>
+<style>@media (prefers-reduced-motion: no-preference){.ar-turn{transform-box:fill-box;transform-origin:50% 50%;animation:ar-turn 5s ease-in-out infinite}@keyframes ar-turn{0%,100%{transform:scaleX(1)}30%{transform:scaleX(.82) skewY(-3deg)}60%{transform:scaleX(.9) skewY(2deg)}}.ar-hand{animation:ar-drag 5s ease-in-out infinite}@keyframes ar-drag{0%,100%{transform:translateX(0)}30%{transform:translateX(-34px)}60%{transform:translateX(20px)}}.ar-orb{animation:ar-dash 5s linear infinite}@keyframes ar-dash{to{stroke-dashoffset:-80}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<g clip-path="url(#ar-clip)">
+<rect x="32" y="52" width="360" height="320" fill="url(#ar-bg)"/>
+<g stroke="#d3cbbb" stroke-width="1" opacity=".7"><path d="M32 300H392M32 322H392M32 348H392"/><path d="M212 286L212 372M150 286L110 372M274 286L314 372M90 286L20 372M334 286L404 372"/></g>
+<rect x="32" y="52" width="360" height="234" fill="url(#ar-bg)" opacity=".85"/>
+<ellipse cx="212" cy="304" rx="96" ry="11" fill="#161614" opacity=".1"/>
+<ellipse class="ar-orb" cx="212" cy="306" rx="140" ry="26" fill="none" stroke="#8b877c" stroke-width="1.4" stroke-dasharray="6 6"/>
+<path d="M78 300l-8 6 9 4" fill="none" stroke="#8b877c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M346 312l8-6-9-4" fill="none" stroke="#8b877c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="ar-turn"><use href="#ar-chair" transform="translate(212 204)"/></g>
+</g>
+<circle cx="150" cy="284" r="9" fill="#ffffff" stroke="#161614" stroke-width="1.5"/><text x="150" y="287.5" font-size="9.5" font-weight="700" fill="#161614" text-anchor="middle">1</text>
+<circle cx="212" cy="234" r="12" fill="#c1ff72" opacity=".45"/><circle cx="212" cy="234" r="9" fill="#161614"/><text x="212" y="237.5" font-size="9.5" font-weight="700" fill="#c1ff72" text-anchor="middle">2</text>
+<path d="M221 228L250 196" stroke="#161614" stroke-width="1.2"/>
+<rect x="246" y="146" width="132" height="54" rx="9" fill="#ffffff" filter="url(#ar-sh)"/>
+<text x="258" y="166" font-size="10.5" font-weight="700" fill="#161614">Boucle seat cushion</text>
+<text x="258" y="181" font-size="9.5" fill="#8b877c">Feather-wrapped, with a</text><text x="258" y="193" font-size="9.5" fill="#8b877c">removable cover</text>
+<rect x="48" y="66" width="100" height="24" rx="12" fill="#161614"/><rect x="51" y="69" width="38" height="18" rx="9" fill="#3a3a35"/><text x="70" y="82" font-size="10.5" font-weight="700" fill="#c1ff72" text-anchor="middle">3D</text><text x="117" y="82" font-size="10.5" fill="#a9a598" text-anchor="middle">Photos</text>
+<rect x="352" y="66" width="26" height="26" rx="13" fill="#ffffff" stroke="#ddd7c9"/><path d="M359 75v-3h3M371 75v-3h-3M359 83v3h3M371 83v3h-3" fill="none" stroke="#161614" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="152" y="340" width="120" height="24" rx="12" fill="#ffffff" opacity=".92"/>
+<g class="ar-hand"><path d="M168 356v-8a2 2 0 0 1 4 0v-3a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v7a6 6 0 0 1-6 6h-3a6 6 0 0 1-5-3l-3-5a1.8 1.8 0 0 1 3-2z" fill="#ffffff" stroke="#161614" stroke-width="1.2" stroke-linejoin="round"/></g>
+<text x="192" y="356" font-size="10" fill="#161614" font-weight="600">Drag to rotate</text>
+<text x="416" y="64" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6">OTTO STUDIO</text>
+<text x="416" y="90" font-size="22" fill="#161614" font-family="Georgia, serif">Lounge Chair</text>
+<text x="416" y="114" font-size="14" fill="#161614" font-weight="700">$890.00</text>
+<text x="416" y="144" font-size="10.5" fill="#8b877c">Fabric: <tspan fill="#161614" font-weight="600">Terracotta boucle</tspan></text>
+<circle cx="430" cy="168" r="13" fill="#c98f74"/><circle cx="430" cy="168" r="16.5" fill="none" stroke="#161614" stroke-width="1.5"/><circle cx="466" cy="168" r="13" fill="#e9e1d0"/><circle cx="502" cy="168" r="13" fill="#8a9a7e"/>
+<path d="M416 198.5H608" stroke="#ddd7c9"/>
+<g font-size="10.5" fill="#161614"><text x="416" y="220"><tspan font-weight="700">1</tspan>  Solid oak legs</text><text x="416" y="238"><tspan font-weight="700">2</tspan>  Boucle seat cushion</text></g>
+<rect x="416" y="258" width="192" height="40" rx="20" fill="#ffffff" stroke="#161614" stroke-width="1.5"/>
+<path d="M440 270l8 4.5v9l-8 4.5-8-4.5v-9z" fill="none" stroke="#161614" stroke-width="1.5" stroke-linejoin="round"/><path d="M432 274.5l8 4.5 8-4.5M440 279v9" fill="none" stroke="#161614" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="458" y="282" font-size="12" fill="#161614" font-weight="600">View in your room</text>
+<rect x="416" y="308" width="192" height="40" rx="20" fill="#161614"/><text x="512" y="332" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">Add to cart</text>
+<text x="512" y="368" font-size="9.5" fill="#8b877c" text-anchor="middle">AR opens the camera on iPhone and Android</text>
+</g>
+</svg>

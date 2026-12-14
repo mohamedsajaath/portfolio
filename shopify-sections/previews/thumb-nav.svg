@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Thumb-Zone Mobile Nav preview">
+<defs>
+<filter id="tzn-sh" x="-20%" y="-10%" width="140%" height="125%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#161614" flood-opacity=".18"/></filter>
+<clipPath id="tzn-scr"><rect x="366" y="52" width="220" height="338" rx="22"/></clipPath>
+<radialGradient id="tzn-zone" cx=".62" cy="1" r=".75"><stop offset="0" stop-color="#c1ff72" stop-opacity=".3"/><stop offset=".7" stop-color="#c1ff72" stop-opacity=".08"/><stop offset="1" stop-color="#c1ff72" stop-opacity="0"/></radialGradient>
+<path id="tzn-sw" d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z"/>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.tzn-sheet{animation:tzn-up 6s cubic-bezier(.2,.8,.2,1) infinite}@keyframes tzn-up{0%,8%{transform:translateY(170px)}26%,86%{transform:translateY(0)}100%{transform:translateY(170px)}}.tzn-dim{animation:tzn-d 6s ease infinite}@keyframes tzn-d{0%,8%{opacity:0}26%,86%{opacity:.4}100%{opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<!-- left: idea + desktop fallback -->
+<text x="32" y="74" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">ON PHONES</text>
+<text x="32" y="106" font-size="26" fill="#161614" font-family="Georgia, serif">The menu, where</text>
+<text x="32" y="138" font-size="26" fill="#161614" font-family="Georgia, serif">thumbs can reach.</text>
+<text x="32" y="162" font-size="11" fill="#8b877c">A bottom bar and a sheet of big category tiles.</text>
+<g filter="url(#tzn-sh)"><rect x="32" y="186" width="292" height="180" rx="12" fill="#ffffff"/></g>
+<rect x="32" y="186" width="292" height="30" rx="12" fill="#fbfaf6"/><path d="M32 216.5H324" stroke="#ece7dc"/>
+<circle cx="48" cy="201" r="5" fill="#161614"/><rect x="57" y="198" width="28" height="6" rx="3" fill="#161614" opacity=".8"/>
+<g font-size="9.5" fill="#161614"><text x="134" y="204.5">Shop</text><text x="166" y="204.5">New in</text><text x="205" y="204.5">Gifts</text><text x="236" y="204.5">Journal</text></g>
+<circle cx="292" cy="200" r="4" fill="none" stroke="#8b877c" stroke-width="1.3"/><rect x="303" y="196" width="9" height="9" rx="2" fill="none" stroke="#8b877c" stroke-width="1.3"/>
+<rect x="126" y="192" width="152" height="18" rx="9" fill="none" stroke="#161614" stroke-dasharray="3 3"/>
+<rect x="44" y="228" width="140" height="124" rx="8" fill="#e8e1d2"/><use href="#tzn-sw" fill="#cfc4ab" transform="translate(81 257) scale(1.5)"/>
+<rect x="196" y="234" width="112" height="8" rx="4" fill="#ddd7c9"/><rect x="196" y="250" width="88" height="6" rx="3" fill="#ece7dc"/><rect x="196" y="262" width="100" height="6" rx="3" fill="#ece7dc"/>
+<rect x="196" y="282" width="72" height="22" rx="11" fill="#161614"/>
+<rect x="196" y="322" width="116" height="22" rx="11" fill="#f5f2ea"/><text x="254" y="337" font-size="9.5" font-weight="600" fill="#161614" text-anchor="middle">Desktop: unchanged</text>
+<!-- phone -->
+<g filter="url(#tzn-sh)"><rect x="360" y="46" width="232" height="350" rx="28" fill="#161614"/></g>
+<g clip-path="url(#tzn-scr)">
+<rect x="366" y="52" width="220" height="338" fill="#f5f2ea"/>
+<text x="384" y="70" font-size="9" font-weight="600" fill="#161614">9:41</text><rect x="556" y="63" width="14" height="7" rx="2" fill="none" stroke="#161614" opacity=".6"/><rect x="557.5" y="64.5" width="9" height="4" rx="1" fill="#161614"/>
+<rect x="366" y="78" width="220" height="30" fill="#ffffff"/><circle cx="458" cy="93" r="5" fill="#161614"/><rect x="466" y="90" width="26" height="6" rx="3" fill="#161614" opacity=".8"/>
+<rect x="378" y="118" width="196" height="120" rx="10" fill="#d9e3d3"/><rect x="378" y="248" width="120" height="8" rx="4" fill="#ddd7c9"/><rect x="378" y="262" width="160" height="6" rx="3" fill="#ece7dc"/>
+<rect class="tzn-dim" x="366" y="52" width="220" height="338" fill="#161614" opacity=".4"/>
+<g class="tzn-sheet">
+<rect x="366" y="168" width="220" height="240" rx="18" fill="#ffffff"/>
+<rect x="461" y="175" width="30" height="3.5" rx="1.75" fill="#ddd7c9"/>
+<rect x="378" y="186" width="196" height="28" rx="14" fill="#f5f2ea"/><circle cx="393" cy="199" r="4.5" fill="none" stroke="#8b877c" stroke-width="1.4"/><path d="M396.5 202.5l3 3" stroke="#8b877c" stroke-width="1.4" stroke-linecap="round"/><text x="405" y="203.5" font-size="10" fill="#8b877c">Search the shop</text>
+<g font-size="9.5" font-weight="600" fill="#161614">
+<rect x="378" y="222" width="61" height="52" rx="9" fill="#e8e1d2"/><text x="385" y="267">Knitwear</text>
+<rect x="445.5" y="222" width="61" height="52" rx="9" fill="#d9e3d3"/><text x="452.5" y="267">Home</text>
+<rect x="513" y="222" width="61" height="52" rx="9" fill="#e9d6cc"/><text x="520" y="267">Gifts</text>
+<rect x="378" y="280" width="61" height="52" rx="9" fill="#efe6c9"/><text x="385" y="325">New in</text>
+<rect x="445.5" y="280" width="61" height="52" rx="9" fill="#d6dde8"/><text x="452.5" y="325">Sale</text>
+<rect x="513" y="280" width="61" height="52" rx="9" fill="#ebe2d8"/><text x="520" y="325">Journal</text>
+</g>
+<g opacity=".55"><use href="#tzn-sw" fill="#cfc4ab" transform="translate(412 222) scale(.6)"/><rect x="483" y="230" width="16" height="14" rx="3" fill="#b3c6a8"/><rect x="549" y="232" width="16" height="12" rx="2" fill="#d4b3a2"/><path d="M557 232v12M549 238h16" stroke="#e9d6cc" stroke-width="1.5"/><path d="M420 288l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1z" fill="#d9c98f"/><text x="484" y="299" font-size="13" font-weight="700" fill="#aebccf">%</text><rect x="550" y="288" width="14" height="17" rx="2" fill="#c9b08f"/></g>
+</g>
+<rect x="366" y="52" width="220" height="338" fill="url(#tzn-zone)"/>
+<rect x="366" y="338" width="220" height="52" fill="#ffffff"/><path d="M366 338.5H586" stroke="#ece7dc"/>
+<g fill="none" stroke="#161614" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M386 357l8-6 8 6v8h-16z"/>
+<rect x="430" y="347" width="34" height="24" rx="12" fill="#161614" stroke="none"/><path d="M440 355h14M440 359h14M440 363h14" stroke="#c1ff72"/>
+<circle cx="503" cy="358" r="5"/><path d="M507 362l3 3"/>
+<path d="M549 354h12l-1.2 11h-9.6z"/><path d="M552 354v-1.5a3 3 0 0 1 6 0V354"/>
+</g>
+<circle cx="563" cy="351" r="5.5" fill="#e8964a"/><text x="563" y="353.8" font-size="7.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<g font-size="8.5" fill="#8b877c" text-anchor="middle"><text x="394" y="381">Home</text><text x="447" y="381" fill="#161614" font-weight="600">Shop</text><text x="504" y="381">Search</text><text x="555" y="381">Bag</text></g>
+</g>
+<text x="384" y="150" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#ffffff">THUMB ZONE</text>
+<path d="M384 156c40 4 90 6 190-4" fill="none" stroke="#c1ff72" stroke-width="1.4" stroke-dasharray="3 4"/>
+</g>
+</svg>

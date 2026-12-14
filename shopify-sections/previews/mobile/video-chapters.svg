@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Video Hero with Chapters mobile preview">
+<defs>
+<linearGradient id="vc-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b231e"/><stop offset="1" stop-color="#4b3a2d"/></linearGradient>
+<radialGradient id="vc-light" cx=".85" cy=".1" r=".8"><stop offset="0" stop-color="#f2c08e" stop-opacity=".45"/><stop offset="1" stop-color="#f2c08e" stop-opacity="0"/></radialGradient>
+<linearGradient id="vc-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161614" stop-opacity="0"/><stop offset="1" stop-color="#161614" stop-opacity=".9"/></linearGradient>
+<linearGradient id="vc-cup" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5f2ea"/><stop offset="1" stop-color="#d9d1c0"/></linearGradient>
+<filter id="vc-sh" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#000000" flood-opacity=".3"/></filter>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.vc-fill{transform-box:fill-box;transform-origin:0 50%;animation:vc-f 7s linear infinite}@keyframes vc-f{0%{transform:scaleX(.25)}100%{transform:scaleX(1.67)}}.vc-steam{animation:vc-s 3.2s ease-in-out infinite}.vc-st2{animation-delay:1.1s}.vc-st3{animation-delay:2.1s}@keyframes vc-s{0%{transform:translateY(6px);opacity:0}40%{opacity:.5}100%{transform:translateY(-14px);opacity:0}}.vc-card{animation:vc-c 7s ease-out infinite}@keyframes vc-c{0%,6%{transform:translateY(24px);opacity:0}16%,100%{transform:translateY(0);opacity:1}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text><g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/><rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+<rect y="86" width="360" height="494" fill="url(#vc-bg)"/>
+<rect y="86" width="360" height="494" fill="url(#vc-light)"/>
+<rect x="250" y="100" width="90" height="120" rx="4" fill="#f2c08e" opacity=".08"/>
+<path d="M295 100v120M250 160h90" stroke="#2b231e" stroke-opacity=".5" stroke-width="3"/>
+<rect y="350" width="360" height="230" fill="#3a2c23"/>
+<path d="M0 350.5H360" stroke="#5a4636"/>
+<g transform="translate(-150 70)">
+<ellipse cx="330" cy="288" rx="82" ry="14" fill="#cfc4ab"/>
+<ellipse cx="330" cy="285" rx="66" ry="9" fill="#e8e1d2"/>
+<path d="M378 232a20 20 0 0 1 0 36" fill="none" stroke="#e8e1d2" stroke-width="7"/>
+<path d="M276 224h108v20c0 26-24 42-54 42s-54-16-54-42z" fill="url(#vc-cup)"/>
+<ellipse cx="330" cy="224" rx="54" ry="9" fill="#e8e1d2"/>
+<ellipse cx="330" cy="225" rx="48" ry="6.5" fill="#6b4a33"/>
+<g fill="none" stroke="#f5f2ea" stroke-width="2.5" stroke-linecap="round" opacity=".45">
+<path class="vc-steam" d="M312 206c-8-10 8-18 0-30"/><path class="vc-steam vc-st2" d="M330 202c-8-12 8-20 0-34"/><path class="vc-steam vc-st3" d="M348 206c-8-10 8-18 0-30"/>
+</g>
+</g>
+<rect y="300" width="360" height="280" fill="url(#vc-fade)"/>
+<rect y="34" width="360" height="52" fill="#f5f2ea"/><path d="M0 86.5H360" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+<text x="20" y="128" font-size="10" font-weight="600" letter-spacing="1.6" fill="#c1ff72">OUR STORY · 2:40</text>
+<text x="20" y="162" font-family="Georgia, serif" font-size="29" fill="#ffffff">From farm</text>
+<text x="20" y="196" font-family="Georgia, serif" font-size="29" fill="#ffffff">to cup</text>
+<circle cx="322" cy="250" r="16" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".35"/>
+<path d="M318 244v12M326 244v12" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<!-- product card -->
+<g class="vc-card">
+<g filter="url(#vc-sh)"><rect x="16" y="414" width="328" height="76" rx="14" fill="#ffffff"/></g>
+<rect x="26" y="424" width="48" height="56" rx="8" fill="#efe3d3"/>
+<path d="M35 436h30l-2 38h-26z" fill="#b8935f"/><path d="M35 436l4-6h22l4 6" fill="#9e7b4c"/><rect x="40" y="448" width="20" height="14" rx="2" fill="#f5f2ea"/>
+<text x="86" y="438" font-size="8.5" font-weight="600" letter-spacing="1.4" fill="#8b877c">IN THIS SCENE</text>
+<text x="86" y="455" font-size="13" font-weight="600" fill="#161614">Kayon Mountain</text>
+<text x="86" y="472" font-size="10.5" fill="#8b877c">Whole beans · $18</text>
+<rect x="270" y="438" width="62" height="30" rx="15" fill="#c1ff72"/><text x="301" y="457.5" font-size="11.5" font-weight="600" fill="#161614" text-anchor="middle">Add</text>
+</g>
+<!-- chapters -->
+<rect x="16" y="514" width="100" height="3" rx="1.5" fill="#ffffff" opacity=".9"/>
+<rect x="130" y="514" width="100" height="3" rx="1.5" fill="#ffffff" opacity=".9"/>
+<rect x="244" y="514" width="100" height="3" rx="1.5" fill="#ffffff" opacity=".25"/>
+<rect class="vc-fill" x="244" y="514" width="60" height="3" rx="1.5" fill="#c1ff72"/>
+<g font-size="10" fill="#b9b4a6"><text x="16" y="538">01</text><text x="130" y="538">02</text><text x="244" y="538" fill="#c1ff72">03</text></g>
+<g font-size="12.5" font-weight="600"><text x="16" y="556" fill="#d9d1c0">The farm</text><text x="130" y="556" fill="#d9d1c0">The roast</text><text x="244" y="556" fill="#ffffff">The cup</text></g>
+<text x="20" y="618" font-family="Georgia, serif" font-size="20" fill="#161614">Roasted every Tuesday</text>
+<rect x="20" y="634" width="300" height="8" rx="4" fill="#e8e1d2"/>
+<rect x="20" y="650" width="230" height="8" rx="4" fill="#e8e1d2"/>
+<rect x="20" y="676" width="150" height="40" rx="20" fill="#161614"/><text x="95" y="700.5" font-size="12" fill="#ffffff" text-anchor="middle">Shop coffee</text>
+</g>
+</svg>

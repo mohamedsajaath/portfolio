@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Shoppable Recipe / How-To preview">
+<defs>
+<filter id="rc-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#161614" flood-opacity=".07"/></filter>
+<g id="rc-ck"><rect width="16" height="16" rx="4" fill="#c1ff72" stroke="#161614" stroke-width="1.2"/><path d="M4.5 8.2l2.4 2.4 4.6-4.8" fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</defs>
+<rect width="640" height="400" fill="#f5f2ea"/>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="34" fill="#ffffff" opacity=".7"/>
+<line x1="0" y1="34.5" x2="640" y2="34.5" stroke="#ddd7c9"/>
+<circle cx="32" cy="17" r="6" fill="#161614"/><rect x="42" y="13" width="34" height="8" rx="4" fill="#161614"/>
+<rect x="250" y="15" width="30" height="4" rx="2" fill="#ddd7c9"/><rect x="292" y="15" width="38" height="4" rx="2" fill="#ddd7c9"/><rect x="342" y="15" width="26" height="4" rx="2" fill="#ddd7c9"/>
+<circle cx="592" cy="17" r="5" fill="none" stroke="#ddd7c9" stroke-width="1.5"/><circle cx="612" cy="17" r="5" fill="none" stroke="#ddd7c9" stroke-width="1.5"/>
+
+<rect x="24" y="48" width="592" height="340" rx="14" fill="#fff" stroke="#ddd7c9" filter="url(#rc-sh)"/>
+
+<!-- photo -->
+<rect x="40" y="64" width="252" height="150" rx="10" fill="#d9e3d3"/>
+<circle cx="236" cy="104" r="34" fill="#fff" opacity=".35"/>
+<ellipse cx="166" cy="198" rx="54" ry="6" fill="#a3b89c" opacity=".5"/>
+<path d="M144 92h44l-5 104h-34z" fill="#fff" fill-opacity=".5" stroke="#a3b89c" stroke-width="1.5"/>
+<path d="M146.5 140h39l-2.6 56h-33.8z" fill="#f7f4ec"/>
+<path d="M147.3 160h37.4l-1.8 36h-33.8z" fill="#8fa688"/>
+<path d="M148 160c10 6 26-6 36 0" fill="none" stroke="#a3b89c" stroke-width="2"/>
+<rect x="152" y="120" width="13" height="13" rx="2" fill="#fff" opacity=".75" transform="rotate(-12 158 126)"/>
+<rect x="166" y="128" width="12" height="12" rx="2" fill="#fff" opacity=".7" transform="rotate(10 172 134)"/>
+<rect x="172" y="74" width="3" height="40" rx="1.5" fill="#7f9878" transform="rotate(12 173 94)"/>
+<rect x="210" y="150" width="8" height="34" rx="3" fill="#7f9878"/>
+<path d="M204 184c0 10 6 14 10 14s10-4 10-14z" fill="#8fa688"/>
+<path d="M207 186v9M211 186v11M214 186v11M218 186v11M221 186v9" stroke="#d9e3d3" stroke-width="1"/>
+<path d="M92 196a22 8 0 0 0 44 0z" fill="#a3b89c"/><ellipse cx="114" cy="196" rx="22" ry="5" fill="#7f9878"/>
+<rect x="50" y="76" width="56" height="20" rx="10" fill="#fff"/>
+<circle cx="61" cy="86" r="4.5" fill="none" stroke="#161614" stroke-width="1.2"/><path d="M61 83.5v2.8l1.8 1" fill="none" stroke="#161614" stroke-width="1.1" stroke-linecap="round"/>
+<text x="70" y="89.5" font-size="9.5" font-weight="600" fill="#161614">5 min</text>
+<rect x="112" y="76" width="44" height="20" rx="10" fill="#fff"/>
+<text x="134" y="89.5" font-size="9.5" font-weight="600" fill="#161614" text-anchor="middle">Easy</text>
+
+<!-- method -->
+<text x="40" y="240" font-size="12.5" font-weight="700" fill="#161614">Method</text>
+<g font-size="11" fill="#3b3a35">
+<circle cx="49" cy="259" r="9" fill="#161614"/><text x="49" y="262.5" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">1</text><text x="66" y="263">Sift the matcha into a bowl.</text>
+<circle cx="49" cy="285" r="9" fill="#161614"/><text x="49" y="288.5" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">2</text><text x="66" y="289">Whisk with warm water until frothy.</text>
+<circle cx="49" cy="311" r="9" fill="#161614"/><text x="49" y="314.5" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">3</text><text x="66" y="315">Fill a glass with ice and oat milk.</text>
+<circle cx="49" cy="337" r="9" fill="#161614"/><text x="49" y="340.5" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">4</text><text x="66" y="341">Pour the matcha over and stir.</text>
+</g>
+<rect x="41" y="358" width="11" height="8" rx="1.5" fill="none" stroke="#8b877c" stroke-width="1.2"/><rect x="43.5" y="354" width="6" height="4" fill="none" stroke="#8b877c" stroke-width="1.2"/><rect x="43.5" y="363" width="6" height="5" fill="#fff" stroke="#8b877c" stroke-width="1.2"/>
+<text x="58" y="366" font-size="10" fill="#8b877c" text-decoration="underline">Print recipe</text>
+
+<line x1="306.5" y1="64" x2="306.5" y2="372" stroke="#ddd7c9"/>
+
+<!-- right column -->
+<text x="322" y="78" font-size="9.5" font-weight="600" fill="#8b877c" letter-spacing="2">RECIPE · DRINKS</text>
+<text x="322" y="105" font-family="Georgia, serif" font-size="23" fill="#161614">Iced Matcha Latte</text>
+<text x="322" y="135" font-size="10.5" fill="#8b877c">Servings</text>
+<rect x="374" y="122" width="78" height="22" rx="11" fill="#fff" stroke="#ddd7c9"/>
+<path d="M384 133h7" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+<text x="413" y="137" font-size="11" font-weight="700" fill="#161614" text-anchor="middle">2</text>
+<path d="M435 133h7M438.5 129.5v7" stroke="#161614" stroke-width="1.5" stroke-linecap="round"/>
+
+<text x="322" y="172" font-size="12.5" font-weight="700" fill="#161614">Ingredients &amp; tools</text>
+<text x="600" y="172" font-size="9.5" fill="#8b877c" text-anchor="end">Tick what you need</text>
+<g font-size="11">
+<use href="#rc-ck" x="322" y="191"/>
+<rect x="346" y="186" width="26" height="26" rx="6" fill="#d9e3d3"/><rect x="352" y="193" width="14" height="14" rx="3" fill="#8fa688"/><rect x="351" y="190" width="16" height="5" rx="2" fill="#7f9878"/>
+<text x="380" y="197" font-weight="600" fill="#161614">Ceremonial Matcha</text><text x="380" y="210" font-size="9.5" fill="#8b877c">2 tsp · 30 g tin</text>
+<text x="600" y="203" font-weight="600" fill="#161614" text-anchor="end">$24</text>
+<line x1="322" y1="220.5" x2="600" y2="220.5" stroke="#ddd7c9"/>
+<use href="#rc-ck" x="322" y="227"/>
+<rect x="346" y="222" width="26" height="26" rx="6" fill="#efe6c9"/><rect x="357" y="226" width="4" height="10" rx="1.5" fill="#b3a06a"/><path d="M353 236h12c0 6-3 9-6 9s-6-3-6-9z" fill="#cdbd8e"/>
+<text x="380" y="233" font-weight="600" fill="#161614">Bamboo Whisk</text><text x="380" y="246" font-size="9.5" fill="#8b877c">Tool</text>
+<text x="600" y="239" font-weight="600" fill="#161614" text-anchor="end">$14</text>
+<line x1="322" y1="256.5" x2="600" y2="256.5" stroke="#ddd7c9"/>
+<rect x="322" y="263" width="16" height="16" rx="4" fill="#fff" stroke="#ddd7c9" stroke-width="1.2"/>
+<rect x="346" y="258" width="26" height="26" rx="6" fill="#d6dde8"/><path d="M353 263h12l-1.5 16h-9z" fill="#9aa9c0"/>
+<text x="380" y="269" font-weight="600" fill="#161614">Glass Tumbler</text><text x="380" y="282" font-size="9.5" fill="#8b877c">Tool</text>
+<text x="600" y="275" fill="#8b877c" text-anchor="end">$12</text>
+<line x1="322" y1="292.5" x2="600" y2="292.5" stroke="#ddd7c9"/>
+<path d="M326 307h8" stroke="#ddd7c9" stroke-width="1.6" stroke-linecap="round"/>
+<text x="346" y="305" fill="#161614">Oat milk, 200 ml</text><text x="346" y="318" font-size="9.5" fill="#8b877c">From your fridge</text>
+</g>
+<rect x="322" y="334" width="278" height="38" rx="19" fill="#161614"/>
+<circle cx="344" cy="353" r="9" fill="#c1ff72"/><text x="344" y="356.5" font-size="10" font-weight="700" fill="#161614" text-anchor="middle">2</text>
+<text x="468" y="357.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">Add ticked items to cart · $38</text>
+</g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 720" width="360" height="720" role="img" aria-label="Vibe Finder Mood Board mobile preview">
+<defs>
+<linearGradient id="vf-coast" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe9f0"/><stop offset="1" stop-color="#b4c7d6"/></linearGradient>
+<linearGradient id="vf-moody" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4d4642"/><stop offset="1" stop-color="#25221f"/></linearGradient>
+<linearGradient id="vf-min" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#e7e3da"/></linearGradient>
+<linearGradient id="vf-warm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eab995"/><stop offset="1" stop-color="#c47d55"/></linearGradient>
+<radialGradient id="vf-glow"><stop offset="0" stop-color="#e8964a" stop-opacity=".7"/><stop offset="1" stop-color="#e8964a" stop-opacity="0"/></radialGradient>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.vf-c{animation:vf-in 5s cubic-bezier(.2,.7,.2,1) infinite backwards}.vf-c2{animation-delay:.12s}.vf-c3{animation-delay:.24s}.vf-c4{animation-delay:.36s}@keyframes vf-in{0%{transform:translate(0,16px);opacity:0}14%,100%{transform:translate(0,0);opacity:1}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="360" height="720" fill="#f5f2ea"/>
+<text x="22" y="22" font-size="12" font-weight="600" fill="#161614">9:41</text><g fill="#161614"><rect x="291" y="16" width="3" height="6" rx="1"/><rect x="296" y="13" width="3" height="9" rx="1"/><rect x="301" y="10" width="3" height="12" rx="1"/><rect x="312" y="11" width="22" height="11" rx="3" fill="none" stroke="#161614"/><rect x="314" y="13" width="15" height="7" rx="1.5"/><rect x="335" y="14.5" width="2" height="4" rx="1"/></g>
+<rect y="34" width="360" height="52" fill="#ffffff" opacity=".6"/><path d="M0 86.5H360" stroke="#ddd7c9"/><path d="M18 53h18M18 60h18M18 67h18" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/><circle cx="160" cy="60" r="7" fill="#161614"/><rect x="171" y="56" width="32" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="318" y="56" width="16" height="14" rx="2.5" fill="none" stroke="#161614" stroke-width="1.5"/><path d="M322 56v-2.5a4 4 0 0 1 8 0V56" fill="none" stroke="#161614" stroke-width="1.5"/>
+<text x="16" y="124" font-family="Georgia, serif" font-size="26" fill="#161614">Shop by vibe</text>
+<text x="16" y="144" font-size="11.5" fill="#8b877c">Pick a mood. We’ll pull the pieces that fit.</text>
+<!-- tiles 2x2 -->
+<rect x="16" y="160" width="160" height="64" rx="12" fill="url(#vf-coast)"/>
+<path d="M16 208c30-8 60 6 90-2s50-6 70-4v10a12 12 0 0 1-12 12H28a12 12 0 0 1-12-12z" fill="#efe3cc"/>
+<text x="30" y="186" font-size="13" font-weight="600" fill="#161614">Coastal</text><text x="30" y="201" font-size="10" fill="#55636e">12 pieces</text>
+<rect x="15" y="159" width="162" height="66" rx="13" fill="none" stroke="#161614" stroke-width="2"/>
+<circle cx="162" cy="174" r="9" fill="#c1ff72" stroke="#161614" stroke-width="1.5"/><path d="M158 174.5l2.8 2.8 5-5.3" fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="184" y="160" width="160" height="64" rx="12" fill="url(#vf-moody)"/>
+<circle cx="316" cy="198" r="24" fill="url(#vf-glow)"/><circle cx="316" cy="198" r="5" fill="#f2c08e"/>
+<text x="198" y="186" font-size="13" font-weight="600" fill="#f5f2ea">Moody</text><text x="198" y="201" font-size="10" fill="#a9a598">9 pieces</text>
+<rect x="16" y="232" width="160" height="64" rx="12" fill="url(#vf-min)" stroke="#ddd7c9"/>
+<path d="M132 284v-28h24v28" fill="none" stroke="#b9b4a6" stroke-width="1.5"/><path d="M124 284h40" stroke="#b9b4a6" stroke-width="1.5"/>
+<text x="30" y="258" font-size="13" font-weight="600" fill="#161614">Minimal</text><text x="30" y="273" font-size="10" fill="#8b877c">15 pieces</text>
+<rect x="184" y="232" width="160" height="64" rx="12" fill="url(#vf-warm)"/>
+<circle cx="318" cy="272" r="17" fill="#f3d3a6" opacity=".55"/>
+<text x="198" y="258" font-size="13" font-weight="600" fill="#ffffff">Warm</text><text x="198" y="273" font-size="10" fill="#fbe7d6">12 pieces</text>
+<!-- result bar -->
+<text x="16" y="326" font-size="12" fill="#161614"><tspan font-weight="600">12 pieces</tspan> match Coastal</text>
+<text x="344" y="326" font-size="11.5" fill="#8b877c" text-anchor="end" text-decoration="underline">Clear</text>
+<!-- grid -->
+<g class="vf-c vf-c1">
+<rect x="16" y="340" width="160" height="132" rx="12" fill="#e3ebf0"/>
+<path d="M78 372h34l9 30h-52z" fill="#f5f2ea"/><path d="M95 402v38" stroke="#b49a78" stroke-width="5" stroke-linecap="round"/><path d="M78 444h34" stroke="#b49a78" stroke-width="6" stroke-linecap="round"/>
+<rect x="24" y="348" width="48" height="18" rx="9" fill="#ffffff"/><text x="48" y="360.5" font-size="9" fill="#161614" text-anchor="middle">Coastal</text>
+<text x="16" y="491" font-size="12.5" font-weight="600" fill="#161614">Driftwood Lamp</text><text x="16" y="507" font-size="11.5" fill="#8b877c">$120</text>
+</g>
+<g class="vf-c vf-c2">
+<rect x="184" y="340" width="160" height="132" rx="12" fill="#efe3cc"/>
+<rect x="219" y="388" width="90" height="18" rx="5" fill="#b4c7d6"/><rect x="215" y="406" width="98" height="18" rx="5" fill="#dfe9f0"/><rect x="219" y="424" width="90" height="18" rx="5" fill="#97afc2"/>
+<path d="M228 388v54M246 388v54" stroke="#ffffff" stroke-opacity=".5"/>
+<rect x="192" y="348" width="48" height="18" rx="9" fill="#ffffff"/><text x="216" y="360.5" font-size="9" fill="#161614" text-anchor="middle">Coastal</text>
+<text x="184" y="491" font-size="12.5" font-weight="600" fill="#161614">Sea Linen Throw</text><text x="184" y="507" font-size="11.5" fill="#8b877c">$78</text>
+</g>
+<g class="vf-c vf-c3">
+<rect x="16" y="524" width="160" height="132" rx="12" fill="#dbe6ee"/>
+<path d="M56 578h80l-7 50h-66z" fill="#d1b98f"/><g stroke="#b49a78" stroke-width="1.5"><path d="M58 592h76M60 606h72M61 618h70"/></g><path d="M72 578a24 18 0 0 1 48 0" fill="none" stroke="#b49a78" stroke-width="3"/>
+<rect x="24" y="532" width="48" height="18" rx="9" fill="#ffffff"/><text x="48" y="544.5" font-size="9" fill="#161614" text-anchor="middle">Coastal</text>
+<text x="16" y="675" font-size="12.5" font-weight="600" fill="#161614">Rope Basket</text><text x="16" y="691" font-size="11.5" fill="#8b877c">$42</text>
+</g>
+<g class="vf-c vf-c4">
+<rect x="184" y="524" width="160" height="132" rx="12" fill="#e9eef0"/>
+<path d="M254 560h20v10c16 9 18 34 9 56h-38c-9-22-7-47 9-56z" fill="#f7f6f2" stroke="#c9d3da"/><path d="M247 592c11 4 23 4 34 0" fill="none" stroke="#9fb4c3" stroke-width="2"/>
+<rect x="192" y="532" width="48" height="18" rx="9" fill="#ffffff"/><text x="216" y="544.5" font-size="9" fill="#161614" text-anchor="middle">Coastal</text>
+<text x="184" y="675" font-size="12.5" font-weight="600" fill="#161614">Salt Glaze Vase</text><text x="184" y="691" font-size="11.5" fill="#8b877c">$36</text>
+</g>
+<rect x="16" y="708" width="160" height="30" rx="12" fill="#e8e1d2"/><rect x="184" y="708" width="160" height="30" rx="12" fill="#e8e1d2"/>
+</g>
+</svg>

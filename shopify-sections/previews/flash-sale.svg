@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Flash Sale Grid with Stock Bars preview">
+<style>@media (prefers-reduced-motion: no-preference){.fs-s{animation:fs-t 3s step-end infinite}.fs-s2{animation-delay:1s}.fs-s3{animation-delay:2s}@keyframes fs-t{0%{opacity:1}33.33%{opacity:0}100%{opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+
+<!-- countdown band -->
+<rect x="32" y="50" width="576" height="88" rx="16" fill="#161614"/>
+<text x="52" y="76" font-size="10" font-weight="600" letter-spacing="1.6" fill="#c1ff72">FLASH SALE · UP TO 30% OFF</text>
+<text x="52" y="104" font-family="Georgia, serif" font-size="22" fill="#f5f2ea">48 hours. Then it's gone.</text>
+<text x="52" y="124" font-size="10.5" fill="#a9a598">Ends Sunday 20 December, 23:59 GMT</text>
+<g text-anchor="middle">
+  <rect x="424" y="66" width="48" height="56" rx="10" fill="#ffffff" fill-opacity=".08"/>
+  <rect x="488" y="66" width="48" height="56" rx="10" fill="#ffffff" fill-opacity=".08"/>
+  <rect x="552" y="66" width="48" height="56" rx="10" fill="#ffffff" fill-opacity=".08"/>
+  <g font-size="23" font-weight="700" fill="#f5f2ea" letter-spacing="-.5"><text x="448" y="100">05</text><text x="512" y="100">42</text>
+    <text class="fs-s fs-s1" x="576" y="100" fill="#c1ff72">17</text><text class="fs-s fs-s2" opacity="0" x="576" y="100" fill="#c1ff72">16</text><text class="fs-s fs-s3" opacity="0" x="576" y="100" fill="#c1ff72">15</text></g>
+  <g font-size="8.5" font-weight="600" letter-spacing="1" fill="#a9a598"><text x="448" y="114">HRS</text><text x="512" y="114">MIN</text><text x="576" y="114">SEC</text></g>
+  <g font-size="16" fill="#a9a598"><text x="480" y="98">:</text><text x="544" y="98">:</text></g>
+</g>
+
+<!-- card 1 -->
+<rect x="32" y="150" width="132" height="236" rx="14" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="38" y="156" width="120" height="104" rx="10" fill="#efe6d6"/>
+<g transform="translate(64 176) scale(1.6)"><path d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z" fill="#f7f1e3" stroke="#d9cb9c" stroke-width=".7"/></g>
+<rect x="44" y="162" width="38" height="18" rx="9" fill="#e8964a"/><text x="63" y="174.5" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">−30%</text>
+<text x="44" y="280" font-size="11.5" font-weight="600" fill="#161614">Linen Shirt</text>
+<text x="44" y="298" font-size="12" font-weight="700" fill="#161614">$56</text><text x="72" y="298" font-size="10.5" fill="#a9a598" text-decoration="line-through">$80</text>
+<text x="44" y="320" font-size="10" fill="#8b877c">12 of 40 left</text>
+<rect x="44" y="327" width="108" height="5" rx="2.5" fill="#ece7dc"/><rect x="44" y="327" width="32" height="5" rx="2.5" fill="#161614"/>
+<rect x="44" y="346" width="108" height="28" rx="14" fill="#161614"/><text x="98" y="364" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">Add to cart</text>
+
+<!-- card 2 -->
+<rect x="180" y="150" width="132" height="236" rx="14" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="186" y="156" width="120" height="104" rx="10" fill="#e3eadf"/>
+<path d="M210 186h72v52h-72z" fill="#a9bd9e"/><path d="M210 186h72v10h-72z" fill="#93a988"/><g stroke="#93a988" stroke-width="1.2"><path d="M214 238v8M222 238v8M230 238v8M238 238v8M246 238v8M254 238v8M262 238v8M270 238v8M278 238v8"/></g>
+<rect x="192" y="162" width="38" height="18" rx="9" fill="#e8964a"/><text x="211" y="174.5" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">−20%</text>
+<text x="192" y="280" font-size="11.5" font-weight="600" fill="#161614">Wool Throw</text>
+<text x="192" y="298" font-size="12" font-weight="700" fill="#161614">$96</text><text x="220" y="298" font-size="10.5" fill="#a9a598" text-decoration="line-through">$120</text>
+<text x="192" y="320" font-size="10" font-weight="600" fill="#b56f2f">Only 4 of 30 left</text>
+<rect x="192" y="327" width="108" height="5" rx="2.5" fill="#ece7dc"/><rect x="192" y="327" width="14" height="5" rx="2.5" fill="#e8964a"/>
+<rect x="192" y="346" width="108" height="28" rx="14" fill="#161614"/><text x="246" y="364" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">Add to cart</text>
+
+<!-- card 3 -->
+<rect x="328" y="150" width="132" height="236" rx="14" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="334" y="156" width="120" height="104" rx="10" fill="#f0e4d8"/>
+<path d="M364 214h60a30 26 0 0 1-60 0z" fill="#c9a593"/><ellipse cx="394" cy="214" rx="30" ry="6" fill="#ddbfae"/><path d="M372 200h44a22 16 0 0 1-44 0z" fill="#efe6c9"/><ellipse cx="394" cy="200" rx="22" ry="4" fill="#f7f1e3"/>
+<rect x="340" y="162" width="38" height="18" rx="9" fill="#e8964a"/><text x="359" y="174.5" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">−30%</text>
+<text x="340" y="280" font-size="11.5" font-weight="600" fill="#161614">Stoneware Bowls</text>
+<text x="340" y="298" font-size="12" font-weight="700" fill="#161614">$35</text><text x="368" y="298" font-size="10.5" fill="#a9a598" text-decoration="line-through">$50</text>
+<text x="340" y="320" font-size="10" fill="#8b877c">22 of 50 left</text>
+<rect x="340" y="327" width="108" height="5" rx="2.5" fill="#ece7dc"/><rect x="340" y="327" width="48" height="5" rx="2.5" fill="#161614"/>
+<rect x="340" y="346" width="108" height="28" rx="14" fill="#161614"/><text x="394" y="364" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">Add to cart</text>
+
+<!-- card 4 sold out -->
+<rect x="476" y="150" width="132" height="236" rx="14" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="482" y="156" width="120" height="104" rx="10" fill="#efe9dd"/>
+<path d="M516 196h52l-5 52h-42z" fill="#d9cb9c" opacity=".55"/><path d="M530 196v-10a12 12 0 0 1 24 0v10" fill="none" stroke="#c9b886" stroke-width="3" opacity=".55"/>
+<rect x="488" y="162" width="52" height="18" rx="9" fill="#ffffff" stroke="#ddd7c9"/><text x="514" y="174.5" font-size="9.5" font-weight="600" fill="#8b877c" text-anchor="middle">Sold out</text>
+<text x="488" y="280" font-size="11.5" font-weight="600" fill="#a9a598">Canvas Tote</text>
+<text x="488" y="298" font-size="12" font-weight="700" fill="#a9a598">$28</text><text x="516" y="298" font-size="10.5" fill="#b9b4a6" text-decoration="line-through">$40</text>
+<text x="488" y="320" font-size="10" fill="#a9a598">0 of 25 left</text>
+<rect x="488" y="327" width="108" height="5" rx="2.5" fill="#ece7dc"/>
+<rect x="488" y="346" width="108" height="28" rx="14" fill="none" stroke="#ddd7c9"/><text x="542" y="364" font-size="10.5" font-weight="600" fill="#a9a598" text-anchor="middle">Sold out</text>
+</g>
+</svg>

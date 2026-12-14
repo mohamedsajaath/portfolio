@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Before / After Slider preview">
+  <defs>
+    <filter id="ba-sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#161614" flood-opacity=".14"/></filter>
+    <clipPath id="ba-card"><rect x="72" y="92" width="496" height="280" rx="14"/></clipPath>
+    <clipPath id="ba-split"><rect class="ba-move" x="-200" y="0" width="500" height="400"/></clipPath>
+    <linearGradient id="ba-fresh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2f8"/><stop offset="1" stop-color="#c9d3e2"/></linearGradient>
+    <linearGradient id="ba-dull" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cbbfa6"/><stop offset="1" stop-color="#a99b7f"/></linearGradient>
+    <pattern id="ba-weave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3H6" stroke="#ffffff" stroke-opacity=".45" stroke-width="1"/>
+      <path d="M3 0V6" stroke="#ffffff" stroke-opacity=".2" stroke-width="1"/>
+    </pattern>
+    <pattern id="ba-weave-d" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3H6" stroke="#8f826a" stroke-opacity=".35" stroke-width="1"/>
+      <path d="M3 0V6" stroke="#8f826a" stroke-opacity=".2" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .ba-move { animation: ba-drift 7s ease-in-out infinite; }
+      @keyframes ba-drift { 0%, 100% { transform: translateX(0); } 35% { transform: translateX(46px); } 70% { transform: translateX(-40px); } }
+    }
+  </style>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="640" height="400" fill="#f5f2ea"/>
+    <!-- header -->
+    <rect width="640" height="36" fill="#ffffff" opacity=".75"/>
+    <path d="M0 36.5H640" stroke="#ddd7c9"/>
+    <rect x="24" y="13" width="46" height="10" rx="5" fill="#161614"/>
+    <g fill="#8b877c" font-size="10"><text x="250" y="22">Shop</text><text x="288" y="22">New in</text><text x="336" y="22">Journal</text></g>
+    <rect x="594" y="14" width="12" height="11" rx="2" fill="none" stroke="#161614" stroke-width="1.3"/>
+    <path d="M597 14v-2a3 3 0 0 1 6 0v2" fill="none" stroke="#161614" stroke-width="1.3"/>
+
+    <!-- heading + tabs -->
+    <text x="72" y="68" font-family="Georgia, serif" font-size="20" fill="#161614">One wash. See the difference.</text>
+    <text x="72" y="83" font-size="10.5" fill="#8b877c">Same shirt, before and after a single cycle</text>
+    <g font-size="10.5" text-anchor="middle">
+      <rect x="400" y="58" width="52" height="24" rx="12" fill="#161614"/>
+      <text x="426" y="74" fill="#ffffff">Linen</text>
+      <rect x="458" y="58" width="54" height="24" rx="12" fill="#ffffff" stroke="#ddd7c9"/>
+      <text x="485" y="74" fill="#161614">Cotton</text>
+      <rect x="518" y="58" width="50" height="24" rx="12" fill="#ffffff" stroke="#ddd7c9"/>
+      <text x="543" y="74" fill="#161614">Wool</text>
+    </g>
+
+    <!-- image pair -->
+    <g clip-path="url(#ba-card)">
+      <!-- after (fresh) -->
+      <rect x="72" y="92" width="496" height="280" fill="url(#ba-fresh)"/>
+      <rect x="72" y="92" width="496" height="280" fill="url(#ba-weave)"/>
+      <path d="M72 300C200 250 330 330 568 230V372H72z" fill="#ffffff" opacity=".25"/>
+      <path d="M150 92C230 180 300 210 568 170" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="10"/>
+      <g fill="#ffffff">
+        <path d="M470 150l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+        <path d="M520 214l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" opacity=".85"/>
+        <path d="M430 270l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" opacity=".7"/>
+      </g>
+      <!-- before (dull) -->
+      <g clip-path="url(#ba-split)">
+        <rect x="72" y="92" width="496" height="280" fill="url(#ba-dull)"/>
+        <rect x="72" y="92" width="496" height="280" fill="url(#ba-weave-d)"/>
+        <path d="M72 300C200 250 330 330 568 230V372H72z" fill="#8f826a" opacity=".18"/>
+        <path d="M150 92C230 180 300 210 568 170" fill="none" stroke="#8f826a" stroke-opacity=".3" stroke-width="10"/>
+        <g fill="#7f7258">
+          <ellipse cx="150" cy="200" rx="34" ry="22" opacity=".28"/>
+          <ellipse cx="160" cy="206" rx="18" ry="11" opacity=".25"/>
+          <ellipse cx="248" cy="296" rx="26" ry="17" opacity=".24"/>
+          <ellipse cx="236" cy="140" rx="14" ry="9" opacity=".22"/>
+        </g>
+        <g fill="none" stroke="#7f7258" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round">
+          <path d="M96 250c30-10 52-4 80 8"/><path d="M190 230c20 12 44 16 70 10"/><path d="M110 330c26-14 60-18 98-6"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- labels -->
+    <rect x="88" y="108" width="58" height="22" rx="11" fill="#161614" opacity=".5"/>
+    <text x="117" y="123" font-size="10.5" fill="#ffffff" text-anchor="middle">Before</text>
+    <rect x="498" y="108" width="54" height="22" rx="11" fill="#ffffff"/>
+    <text x="525" y="123" font-size="10.5" fill="#161614" text-anchor="middle">After</text>
+
+    <!-- divider + handle -->
+    <g class="ba-move">
+      <rect x="298.75" y="92" width="2.5" height="280" fill="#ffffff"/>
+      <g filter="url(#ba-sh)"><circle cx="300" cy="232" r="21" fill="#ffffff"/></g>
+      <circle cx="300" cy="232" r="21" fill="none" stroke="#c1ff72" stroke-width="3"/>
+      <path d="M293 225l-7 7 7 7M307 225l7 7-7 7" fill="none" stroke="#161614" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M314 250l0 22 5-5 4 9 4-2-4-9 7 0z" fill="#ffffff" stroke="#161614" stroke-width="1.2" stroke-linejoin="round"/>
+    </g>
+
+    <text x="320" y="390" font-size="10" fill="#8b877c" text-anchor="middle">Drag, tap or use ← → keys to compare</text>
+  </g>
+</svg>

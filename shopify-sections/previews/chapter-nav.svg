@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Chapter Progress Nav preview">
+<defs>
+<filter id="chn-sh" x="-5%" y="-40%" width="110%" height="200%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#161614" flood-opacity=".08"/></filter>
+<linearGradient id="chn-img" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe6d6"/><stop offset="1" stop-color="#dccfb9"/></linearGradient>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.chn-fill{transform-box:view-box;transform-origin:32px 0;animation:chn-g 8s linear infinite}@keyframes chn-g{0%{transform:scaleX(.62)}100%{transform:scaleX(1.18)}}.chn-tip{animation:chn-t 8s linear infinite}@keyframes chn-t{0%{transform:translateX(-109.4px)}100%{transform:translateX(51.8px)}}.chn-page{animation:chn-s 8s linear infinite}@keyframes chn-s{0%{transform:translateY(40px)}100%{transform:translateY(-40px)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<!-- page content (scrolls under the bar) -->
+<g class="chn-page">
+<text x="32" y="140" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8b877c">CHAPTER 03</text>
+<text x="32" y="178" font-size="32" fill="#161614" font-family="Georgia, serif">Materials</text>
+<text x="32" y="206" font-size="12" fill="#161614" opacity=".8">We buy our wool from three farms in</text>
+<text x="32" y="224" font-size="12" fill="#161614" opacity=".8">the Scottish Borders. It is spun 40 miles</text>
+<text x="32" y="242" font-size="12" fill="#161614" opacity=".8">away and dyed with plants, not salts.</text>
+<rect x="32" y="262" width="250" height="6" rx="3" fill="#ddd7c9"/><rect x="32" y="276" width="220" height="6" rx="3" fill="#ddd7c9"/><rect x="32" y="290" width="236" height="6" rx="3" fill="#ddd7c9"/>
+<rect x="328" y="116" width="280" height="196" rx="14" fill="url(#chn-img)"/>
+<g><circle cx="404" cy="236" r="40" fill="#cfc4ab"/><path d="M370 220c20 10 48 10 68 0M366 238c24 10 52 10 76 0M372 256c20 8 44 8 64 0" fill="none" stroke="#b9ab8e" stroke-width="2"/></g>
+<g><circle cx="486" cy="250" r="34" fill="#b3c6a8"/><path d="M457 238c18 8 40 8 58 0M454 254c20 8 44 8 64 0M460 270c16 6 36 6 52 0" fill="none" stroke="#97ab8c" stroke-width="2"/></g>
+<g><circle cx="556" cy="226" r="30" fill="#d4b3a2"/><path d="M530 216c16 7 36 7 52 0M528 230c18 7 38 7 56 0M532 244c14 6 32 6 48 0" fill="none" stroke="#bf9a88" stroke-width="2"/></g>
+<text x="32" y="352" font-size="10" font-weight="600" letter-spacing="1.6" fill="#b9b4a6">CHAPTER 04</text>
+<text x="32" y="388" font-size="32" fill="#161614" font-family="Georgia, serif" opacity=".35">Makers</text>
+<rect x="328" y="336" width="280" height="90" rx="14" fill="#e9d6cc" opacity=".6"/>
+</g>
+<!-- header -->
+<rect width="640" height="36" fill="#ffffff"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<!-- sticky chapter bar -->
+<rect x="0" y="37" width="640" height="56" fill="#ffffff" filter="url(#chn-sh)"/>
+<g font-size="12.5">
+<text x="32" y="68" font-size="10" font-weight="600" fill="#a9a598">01</text><text x="52" y="68" fill="#161614">Our start</text>
+<text x="147" y="68" font-size="10" font-weight="600" fill="#a9a598">02</text><text x="167" y="68" fill="#161614">The mill</text>
+<rect x="254" y="49" width="108" height="28" rx="14" fill="#f5f2ea"/>
+<text x="266" y="68" font-size="10" font-weight="700" fill="#161614">03</text><text x="286" y="68" fill="#161614" font-weight="700">Materials</text>
+<text x="377" y="68" font-size="10" font-weight="600" fill="#b9b4a6">04</text><text x="397" y="68" fill="#a9a598">Makers</text>
+<text x="492" y="68" font-size="10" font-weight="600" fill="#b9b4a6">05</text><text x="512" y="68" fill="#a9a598">Today</text>
+</g>
+
+<rect x="32" y="88" width="576" height="3" rx="1.5" fill="#ece7dc"/>
+<g fill="#ffffff"><rect x="146" y="88" width="2" height="3"/><rect x="261" y="88" width="2" height="3"/><rect x="376" y="88" width="2" height="3"/><rect x="491" y="88" width="2" height="3"/></g>
+<rect class="chn-fill" x="32" y="88" width="288" height="3" rx="1.5" fill="#161614"/>
+<g class="chn-tip"><circle cx="320" cy="89.5" r="5" fill="#c1ff72" stroke="#161614" stroke-width="1.5"/></g>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Exit-Intent Offer preview">
+<defs><filter id="xo-sh" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#161614" flood-opacity=".22"/></filter></defs>
+<style>@media (prefers-reduced-motion: no-preference){.xo-cur{animation:xo-c 5s cubic-bezier(.5,0,.2,1) infinite}@keyframes xo-c{0%{transform:translate(-60px,250px)}30%,100%{transform:translate(0,0)}}.xo-card{transform-box:fill-box;transform-origin:50% 50%;animation:xo-in 5s ease infinite}@keyframes xo-in{0%,30%{opacity:0;transform:scale(.94)}42%,100%{opacity:1;transform:scale(1)}}.xo-dim{animation:xo-d 5s ease infinite}@keyframes xo-d{0%,30%{opacity:0}42%,100%{opacity:.45}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<rect x="24" y="56" width="280" height="320" rx="14" fill="#e8e1d2"/><g transform="translate(76 128) scale(4.2)" fill="#cfc4ab"><path d="M16 10L20 9Q22 11.5 24 9L28 10L34 14L37 30L33 31L30 20V35H14V20L11 31L7 30L10 14Z"/></g>
+<rect x="328" y="64" width="100" height="8" rx="4" fill="#ddd7c9"/><text x="328" y="100" font-size="22" fill="#161614" font-family="Georgia, serif">Merino Crew</text><text x="328" y="124" font-size="14" fill="#161614" font-weight="700">$84</text>
+<rect x="328" y="146" width="260" height="7" rx="3.5" fill="#ddd7c9"/><rect x="328" y="160" width="200" height="7" rx="3.5" fill="#ddd7c9"/>
+<rect x="328" y="196" width="260" height="40" rx="20" fill="#161614"/>
+<rect class="xo-dim" width="640" height="400" fill="#161614" opacity=".45"/>
+<g class="xo-card">
+<rect x="150" y="66" width="340" height="304" rx="18" fill="#ffffff" filter="url(#xo-sh)"/>
+<path d="M461 82l10 10M471 82l-10 10" fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+<text x="320" y="106" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6" text-anchor="middle">BEFORE YOU GO</text>
+<text x="320" y="140" font-size="26" fill="#161614" font-family="Georgia, serif" text-anchor="middle">Take 10% off</text>
+<text x="320" y="170" font-size="26" fill="#161614" font-family="Georgia, serif" text-anchor="middle">your first order</text>
+<text x="320" y="194" font-size="11.5" fill="#8b877c" text-anchor="middle">Use it today on anything in the shop.</text>
+<rect x="182" y="210" width="276" height="46" rx="12" fill="#f5f2ea" stroke="#161614" stroke-dasharray="4 3"/>
+<text x="200" y="240" font-size="20" fill="#161614" font-weight="800" letter-spacing="3">STAY10</text>
+<rect x="374" y="219" width="74" height="28" rx="14" fill="#ffffff" stroke="#161614"/><rect x="388" y="228" width="8" height="10" rx="1.5" fill="none" stroke="#161614" stroke-width="1.3"/><path d="M391 225h6.5a1.5 1.5 0 0 1 1.5 1.5V235" fill="none" stroke="#161614" stroke-width="1.3" stroke-linecap="round"/><text x="420" y="237.5" font-size="11" fill="#161614" font-weight="600" text-anchor="middle">Copy</text>
+<rect x="182" y="268" width="276" height="42" rx="21" fill="#161614"/><text x="320" y="293.5" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Apply and keep shopping</text>
+<text x="320" y="332" font-size="11" fill="#161614" text-anchor="middle" text-decoration="underline">No thanks</text>
+<text x="320" y="354" font-size="9.5" fill="#a9a598" text-anchor="middle">Shown once every 7 days · never on the cart page</text>
+</g>
+<g class="xo-cur"><path d="M540 12l0 17 4.6-4.2 3.2 7 3-1.4-3.1-6.9 6.2-.3Z" fill="#161614" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/></g>
+<path d="M528 30v-14M523 21l5-5 5 5" fill="none" stroke="#e8964a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

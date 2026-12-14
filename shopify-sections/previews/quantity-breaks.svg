@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Quantity Break Cards preview">
+<defs><linearGradient id="qb-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3eadc"/><stop offset="1" stop-color="#cfdac6"/></linearGradient>
+<path id="qb-sock" d="M0 0h36v62q0 8 8 12l30 13q14 6 8 22t-24 10l-50-21q-8-4-8-14z"/>
+<filter id="qb-sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#161614" flood-opacity=".1"/></filter></defs>
+<style>@media (prefers-reduced-motion: no-preference){.qb-sel{animation:qb-pick 6s cubic-bezier(.5,0,.2,1) infinite}@keyframes qb-pick{0%,22%{transform:translateY(-62px)}34%,100%{transform:translateY(0)}}.qb-cur{animation:qb-cur 6s ease-in-out infinite}@keyframes qb-cur{0%{transform:translate(40px,-70px);opacity:0}12%{opacity:1}24%,30%{transform:translate(0,0);opacity:1}31%{transform:translate(0,0) scale(.92)}40%,100%{transform:translate(0,0);opacity:0}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<rect x="32" y="52" width="260" height="320" rx="14" fill="url(#qb-bg)"/>
+<g transform="translate(70 120) rotate(-14)"><use href="#qb-sock" fill="#e2d6bf"/><rect x="0" y="0" width="36" height="12" fill="#cbbd9f"/><path d="M56 104l24 10" stroke="#cbbd9f" stroke-width="10" stroke-linecap="round"/></g>
+<g transform="translate(120 112)"><use href="#qb-sock" fill="#d9b8a6"/><rect x="0" y="0" width="36" height="12" fill="#c49d89"/></g>
+<g transform="translate(168 122) rotate(12)"><use href="#qb-sock" fill="#9fb592"/><rect x="0" y="0" width="36" height="12" fill="#879d7b"/></g>
+<rect x="48" y="66" width="52" height="22" rx="11" fill="#ffffff"/><text x="74" y="81" font-size="10" font-weight="600" fill="#161614" text-anchor="middle">3-pack</text>
+<text x="162" y="320" font-size="10" fill="#161614" opacity=".55" text-anchor="middle" letter-spacing="1.6">MERINO · CUSHIONED SOLE</text>
+<text x="320" y="64" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6">FENWICK OUTDOOR</text>
+<text x="320" y="90" font-size="22" fill="#161614" font-family="Georgia, serif">Trail Merino Socks</text>
+<g fill="#161614"><path d="M325 98l1.8 3.7 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.8 4-.6z"/><path d="M339 98l1.8 3.7 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.8 4-.6z"/><path d="M353 98l1.8 3.7 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.8 4-.6z"/><path d="M367 98l1.8 3.7 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.8 4-.6z"/><path d="M381 98l1.8 3.7 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.8 4-.6z" opacity=".35"/></g>
+<text x="392" y="108" font-size="10.5" fill="#8b877c">4.8 · 2,140 reviews</text>
+<path d="M320 130.5H404M524 130.5H608" stroke="#ddd7c9"/><text x="464" y="134" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6" text-anchor="middle">BUNDLE &amp; SAVE</text>
+<rect x="320" y="144" width="288" height="54" rx="10" fill="#ffffff" stroke="#ddd7c9"/>
+<rect x="320" y="206" width="288" height="54" rx="10" fill="#ffffff" stroke="#ddd7c9" filter="url(#qb-sh)"/>
+<rect x="320" y="268" width="288" height="54" rx="10" fill="#ffffff" stroke="#ddd7c9"/>
+<g fill="#ffffff" stroke="#b9b4a6" stroke-width="1.4"><circle cx="340" cy="171" r="7"/><circle cx="340" cy="233" r="7"/><circle cx="340" cy="295" r="7"/></g>
+<g class="qb-sel"><rect x="320" y="206" width="288" height="54" rx="10" fill="#f5f2ea" fill-opacity=".55" stroke="#161614" stroke-width="1.6"/><circle cx="340" cy="233" r="7" fill="#ffffff" stroke="#161614" stroke-width="1.4"/><circle cx="340" cy="233" r="3.8" fill="#161614"/></g>
+<g font-size="13" font-weight="700" fill="#161614"><text x="356" y="168">Buy 1</text><text x="356" y="230">Buy 2</text><text x="356" y="292">Buy 3</text></g>
+<rect x="400" y="219" width="54" height="15" rx="7.5" fill="#c1ff72"/><text x="427" y="230" font-size="9" font-weight="700" fill="#161614" text-anchor="middle">Save 10%</text>
+<rect x="400" y="281" width="54" height="15" rx="7.5" fill="#c1ff72"/><text x="427" y="292" font-size="9" font-weight="700" fill="#161614" text-anchor="middle">Save 20%</text>
+<g font-size="10" fill="#8b877c"><text x="356" y="184">1 pair · $16.00 each</text><text x="356" y="246">2 pairs · $14.40 each</text><text x="356" y="308">3 pairs · $12.80 each</text></g>
+<g font-size="13" font-weight="700" fill="#161614" text-anchor="end"><text x="592" y="174">$16.00</text><text x="592" y="230">$28.80</text><text x="592" y="292">$38.40</text></g>
+<g font-size="9.5" fill="#a9a598" text-anchor="end" text-decoration="line-through"><text x="592" y="246">$32.00</text><text x="592" y="308">$48.00</text></g>
+<rect x="514" y="198" width="78" height="16" rx="8" fill="#161614"/><text x="553" y="209.5" font-size="9" font-weight="700" fill="#c1ff72" text-anchor="middle">MOST POPULAR</text>
+<rect x="524" y="260" width="68" height="16" rx="8" fill="#ffffff" stroke="#e8964a"/><text x="558" y="271.5" font-size="9" font-weight="700" fill="#d17a22" text-anchor="middle">BEST VALUE</text>
+<g class="qb-cur"><path d="M494 238l0 18 5-4.5 3.5 7.5 3-1.4-3.5-7.4 6.6-.6z" fill="#ffffff" stroke="#161614" stroke-width="1.3" stroke-linejoin="round"/></g>
+<rect x="320" y="334" width="288" height="38" rx="19" fill="#161614"/>
+<text x="464" y="357" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">Add 2 pairs · $28.80</text>
+<text x="464" y="390" font-size="9.5" fill="#8b877c" text-anchor="middle">Discount applies automatically at checkout</text>
+</g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Spin-to-Win Wheel preview">
+<defs>
+<filter id="sw-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#161614" flood-opacity=".22"/></filter>
+<clipPath id="sw-clip"><rect x="40" y="58" width="560" height="324" rx="18"/></clipPath>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.sw-spin{transform-box:fill-box;transform-origin:50% 50%;animation:sw-r 6s cubic-bezier(.15,.75,.2,1) infinite}@keyframes sw-r{0%{transform:rotate(-1140deg)}55%,100%{transform:rotate(0deg)}}.sw-win{animation:sw-f 6s ease infinite}@keyframes sw-f{0%,52%{opacity:0;transform:translateY(6px)}62%,100%{opacity:1;transform:translateY(0)}}}</style>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="640" height="400" fill="#f5f2ea"/>
+<rect width="640" height="36" fill="#ffffff" opacity=".6"/><line x1="0" y1="36.5" x2="640" y2="36.5" stroke="#ddd7c9"/><circle cx="30" cy="18" r="7" fill="#161614"/><rect x="42" y="14" width="40" height="8" rx="4" fill="#161614" opacity=".8"/><rect x="246" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="292" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="338" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><rect x="384" y="15.5" width="34" height="5" rx="2.5" fill="#ddd7c9"/><circle cx="582" cy="17" r="5" fill="none" stroke="#8b877c" stroke-width="1.5"/><path d="M586 21l3 3" stroke="#8b877c" stroke-width="1.5" stroke-linecap="round"/><rect x="603" y="12" width="12" height="12" rx="3" fill="none" stroke="#8b877c" stroke-width="1.5"/>
+<rect x="32" y="56" width="280" height="150" rx="12" fill="#e8e1d2"/><rect x="328" y="62" width="180" height="12" rx="6" fill="#ddd7c9"/><rect x="328" y="84" width="240" height="7" rx="3.5" fill="#ddd7c9" opacity=".7"/><rect x="32" y="222" width="180" height="150" rx="12" fill="#d9e3d3"/><rect x="228" y="222" width="180" height="150" rx="12" fill="#e9d6cc"/><rect x="424" y="222" width="184" height="150" rx="12" fill="#efe6c9"/>
+<rect width="640" height="400" fill="#161614" opacity=".5"/>
+
+<rect x="40" y="58" width="560" height="324" rx="18" fill="#ffffff" filter="url(#sw-sh)"/>
+<rect x="40" y="58" width="262" height="324" fill="#efe9dc" clip-path="url(#sw-clip)"/>
+<g transform="translate(171 222) scale(.9)">
+<circle r="120" fill="#161614"/>
+<g fill="#f5f2ea"><circle cx="0" cy="-114" r="2.2"/><circle cx="57" cy="-98.7" r="2.2"/><circle cx="98.7" cy="-57" r="2.2"/><circle cx="114" cy="0" r="2.2"/><circle cx="98.7" cy="57" r="2.2"/><circle cx="57" cy="98.7" r="2.2"/><circle cx="0" cy="114" r="2.2"/><circle cx="-57" cy="98.7" r="2.2"/><circle cx="-98.7" cy="57" r="2.2"/><circle cx="-114" cy="0" r="2.2"/><circle cx="-98.7" cy="-57" r="2.2"/><circle cx="-57" cy="-98.7" r="2.2"/></g>
+<g class="sw-spin">
+<path d="M0 0L-54 -93.5A108 108 0 0 1 54 -93.5Z" fill="#c1ff72"/>
+<path d="M0 0L54 -93.5A108 108 0 0 1 108 0Z" fill="#2a2a26"/>
+<path d="M0 0L108 0A108 108 0 0 1 54 93.5Z" fill="#f5f2ea"/>
+<path d="M0 0L54 93.5A108 108 0 0 1 -54 93.5Z" fill="#2a2a26"/>
+<path d="M0 0L-54 93.5A108 108 0 0 1 -108 0Z" fill="#e8964a"/>
+<path d="M0 0L-108 0A108 108 0 0 1 -54 -93.5Z" fill="#2a2a26"/>
+<g font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing=".6">
+<text transform="rotate(-90)" x="66" y="4" fill="#161614">20% OFF</text>
+<text transform="rotate(-30)" x="66" y="4" fill="#f5f2ea">FREE SHIP</text>
+<text transform="rotate(30)" x="66" y="4" fill="#161614">5% OFF</text>
+<text transform="rotate(90)" x="66" y="4" fill="#f5f2ea">15% OFF</text>
+<text transform="rotate(150)" x="66" y="4" fill="#161614">FREE GIFT</text>
+<text transform="rotate(210)" x="66" y="4" fill="#f5f2ea">10% OFF</text>
+</g>
+</g>
+<circle r="19" fill="#ffffff" stroke="#161614" stroke-width="3"/><circle r="5" fill="#161614"/>
+<path d="M-11 -126H11L0 -104Z" fill="#ffffff" stroke="#161614" stroke-width="2" stroke-linejoin="round"/>
+</g>
+
+<path d="M571 76l10 10M581 76l-10 10" fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round"/>
+<text x="324" y="102" font-size="10" fill="#8b877c" font-weight="600" letter-spacing="1.6">WELCOME GIFT</text>
+<text x="324" y="134" font-size="26" fill="#161614" font-family="Georgia, serif">Spin to win</text>
+<text x="324" y="158" font-size="11.5" fill="#8b877c">Join the list, spin once, and use your</text>
+<text x="324" y="174" font-size="11.5" fill="#8b877c">code on your first order.</text>
+<rect x="324" y="190" width="254" height="38" rx="10" fill="#f5f2ea" stroke="#ddd7c9"/><text x="338" y="213" font-size="12" fill="#161614">maya@example.com</text>
+<circle cx="558" cy="209" r="9" fill="#c1ff72"/><path d="M553.8 209.2l2.8 2.8 5-5.4" fill="none" stroke="#161614" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="sw-win">
+<rect x="324" y="240" width="254" height="78" rx="12" fill="#161614"/>
+<text x="340" y="262" font-size="10" fill="#c1ff72" font-weight="600" letter-spacing="1.6">YOU WON 20% OFF</text>
+<text x="340" y="298" font-size="24" fill="#f5f2ea" font-weight="800" letter-spacing="3">SPIN20</text>
+<rect x="500" y="280" width="62" height="26" rx="13" fill="none" stroke="#f5f2ea" stroke-opacity=".4"/><rect x="511" y="288" width="8" height="10" rx="1.5" fill="none" stroke="#f5f2ea" stroke-width="1.2"/><text x="540" y="297" font-size="10.5" fill="#f5f2ea" font-weight="600" text-anchor="middle">Copy</text>
+<rect x="324" y="328" width="254" height="38" rx="19" fill="#ffffff" stroke="#161614" stroke-width="1.3"/><text x="440" y="351.5" font-size="12" fill="#161614" font-weight="600" text-anchor="middle">Apply to cart</text><path d="M484 347.5h12M491 342.5l5 5-5 5" fill="none" stroke="#161614" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>
