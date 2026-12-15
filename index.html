@@ -28,22 +28,20 @@
   <meta name="twitter:image" content="https://sajaath.com/assets/images/og-image.jpg">
   <meta name="trustpilot-one-time-domain-verification-id" content="27b4da66-4d97-4642-b2e6-2c1d481d2553" />
 
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M9G8R5TB"></script>
+  <!-- Google Tag Manager -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M9G8R5TB');
+    // Google Ads "Submit lead form" conversion. Called when a lead is actually sent (see reportLead() calls), not on page view.
+    window.reportLead = function () {
+      gtag('event', 'conversion', { 'send_to': 'AW-18627019763/UhY9CKmtrMkdEPOHh7JF', 'value': 1.0, 'currency': 'USD' });
+    };
   </script>
-
-
-  <!-- Event snippet for Submit lead forms conversion page -->
-  <script>
-    gtag('event', 'conversion', {
-        'send_to': 'AW-18627019763/UhY9CKmtrMkdEPOHh7JF',
-        'value': 1.0,
-        'currency': 'USD'
-    });
-  </script>
+  <!-- End Google Tag Manager -->
 
   <!-- Structured data. The FAQ entries mirror the visible FAQ section; keep them in sync. -->
   <script type="application/ld+json">
@@ -5363,9 +5361,13 @@
       y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, "clarity", "script", "vsv3wtinj0");
   </script>
+  <link rel="stylesheet" href="./assets/chatbot/drip.css">
 </head>
 
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9G8R5TB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <!-- icon sprite: <svg class="ico"><use href="#i-arrow"/></svg> -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
@@ -7762,6 +7764,15 @@
         e.preventDefault();
         openCall();
       }));
+
+      // Google Ads lead conversion: a booked call. Calendly's inline embed posts this event to the page.
+      // (The ClickUp inquiry form cannot be observed from here: its embed only posts resize messages.)
+      let leadSent = false;
+      addEventListener('message', e => {
+        if (leadSent || e.origin !== 'https://calendly.com' || e.data?.event !== 'calendly.event_scheduled') return;
+        leadSent = true;
+        window.reportLead?.();
+      });
 
       // Copy email
       const copyBtn = $('#copyBtn');
