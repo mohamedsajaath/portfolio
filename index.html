@@ -57,6 +57,7 @@
           "url": "https://sajaath.com/",
           "image": "https://sajaath.com/assets/images/team/sajaath-profile.jpg",
           "jobTitle": "Shopify Developer",
+          "email": "hello@sajaath.com",
           "description": "Shopify developer based in Colombo, Sri Lanka, working with brands and agencies across Europe and around the world on store development and customisation.",
           "address": { "@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK" },
           "knowsAbout": ["Shopify", "Shopify Liquid", "Shopify Theme Development", "Shopify Plus", "Conversion Rate Optimisation", "Web Performance", "JavaScript"],
@@ -93,7 +94,83 @@
           "founder": { "@id": "https://sajaath.com/#person" },
           "address": { "@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK" },
           "areaServed": "Worldwide",
-          "serviceType": ["Shopify Theme Development", "Shopify Liquid Development", "Shopify Store Optimisation", "Conversion Rate Optimisation"]
+          "serviceType": ["Shopify Theme Development", "Shopify Liquid Development", "Shopify Store Optimisation", "Conversion Rate Optimisation"],
+          "email": "hello@sajaath.com",
+          "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "hello@sajaath.com", "url": "https://calendly.com/hello-sajaath/30min", "availableLanguage": "en" },
+          "currenciesAccepted": "USD",
+          "priceRange": "$40 - $2,499",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "@id": "https://sajaath.com/#pricing",
+            "name": "Rates for agencies & stores",
+            "url": "https://sajaath.com/#pricing",
+            "itemListElement": [
+            {
+              "@type": "Offer",
+              "@id": "https://sajaath.com/#offer-hourly",
+              "name": "Hourly",
+              "description": "Shopify development by the hour, for one-off fixes, small features and bigger builds. No minimum hours; billed for the hours worked; bigger builds quoted up front. A $100 deposit starts the work and is deducted from the bill.",
+              "url": "https://sajaath.com/#pricing",
+              "price": "40",
+              "priceCurrency": "USD",
+              "priceSpecification": { "@type": "UnitPriceSpecification", "price": "40", "priceCurrency": "USD", "unitCode": "HUR", "unitText": "hour" },
+              "availability": "https://schema.org/InStock",
+              "offeredBy": { "@id": "https://sajaath.com/#person" },
+              "itemOffered": { "@type": "Service", "name": "Hourly Shopify development", "serviceType": "Shopify development", "provider": { "@id": "https://sajaath.com/#person" } }
+            },
+            {
+              "@type": "Offer",
+              "@id": "https://sajaath.com/#offer-care",
+              "name": "Care",
+              "description": "Ongoing support for stores with small, regular changes: up to 10 hours of work a month, 2 installs from the section library a month, a reply within 48 hours and a monthly store health check. Paid upfront each month; month to month, cancel anytime.",
+              "url": "https://sajaath.com/#pricing",
+              "price": "249",
+              "priceCurrency": "USD",
+              "priceSpecification": { "@type": "UnitPriceSpecification", "price": "249", "priceCurrency": "USD", "unitCode": "MON", "unitText": "month" },
+              "availability": "https://schema.org/InStock",
+              "offeredBy": { "@id": "https://sajaath.com/#person" },
+              "itemOffered": { "@type": "Service", "name": "Care plan: monthly Shopify support", "serviceType": "Shopify development", "provider": { "@id": "https://sajaath.com/#person" } }
+            },
+            {
+              "@type": "Offer",
+              "@id": "https://sajaath.com/#offer-growth",
+              "name": "Growth",
+              "description": "Steady support for stores that keep improving: up to 20 hours of work a month, any section from the library, a reply within 24 hours, and a monthly health check plus one conversion idea. Paid upfront each month; month to month, cancel anytime.",
+              "url": "https://sajaath.com/#pricing",
+              "price": "899",
+              "priceCurrency": "USD",
+              "priceSpecification": { "@type": "UnitPriceSpecification", "price": "899", "priceCurrency": "USD", "unitCode": "MON", "unitText": "month" },
+              "availability": "https://schema.org/InStock",
+              "offeredBy": { "@id": "https://sajaath.com/#person" },
+              "itemOffered": { "@type": "Service", "name": "Growth plan: monthly Shopify support", "serviceType": "Shopify development", "provider": { "@id": "https://sajaath.com/#person" } }
+            },
+            {
+              "@type": "Offer",
+              "@id": "https://sajaath.com/#offer-on-call",
+              "name": "On-call plan",
+              "description": "On-call Shopify development at one flat rate: on call Monday to Friday with a reply within 3 hours on anything Shopify. Covers custom sections and the full section library, landing pages, product templates, theme updates, app styling and integrations, bug fixes and storefront improvements. Paid in 3 milestone payments each month.",
+              "url": "https://sajaath.com/#pricing",
+              "price": "2499",
+              "priceCurrency": "USD",
+              "priceSpecification": { "@type": "UnitPriceSpecification", "price": "2499", "priceCurrency": "USD", "unitCode": "MON", "unitText": "month" },
+              "availability": "https://schema.org/InStock",
+              "offeredBy": { "@id": "https://sajaath.com/#person" },
+              "itemOffered": { "@type": "Service", "name": "On-call Shopify development", "serviceType": "Shopify development", "provider": { "@id": "https://sajaath.com/#person" } }
+            },
+            {
+              "@type": "AggregateOffer",
+              "@id": "https://sajaath.com/shopify-sections/#offers",
+              "name": "Section Store",
+              "description": "100+ ready-made Shopify sections you buy once and keep, installed on your theme. No app and no monthly fee. Included in the Care and Growth plans.",
+              "url": "https://sajaath.com/shopify-sections/",
+              "priceCurrency": "USD",
+              "lowPrice": "24",
+              "highPrice": "79",
+              "offerCount": "110",
+              "itemOffered": { "@type": "Service", "@id": "https://sajaath.com/shopify-sections/#service", "name": "Shopify section installation", "url": "https://sajaath.com/shopify-sections/" }
+            }
+            ]
+          }
         },
         {
           "@type": "FAQPage",
