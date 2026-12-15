@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>My space — Sajaath Mohamed</title>
+  <meta name="description" content="A 3D flight through the work of Sajaath Mohamed, Shopify developer from Colombo: the person, the path and 18 stores, made of stardust. Scroll to fly.">
+  <link rel="canonical" href="https://sajaath.com/space/">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logos/sajaath-mark.svg">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="My space — Sajaath Mohamed">
+  <meta property="og:description" content="A 3D flight through my work. Scroll to fly.">
+  <meta property="og:url" content="https://sajaath.com/space/">
+  <meta property="og:image" content="https://sajaath.com/space/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="space.css">
+  <script>document.documentElement.className = 'js';</script>
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+    } }
+  </script>
+  <!-- if the 3D library cannot load, show the plain page -->
+  <script type="module" src="space.js" onerror="document.documentElement.className = 'flat'"></script>
+</head>
+
+<!--
+  How this page works: each <section> below is a stretch of scroll. space.js turns the scroll position into a
+  camera flight and shows the matching text. Edit any text here; years and stores are read from the two lists,
+  so adding an <li> adds a gate or a floating store. Without WebGL the page is a plain, readable page.
+-->
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="void" id="void" aria-hidden="true"></div>
+
+  <header class="top">
+    <a href="../" class="wordmark" aria-label="sajaath.com, home">sa<span class="j">j</span>aath</a>
+    <div>
+      <button type="button" class="quiet" id="sound" aria-pressed="false">Sound off</button>
+      <a class="quiet" href="../">Back to Earth</a>
+    </div>
+  </header>
+
+  <nav class="stars" id="stars" aria-label="Chapters">
+    <svg aria-hidden="true"><polyline id="starLine"/><polyline id="starLit"/></svg>
+    <a href="#arrive"><span>Arrive</span></a>
+    <a href="#me"><span>Me</span></a>
+    <a href="#world"><span>The world</span></a>
+    <a href="#path"><span>The path</span></a>
+    <a href="#stores"><span>The stores</span></a>
+    <a href="#gravity"><span>Gravity</span></a>
+    <a href="#yours"><span>Yours</span></a>
+  </nav>
+
+  <main>
+    <section id="arrive" style="--len:170">
+      <div class="copy center" data-show="-1 .5">
+        <h1>Step into<br>my <em>space</em></h1>
+        <p class="lede">Sajaath Mohamed, Shopify developer. Scroll to fly.</p>
+      </div>
+    </section>
+
+    <section id="me" style="--len:300">
+      <div class="copy" data-show=".14 .82">
+        <h2>This is me, made of <em>stardust</em></h2>
+        <p>I'm Sajaath, a certified Shopify developer. For three years I've been turning Liquid into stores that look right, load fast and sell.</p>
+        <button type="button" class="aura-btn" id="aura"><i></i><span id="auraTxt">Hold to raise my aura</span></button>
+      </div>
+    </section>
+
+    <section id="world" style="--len:260">
+      <div class="copy right" data-show=".2 .84">
+        <h2>One desk in Colombo, stores <em>everywhere</em></h2>
+        <p>I work from Sri Lanka with brands and agencies in Germany, Australia and the USA. Right now it's <b id="clock">late</b> at my desk.</p>
+      </div>
+    </section>
+
+    <section id="path" style="--len:620">
+      <div class="copy center" data-show=".01 .1">
+        <h2>The long way <em>here</em></h2>
+      </div>
+      <div class="copy low">
+        <ol class="years" id="years">
+          <li data-year="2019"><h3><span>2019</span> CCTV technician</h3><p>Telica CCTV, Puttalam. Three years of troubleshooting camera systems, long before the first line of code.</p></li>
+          <li data-year="2022"><h3><span>2022</span> Taught myself to code</h3><p>A career break, freeCodeCamp and a lot of hands-on projects. The step that turned into a career.</p></li>
+          <li data-year="2023"><h3><span>2023</span> First developer role</h3><p>Trainee, then software developer at Imara Software Solutions. Then comAlpine in Germany, fully remote.</p></li>
+          <li data-year="2024"><h3><span>2024</span> Shopify, at scale</h3><p>Joined the Shopify Plus agency Eshop Guide and worked on more than 30 stores.</p></li>
+          <li data-year="2025"><h3><span>2025</span> 15+ stores for German clients</h3><p>Built and customised at Scale Solutions, many on the Horizon theme architecture.</p></li>
+          <li data-year="2026"><h3><span>2026</span> Independent</h3><p>Contracting for Stay Golden HI Jewelry in Hawaii, and still building with Scale Solutions.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="stores" style="--len:1500">
+      <div class="copy center" data-show=".004 .05">
+        <h2>Eighteen stores <em>in orbit</em></h2>
+      </div>
+      <div class="copy low">
+        <ol class="shops" id="shops">
+          <li data-img="../assets/images/stores/dial/fuxlshop.jpg"><h3>Fuxlshop</h3><p>Store redesign, CRO</p><a class="link" href="https://fuxlshop.com/" target="_blank" rel="noopener">Visit the store<span class="sr"> Fuxlshop</span></a></li>
+          <li data-img="../assets/images/stores/dial/livdor.jpg"><h3>Livdor</h3><p>Store redesign, CRO</p><a class="link" href="https://www.livdor.com/" target="_blank" rel="noopener">Visit the store<span class="sr"> Livdor</span></a></li>
+          <li data-img="../assets/images/stores/dial/beargrillz.jpg"><h3>Beargrillz</h3><p>Redesign and CRO on Horizon</p><a class="link" href="https://beargrillz.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Beargrillz</span></a></li>
+          <li data-img="../assets/images/stores/dial/kbs.jpg"><h3>KBS Welt der Steine</h3><p>Store build, automation</p><a class="link" href="https://kbs-shop.com/" target="_blank" rel="noopener">Visit the store<span class="sr"> KBS Welt der Steine</span></a></li>
+          <li data-img="../assets/images/stores/dial/scalesolutions.jpg"><h3>Scale Solutions</h3><p>Relaunch, custom sections</p><a class="link" href="https://scalesolutions.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Scale Solutions</span></a></li>
+          <li data-img="../assets/images/stores/dial/larrys.jpg"><h3>Larrys</h3><p>Store build, optimisation</p><a class="link" href="https://larrys0711.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Larrys</span></a></li>
+          <li data-img="../assets/images/stores/dial/salzkultur.jpg"><h3>Salz Kultur</h3><p>Shopware to Shopify, on Dawn</p><a class="link" href="https://salz-kultur.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Salz Kultur</span></a></li>
+          <li data-img="../assets/images/stores/dial/fingersscrossed.jpg"><h3>Fingerscrossed</h3><p>Custom sections on Focal</p><a class="link" href="https://fingerscrossed.design/" target="_blank" rel="noopener">Visit the store<span class="sr"> Fingerscrossed</span></a></li>
+          <li data-img="../assets/images/stores/dial/littlecub.jpg"><h3>Littlecub</h3><p>Store build on Horizon</p><a class="link" href="https://littlecub.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Littlecub</span></a></li>
+          <li data-img="../assets/images/stores/dial/schuldner.jpg"><h3>Schuldner Insolvenz Centrum</h3><p>Relaunch, page migration</p><a class="link" href="https://www.schuldner-insolvenz-centrum.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Schuldner Insolvenz Centrum</span></a></li>
+          <li data-img="../assets/images/stores/dial/easyheizen.jpg"><h3>EasyHeizen</h3><p>Store build, optimisation</p></li>
+          <li data-img="../assets/images/stores/dial/klickandsafe.jpg"><h3>Klickandsafe</h3><p>CRO, custom sections</p><a class="link" href="https://www.klickandsafe.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Klickandsafe</span></a></li>
+          <li data-img="../assets/images/stores/dial/laximor.jpg"><h3>Laximor</h3><p>Store build</p><a class="link" href="https://laximor.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Laximor</span></a></li>
+          <li data-img="../assets/images/stores/dial/staygolden.jpg"><h3>Staygolden</h3><p>Ongoing development support</p><a class="link" href="https://staygoldenhi.com/" target="_blank" rel="noopener">Visit the store<span class="sr"> Staygolden</span></a></li>
+          <li data-img="../assets/images/stores/dial/alfreds.jpg"><h3>Alfred's</h3><p>Redesign, CRO</p><a class="link" href="https://alfredsapartment.com/" target="_blank" rel="noopener">Visit the store<span class="sr"> Alfred's</span></a></li>
+          <li data-img="../assets/images/stores/dial/scalesolutionslive.jpg"><h3>Scale Solutions Live</h3><p>Store build on Horizon</p><a class="link" href="https://scalesolutions.live/" target="_blank" rel="noopener">Visit the store<span class="sr"> Scale Solutions Live</span></a></li>
+          <li data-img="../assets/images/stores/dial/bohle.jpg"><h3>Bohle</h3><p>Product configurator, app build</p><a class="link" href="https://gitterrost-profi.de/" target="_blank" rel="noopener">Visit the store<span class="sr"> Bohle</span></a></li>
+          <li data-img="../assets/images/stores/dial/bolzr.jpg"><h3>Bolzr Red</h3><p>CRO</p><a class="link" href="https://bolzr.store/" target="_blank" rel="noopener">Visit the store<span class="sr"> Bolzr Red</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="gravity" style="--len:340">
+      <div class="copy" data-show=".2 .8">
+        <h2>Good work has <em>gravity</em></h2>
+        <blockquote>
+          <p>He understood the brief well and went above and beyond to redesign the website and achieve the tight deadline.</p>
+          <footer>Adam B, Livdor</footer>
+        </blockquote>
+        <dl>
+          <div><dt>Shopify stores</dt><dd>30+</dd></div>
+          <div><dt>clients helped</dt><dd>20+</dd></div>
+          <div><dt>years of Liquid</dt><dd>3</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="yours" style="--len:260">
+      <div class="copy base" data-show=".5 2">
+        <h2>This one is reserved for <em>your store</em></h2>
+        <div class="acts">
+          <a class="btn lime" href="../#inquiry">Start a project</a>
+          <a class="btn" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener">Book a free call</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="labels" id="labels" aria-hidden="true"></div>
+  <div class="boot" id="boot" aria-hidden="true"><i></i></div>
+</body>
+
+</html>

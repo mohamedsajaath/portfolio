@@ -173,13 +173,10 @@
     .sb-cd b { font-weight: 500; font-variant-numeric: tabular-nums; }
     .salebar a { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
     .badge.sale { background: var(--lime); color: var(--bg); }
-    .price b s, .tier .amt b s, .fact b s, .pr s, #dPrice s {
+    .price b s, .fact b s, .pr s, #dPrice s {
       margin-left: 8px; color: var(--ink-3); font-family: var(--f-body); font-weight: 400; font-size: .5em; letter-spacing: 0; vertical-align: .35em;
     }
     .pr s { display: block; margin: 2px 0 0; font-size: 12px; vertical-align: 0; }
-    .tier .amt b s { font-size: .34em; vertical-align: 1.2em; }
-    .ladder-sale { grid-column: 1 / -1; }
-    .ladder-sale h4 { color: var(--lime); }
 
     /* ---------- hero ---------- */
     .hero { padding: clamp(56px, 8vw, 110px) 0 clamp(56px, 7vw, 96px); }
@@ -508,50 +505,7 @@
     .d-norev { margin: 0; padding: 16px; border: 1px dashed var(--line-2); border-radius: 14px; color: var(--ink-2); font-size: 14px; }
     .d-norev a { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
 
-    /* ---------- pricing ---------- */
-    .tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    .tier { position: relative; display: flex; flex-direction: column; gap: 14px; padding: 28px; border: 1px solid var(--line); border-radius: 22px; background: rgba(20, 20, 18, .8); }
-    .tier.hi { border-color: rgba(193, 255, 114, .5); background: linear-gradient(180deg, rgba(193, 255, 114, .07), rgba(20, 20, 18, .85) 60%); }
-    .tier .mono { color: var(--ink-3); }
-    .tier.hi .mono { color: var(--lime); }
-    .tier .amt { display: flex; align-items: baseline; gap: 10px; }
-    .tier .amt b { font-family: var(--f-display); font-weight: 700; font-size: 64px; letter-spacing: -.06em; line-height: .9; }
-    .tier .amt span { color: var(--ink-3); font-size: 14px; }
-    .tier p { margin: 0; color: var(--ink-2); }
-    .tier .eg { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 13.5px; }
-    .tier .eg b { color: var(--ink-2); font-weight: 500; }
 
-    .ladder { display: grid; grid-template-columns: 1.1fr repeat(4, minmax(0, 1fr)); margin-top: 16px; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; background: rgba(20, 20, 18, .7); }
-    .ladder > div { padding: 22px 24px; }
-    .ladder > div + div { border-left: 1px solid var(--line); }
-    .ladder h4 { margin: 0; font-family: var(--f-display); font-weight: 600; font-size: 20px; letter-spacing: -.03em; }
-    .ladder p { margin: 4px 0 0; color: var(--ink-3); font-size: 13.5px; }
-    .ladder .step b { display: block; font-family: var(--f-display); font-weight: 700; font-size: 34px; letter-spacing: -.05em; line-height: 1; }
-    .ladder .step span { color: var(--ink-3); }
-    .ladder .step:last-child b { color: var(--lime); }
-
-    .packs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
-    .pack { display: flex; flex-direction: column; gap: 14px; padding: 24px; border: 1px solid var(--line); border-radius: 22px; background: rgba(20, 20, 18, .8); }
-    .pack-thumbs { display: flex; }
-    .pack-thumbs img { width: 64px; aspect-ratio: 16/10; object-fit: cover; border-radius: 8px; border: 2px solid var(--bg-2); background: #f5f2ea; }
-    .pack-thumbs img + img { margin-left: -18px; }
-    .pack h3 { margin: 0; font-family: var(--f-display); font-weight: 600; font-size: 24px; letter-spacing: -.04em; }
-    .pack > p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
-    .pack ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 14px; color: var(--ink-2); }
-    .pack li { display: flex; justify-content: space-between; gap: 10px; }
-    .pack li span { color: var(--ink-3); font-family: var(--f-mono); font-size: 11.5px; }
-    .pack-foot { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); }
-    .pack-foot s { color: var(--ink-3); font-size: 14px; }
-    .pack-foot b { display: block; font-family: var(--f-display); font-weight: 700; font-size: 34px; letter-spacing: -.05em; line-height: 1; }
-    .pack-foot small { color: var(--lime); font-family: var(--f-mono); font-size: 11px; }
-
-    .included { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
-    .inc { padding: 26px 28px; border: 1px solid var(--line); border-radius: 22px; background: rgba(20, 20, 18, .7); }
-    .inc h3 { margin: 0 0 14px; font-family: var(--f-display); font-weight: 600; font-size: 22px; letter-spacing: -.03em; }
-    .inc ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
-    .inc li { display: flex; gap: 12px; color: var(--ink-2); font-size: 15px; }
-    .inc li .ico { margin-top: 4px; color: var(--lime); }
-    .inc.not li .ico { color: var(--ink-3); }
 
     /* ---------- process ---------- */
     .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; counter-reset: s; }
@@ -560,16 +514,21 @@
     .stp h3 { margin: 12px 0 8px; font-family: var(--f-display); font-weight: 600; font-size: 22px; letter-spacing: -.035em; }
     .stp p { margin: 0; color: var(--ink-2); font-size: 15px; }
 
-    /* ---------- faq ---------- */
-    .faq { display: grid; gap: 10px; max-width: 920px; }
-    .faq details { border: 1px solid var(--line); border-radius: 18px; background: rgba(20, 20, 18, .7); transition: border-color .3s; }
-    .faq details[open] { border-color: var(--line-2); }
-    .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; cursor: pointer; list-style: none; font-family: var(--f-display); font-weight: 600; font-size: 19px; letter-spacing: -.025em; }
+    /* ---------- faq (matches the home page) ---------- */
+    .faq-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; }
+    .faq details { border-top: 1px solid var(--line); }
+    .faq details:last-child { border-bottom: 1px solid var(--line); }
+    .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 24px; padding: 26px 0; font-family: var(--f-display); font-weight: 500; font-size: 21px; letter-spacing: -.025em; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line-2); font-family: var(--f-body); font-weight: 400; font-size: 18px; color: var(--ink-2); transition: transform .4s var(--ease), background .3s, color .3s; }
-    .faq details[open] summary::after { transform: rotate(45deg); background: var(--lime); color: var(--bg); border-color: var(--lime); }
-    .faq details > div { padding: 0 24px 22px; color: var(--ink-2); max-width: 72ch; }
-    .faq details > div p { margin: 0 0 10px; }
+    .faq summary::after {
+      content: ""; flex: none; width: 18px; height: 18px; margin-top: 8px;
+      background:
+        linear-gradient(var(--lime), var(--lime)) center / 100% 2px no-repeat,
+        linear-gradient(var(--lime), var(--lime)) center / 2px 100% no-repeat;
+      transition: transform .4s var(--ease);
+    }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq details p { margin: -6px 0 26px; color: var(--ink-2); max-width: 60ch; }
 
     /* ---------- closing ---------- */
     .closing { text-align: center; padding: clamp(72px, 10vw, 140px) 0; }
@@ -712,18 +671,16 @@
 
     /* ---------- responsive ---------- */
     @media (max-width: 1100px) {
+      .faq-grid { grid-template-columns: 1fr; gap: 40px; }
       .hero-grid { grid-template-columns: 1fr; }
       .fan { max-width: 620px; width: 100%; margin: 8px auto 0; }
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .archs, .tiers, .packs { grid-template-columns: minmax(0, 1fr); }
+      .archs { grid-template-columns: minmax(0, 1fr); }
       .rev-grid { grid-template-columns: minmax(0, 1fr); }
       .rev-sum { position: static; }
       .pipeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .pipe:nth-child(3) { border-left: 0; }
       .pipe:nth-child(n+3) { border-top: 1px solid var(--line); }
-      .ladder { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-      .ladder > div:first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--line); }
-      .ladder > div:nth-child(2) { border-left: 0; }
       .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .sec-head { grid-template-columns: 1fr; gap: 10px; }
       .sec-label { padding-top: 0; }
@@ -746,12 +703,9 @@
       .d-shot .view-toggle button, .ex-shot .view-toggle button { padding: 0 14px; }
       .grid { grid-template-columns: 1fr; }
       .hero-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .included, .steps { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
       .rev-wall { columns: 1; }
       .rev-score b { font-size: 72px; }
-      .ladder { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .ladder > div:nth-child(4) { border-left: 0; }
-      .ladder > div:nth-child(n+4) { border-top: 1px solid var(--line); }
       .pipeline { grid-template-columns: 1fr; }
       .pipe + .pipe { border-left: 0; border-top: 1px solid var(--line); }
       .nav-actions .btn-ghost span { display: none; }
@@ -780,6 +734,7 @@
       .rv { opacity: 1; transform: none; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/chatbot/drip.css">
 </head>
 
 <body>
@@ -817,7 +772,6 @@
         <a href="#catalog">Sections</a>
         <a href="#how">How they're built</a>
         <a href="#reviews">Reviews</a>
-        <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
         <a href="../team/">Team</a>
       </nav>
@@ -840,7 +794,6 @@
             No monthly fee.</p>
           <div class="hero-cta">
             <a class="btn btn-lime btn-lg" href="#catalog">Browse sections <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn-ghost btn-lg" href="#pricing">See pricing</a>
           </div>
           <div class="hero-facts">
             <div class="fact"><b>100+</b><span class="mono">Sections</span></div>
@@ -967,55 +920,11 @@
       </div>
     </section>
 
-    <!-- ===== Pricing ===== -->
-    <section class="block" id="pricing">
-      <div class="wrap">
-        <div class="sec-head rv">
-          <span class="sec-label mono"><b>04</b> / Pricing</span>
-          <div>
-            <h2 class="sec-title">Pay once. <em>Installed for you.</em></h2>
-            <p class="sec-intro">Three prices, set by how complex a section is. Installation and styling to your theme are
-              always included. <span id="pricingVolume">Order more and the whole order gets cheaper.</span> All prices in USD.</p>
-          </div>
-        </div>
-
-        <div class="tiers" id="tiers"></div>
-
-        <div class="ladder rv" id="ladder"></div>
-
-        <div class="packs" id="packs"></div>
-
-        <div class="included">
-          <div class="inc rv">
-            <h3>Every section includes</h3>
-            <ul>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Installed by me on a copy of your theme, never straight on the live one</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Styled to your theme's fonts, colours and spacing</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>All text, colours and images editable in the Theme Editor</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Tested on desktop and mobile, keyboard and reduced motion</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>14 days of free fixes after install</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>The code stays in your theme. No app, no subscription</li>
-            </ul>
-          </div>
-          <div class="inc not rv">
-            <h3>Good to know</h3>
-            <ul>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>One purchase covers one store. A second store is a new order</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Content (your photos and copy) comes from you; I set up the first version with it</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Changes beyond the section's settings are billed at my hourly rate</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Vintage (non-2.0) themes and headless stores are quoted separately</li>
-              <li><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Section APIs are Shopify's own: no third-party service to pay for</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ===== Process ===== -->
     <section class="block" id="process" style="padding-top:0">
       <div class="wrap">
         <div class="sec-head rv">
-          <span class="sec-label mono"><b>05</b> / How it works</span>
+          <span class="sec-label mono"><b>04</b> / How it works</span>
           <div>
             <h2 class="sec-title">From pick to <em>published.</em></h2>
           </div>
@@ -1031,21 +940,40 @@
 
     <!-- ===== FAQ ===== -->
     <section class="block" id="faq" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head rv">
-          <span class="sec-label mono"><b>06</b> / FAQ</span>
-          <div>
-            <h2 class="sec-title">Questions, <em>answered.</em></h2>
-          </div>
+      <div class="wrap faq-grid">
+        <div class="rv">
+          <span class="sec-label mono"><b>05</b> / FAQ</span>
+          <h2 class="sec-title" style="margin-top:20px">Questions, <em>answered.</em></h2>
         </div>
-        <div class="faq">
-          <details class="rv"><summary>Will these work with my theme?</summary><div><p>If your theme is Online Store 2.0 (you can add sections to any page in the Theme Editor), yes. That includes Dawn, Horizon and almost every theme from the Theme Store sold since 2021. I check your theme before you pay. Older vintage themes need extra work, so they are quoted separately.</p></div></details>
-          <details class="rv"><summary>Theme blocks or section blocks: which do I need?</summary><div><p>You don't need to choose. Theme blocks are Shopify's newest system (blocks in their own files that can nest and be reused). Section blocks are the classic 2.0 way. I install whichever the section uses, and both are edited the same way in the Theme Editor. The label on each card is there so developers and agencies know exactly what they're getting.</p></div></details>
-          <details class="rv"><summary>Will it slow my store down?</summary><div><p>Each card lists the JavaScript and CSS weight (minified and gzipped). Most sections ship a few kilobytes at most, and many ship no JavaScript at all. Files load only on pages that use the section, scripts are deferred, and images load lazily from Shopify's CDN.</p></div></details>
-          <details class="rv"><summary>Do I need an app or a monthly plan?</summary><div><p>No. The code lives in your theme. Sections that use search, recommendations or the cart use Shopify's own built-in APIs, which are free.</p></div></details>
-          <details class="rv"><summary>What happens when I update or change my theme?</summary><div><p>Updating a theme in Shopify creates a new copy, and custom sections don't always come along. If you update within 14 days of install, I move them for free. After that, moving them to an updated or new theme is a small fixed fee.</p></div></details>
-          <details class="rv"><summary>Can I change the design after it's installed?</summary><div><p>Everything in the section's settings (text, colours, images, layout options) is yours to change any time in the Theme Editor. Design changes outside those settings are billed at my hourly rate.</p></div></details>
-          <details class="rv"><summary>I'm an agency. Can I order for my clients?</summary><div><p>Yes. Each order covers one client store. If you want sections for several client stores, send the list and I'll quote the whole batch.</p></div></details>
+        <div class="faq rv">
+          <details open>
+            <summary>Will these work with my theme?</summary>
+            <p>If your theme is Online Store 2.0 (you can add sections to any page in the Theme Editor), yes. That includes Dawn, Horizon and almost every theme from the Theme Store sold since 2021. I check your theme before you pay. Older vintage themes need extra work, so they are quoted separately.</p>
+          </details>
+          <details>
+            <summary>Theme blocks or section blocks: which do I need?</summary>
+            <p>You don't need to choose. Theme blocks are Shopify's newest system (blocks in their own files that can nest and be reused). Section blocks are the classic 2.0 way. I install whichever the section uses, and both are edited the same way in the Theme Editor. The label on each card is there so developers and agencies know exactly what they're getting.</p>
+          </details>
+          <details>
+            <summary>Will it slow my store down?</summary>
+            <p>Each card lists the JavaScript and CSS weight (minified and gzipped). Most sections ship a few kilobytes at most, and many ship no JavaScript at all. Files load only on pages that use the section, scripts are deferred, and images load lazily from Shopify's CDN.</p>
+          </details>
+          <details>
+            <summary>Do I need an app or a monthly plan?</summary>
+            <p>No. The code lives in your theme. Sections that use search, recommendations or the cart use Shopify's own built-in APIs, which are free.</p>
+          </details>
+          <details>
+            <summary>What happens when I update or change my theme?</summary>
+            <p>Updating a theme in Shopify creates a new copy, and custom sections don't always come along. If you update within 14 days of install, I move them for free. After that, moving them to an updated or new theme is a small fixed fee.</p>
+          </details>
+          <details>
+            <summary>Can I change the design after it's installed?</summary>
+            <p>Everything in the section's settings (text, colours, images, layout options) is yours to change any time in the Theme Editor. Design changes outside those settings are billed at my hourly rate.</p>
+          </details>
+          <details>
+            <summary>I'm an agency. Can I order for my clients?</summary>
+            <p>Yes. Each order covers one client store. If you want sections for several client stores, send the list and I'll quote the whole batch.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -1277,7 +1205,6 @@
         const minBase = Math.min(...Object.values(C.tiers).map(t => t.price));
         $('#factFrom').innerHTML = `${money(salePrice(minBase))}<s>${money(minBase)}</s>`;
         $('#factFromLbl').textContent = `From · ${SALE.name}`;
-        if (!volumeOn) $('#pricingVolume').textContent = `During the ${SALE.name} every section is ${salePct}% off.`;
         const bar = $('#saleBar');
         bar.innerHTML = `<div class="wrap salebar-in"><span class="sb-tag mono">${esc(SALE.name)}</span><span><b>${salePct}% off every section</b>, installed and styled for you.</span>${SALE.ends ? `<span class="sb-cd mono">Ends in <b id="saleCd"></b></span>` : ''}<a href="#catalog">Shop the sale <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>`;
         bar.hidden = false;
@@ -1438,45 +1365,6 @@
         if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName) && !document.querySelector('dialog[open]')) {
           e.preventDefault(); $('#q').focus(); $('#q').scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
         }
-      });
-
-      /* ---------- tiers, ladder, packs ---------- */
-      $('#tiers').innerHTML = Object.entries(C.tiers).map(([k, t]) => {
-        const list = S.filter(s => s.tier === k);
-        return `<article class="tier rv${k === 'signature' ? ' hi' : ''}">
-          <span class="mono">${t.name} · ${list.length} sections</span>
-          <div class="amt"><b>${priceHTML(t.price)}</b><span>per section<br>${SALE ? esc(SALE.name) + ' price' : 'one-time, installed'}</span></div>
-          <p>${esc(t.note)}</p>
-          <p class="eg">For example: <b>${list.slice(0, 3).map(s => esc(s.name)).join(', ')}</b>.</p>
-        </article>`;
-      }).join('');
-
-      const steps = [{ min: 1, off: 0, label: '1–2 sections' }, ...[...C.discounts].reverse()];
-      const saleEnds = SALE && SALE.ends ? new Date(SALE.ends).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-      $('#ladder').innerHTML = volumeOn
-        ? `<div><h4>The more you add, the less each costs.</h4><p>The discount applies to the whole order, automatically.</p></div>` +
-          steps.map(d => `<div class="step"><b>${d.off ? '−' + Math.round(d.off * 100) + '%' : 'Full'}</b><span class="mono">${esc(d.label)}</span></div>`).join('')
-        : `<div class="ladder-sale"><h4>${esc(SALE.name)}: ${salePct}% off every section.</h4><p>That beats every volume discount, so volume discounts (up to ${Math.round(Math.max(...C.discounts.map(d => d.off)) * 100)}% off) are paused${saleEnds ? ` until the sale ends on ${saleEnds}` : ' during the sale'}.</p></div>`;
-
-      $('#packs').innerHTML = C.packs.map(p => {
-        const q = quote(p.items);
-        return `<article class="pack rv">
-          <div class="pack-thumbs">${p.items.map(id => `<img src="${img(byId[id])}" alt="" width="64" height="40" loading="lazy">`).join('')}</div>
-          <h3>${esc(p.name)}</h3>
-          <p>${esc(p.text)}</p>
-          <ul>${p.items.map(id => `<li>${esc(byId[id].name)}<span>${money(price(byId[id]))}</span></li>`).join('')}</ul>
-          <div class="pack-foot">
-            <div><s>${money(q.sub)}</s><b>${money(q.total)}</b><small>Save ${money(q.off)} · ${p.items.length} sections</small></div>
-            <button class="btn btn-lime" type="button" data-pack="${p.id}">Add kit <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          </div>
-        </article>`;
-      }).join('');
-      $('#packs').addEventListener('click', e => {
-        const b = e.target.closest('[data-pack]'); if (!b) return;
-        const p = C.packs.find(x => x.id === b.dataset.pack);
-        p.items.forEach(id => toggle(id, true));
-        toast(`${p.name} added: ${p.items.length} sections`);
-        bump();
       });
 
       /* ---------- detail dialog ---------- */
@@ -1818,6 +1706,9 @@
       fromHash();
     })();
   </script>
+  <!-- Drip, the site chatbot. Answers live in assets/chatbot/drip-knowledge.js -->
+  <script src="../assets/chatbot/drip-knowledge.js" defer></script>
+  <script src="../assets/chatbot/drip.js" defer></script>
 </body>
 
 </html>
