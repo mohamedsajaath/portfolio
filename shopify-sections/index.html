@@ -40,10 +40,14 @@
         },
         {
           "@type": "Service",
+          "@id": "https://sajaath.com/shopify-sections/#service",
           "name": "Shopify section installation",
+          "url": "https://sajaath.com/shopify-sections/",
           "serviceType": "Custom Shopify theme sections, installed",
+          "description": "100+ ready-made Shopify sections for Online Store 2.0 themes, bought once and installed on your theme. No app and no monthly fee: the code lives in your theme.",
           "provider": { "@type": "Person", "@id": "https://sajaath.com/#person", "name": "Sajaath Mohamed", "url": "https://sajaath.com/" },
-          "offers": { "@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": "24", "highPrice": "79", "offerCount": "110" }
+          "areaServed": "Worldwide",
+          "offers": { "@type": "AggregateOffer", "@id": "https://sajaath.com/shopify-sections/#offers", "url": "https://sajaath.com/shopify-sections/", "priceCurrency": "USD", "lowPrice": "24", "highPrice": "79", "offerCount": "110" }
         },
         {
           "@type": "BreadcrumbList",
@@ -51,6 +55,19 @@
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sajaath.com/" },
             { "@type": "ListItem", "position": 2, "name": "Shopify sections", "item": "https://sajaath.com/shopify-sections/" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sajaath.com/shopify-sections/#faq",
+          "mainEntity": [
+            { "@type": "Question", "name": "Will these work with my theme?", "acceptedAnswer": { "@type": "Answer", "text": "If your theme is Online Store 2.0 (you can add sections to any page in the Theme Editor), yes. That includes Dawn, Horizon and almost every theme from the Theme Store sold since 2021. I check your theme before you pay. Older vintage themes need extra work, so they are quoted separately." } },
+            { "@type": "Question", "name": "Theme blocks or section blocks: which do I need?", "acceptedAnswer": { "@type": "Answer", "text": "You don't need to choose. Theme blocks are Shopify's newest system (blocks in their own files that can nest and be reused). Section blocks are the classic 2.0 way. I install whichever the section uses, and both are edited the same way in the Theme Editor." } },
+            { "@type": "Question", "name": "Will it slow my store down?", "acceptedAnswer": { "@type": "Answer", "text": "Each card lists the JavaScript and CSS weight (minified and gzipped). Most sections ship a few kilobytes at most, and many ship no JavaScript at all. Files load only on pages that use the section, scripts are deferred, and images load lazily from Shopify's CDN." } },
+            { "@type": "Question", "name": "Do I need an app or a monthly plan?", "acceptedAnswer": { "@type": "Answer", "text": "No. The code lives in your theme. Sections that use search, recommendations or the cart use Shopify's own built-in APIs, which are free." } },
+            { "@type": "Question", "name": "What happens when I update or change my theme?", "acceptedAnswer": { "@type": "Answer", "text": "Updating a theme in Shopify creates a new copy, and custom sections don't always come along. If you update within 14 days of install, I move them for free. After that, moving them to an updated or new theme is a small fixed fee." } },
+            { "@type": "Question", "name": "Can I change the design after it's installed?", "acceptedAnswer": { "@type": "Answer", "text": "Everything in the section's settings (text, colours, images, layout options) is yours to change any time in the Theme Editor. Design changes outside those settings are billed at my hourly rate." } },
+            { "@type": "Question", "name": "I'm an agency. Can I order for my clients?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each order covers one client store. If you want sections for several client stores, send the list and I'll quote the whole batch." } }
           ]
         }
       ]
@@ -1161,6 +1178,22 @@
       const price = s => salePrice(basePrice(s));
       const img = s => s.img || `previews/${s.id}.svg`;
       const imgM = s => s.imgMobile || `previews/mobile/${s.id}.svg`;
+      /* ---------- structured data for search engines: one Product per section, priced by the same maths as the cards (sale included) ---------- */
+      {
+        const base = 'https://sajaath.com/shopify-sections/', link = s => base + '#s/' + s.id;
+        const ld = {
+          '@context': 'https://schema.org', '@type': 'ItemList', '@id': base + '#sections', name: 'Shopify sections', url: base, numberOfItems: S.length,
+          itemListElement: S.map((s, i) => ({
+            '@type': 'ListItem', position: i + 1,
+            item: {
+              '@type': 'Product', '@id': link(s), name: s.name, description: s.desc || s.tag, image: new URL(img(s), base).href, url: link(s), category: C.categories[s.cat],
+              offers: Object.assign({ '@type': 'Offer', url: link(s), price: String(price(s)), priceCurrency: C.currency, availability: 'https://schema.org/InStock', seller: { '@type': 'Person', '@id': 'https://sajaath.com/#person', name: 'Sajaath Mohamed' } },
+                SALE && SALE.ends ? { priceValidUntil: SALE.ends.slice(0, 10) } : {})
+            }
+          }))
+        };
+        const el = document.createElement('script'); el.type = 'application/ld+json'; el.textContent = JSON.stringify(ld); document.head.append(el);
+      }
       // swap a [data-shot] block between its desktop and mobile preview; the mobile image loads on first use
       const setView = (root, view) => {
         if (!root) return;
