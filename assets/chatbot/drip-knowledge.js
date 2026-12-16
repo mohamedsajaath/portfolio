@@ -39,9 +39,9 @@ window.DRIP_KB = (() => {
       home: { say: ["Hey, I'm **Drip**. I know my way around Sajaath's work, rates and process.", 'What are you trying to do with your store?'], chips: [['What does it cost?', 'pricing'], ['Help me pick a plan', 'pick'], ['Show me past work', 'projects'], ['How does it work?', 'process']] },
       'shopify-sections': { say: ["Hey, I'm **Drip**. There are 100+ sections on this page, so let me do the digging.", 'Describe what you need, like "sticky add to cart" or "something for reviews".'], chips: [['Will they fit my theme?', 'sec-compat'], ['How does ordering work?', 'sec-order'], ['Cart sections', '?cart drawer and upsells'], ['Do they slow my store?', 'sec-speed']] },
       team: { say: ["Hey, I'm **Drip**. This page is about the bigger builds: apps, portals, integrations and automation.", 'What are you planning?'], chips: [["Who's on the team?", 'team'], ['What can you build?', 'custom'], ['How does a build run?', 'team-process'], ['How is it priced?', 'custom-price']] },
-      'ai-os': { say: ["Hey, I'm **Drip**. This page is about AI OS: agents that prepare the work while your team approves it.", 'What would you like to know?'], chips: [['The short version', 'ai-os'], ['How is it priced?', 'custom-price'], ["Who builds it?", 'team'], ['Book a call', 'call']] },
-      'payment-bridge': { say: ["Hey, I'm **Drip**. This page is about taking Apple Pay and Google Pay through your own payment provider.", 'What would you like to know?'], chips: [['The short version', 'payment-bridge'], ['How is it priced?', 'custom-price'], ['Who builds it?', 'team'], ['Book a call', 'call']] },
-      'ad-tracking': { say: ["Hey, I'm **Drip**. This page is about finding out what your ads really return.", 'What would you like to know?'], chips: [['The short version', 'ad-tracking'], ['How is it priced?', 'custom-price'], ['Who builds it?', 'team'], ['Book a call', 'call']] },
+      'ai-ops': { say: ["Hey, I'm **Drip**. This page is about AI Ops: agents that prepare the work while your team approves it.", 'What would you like to know?'], chips: [['The short version', 'ai-ops'], ['How is it priced?', 'custom-price'], ["Who builds it?", 'team'], ['Book a call', 'call']] },
+      'payment-bridge': { say: ["Hey, I'm **Drip**. This page is about connecting your own payment provider to Shopify.", 'What would you like to know?'], chips: [['The short version', 'payment-bridge'], ['How is it priced?', 'custom-price'], ['Who builds it?', 'team'], ['Book a call', 'call']] },
+      'ad-tracking': { say: ["Hey, I'm **Drip**. This page is about seeing all your ad platforms in one place.", 'What would you like to know?'], chips: [['The short version', 'ad-tracking'], ['How is it priced?', 'custom-price'], ['Who builds it?', 'team'], ['Book a call', 'call']] },
       experience: { say: ["Hey, I'm **Drip**. Want the short version of Sajaath's story?"], chips: [['The short version', 'experience'], ['Which agencies?', 'agencies'], ['Client reviews', 'reviews'], ['What does it cost?', 'pricing']] },
       certification: { say: ["Hey, I'm **Drip**. 28 credentials is a lot to scroll. Ask me for the highlights, or about working with Sajaath."], chips: [['The highlights', 'certs'], ['Past work', 'projects'], ['What does it cost?', 'pricing'], ['Book a call', 'call']] }
     },
@@ -50,7 +50,7 @@ window.DRIP_KB = (() => {
       home: 'Wondering what it would cost? Ask me.',
       'shopify-sections': "Describe a section and I'll find it for you.",
       team: 'Got something bigger to build? Ask me.',
-      'ai-os': 'Wondering if it fits your team? Ask me.',
+      'ai-ops': 'Wondering if it fits your team? Ask me.',
       'payment-bridge': 'Questions about payments? Ask me.',
       'ad-tracking': 'Questions about tracking? Ask me.',
       experience: 'Want the short version? Ask me.',
@@ -66,6 +66,25 @@ window.DRIP_KB = (() => {
       ['EasyHeizen', 'Store build and optimisation'], ['Klickandsafe', 'CRO and custom sections'], ['Laximor', 'Store build'],
       ['Staygolden', 'Ongoing development support'], ["Alfred's", 'Redesign and CRO'], ['Bohle', 'Product configurator and app build'], ['Bolzr', 'CRO'], ['OOAKLINE', 'CRO project']
     ],
+
+    /* Straight to an answer, before the normal matching: [pattern, answer id, pages it counts on (all if left out)].
+       The text is lower case without punctuation. Use it when the same words mean something else on another page. */
+    direct: (() => {
+      const SYSTEMS = ['ai-ops', 'payment-bridge', 'ad-tracking'], COST = 'price|prices|priced|pricing|cost|costs|how much|expensive|budget|quote|kostet|preis|preise';
+      const PLANS = '(?!.*\\b(hour|hourly|month|monthly|plan|plans|sections?|theme|insurance|ad spend|ad budget)\\b)';
+      const PLATFORMS = 'google|meta|facebook|instagram|tiktok|reddit|chatgpt|openai|pinterest|snapchat|linkedin|microsoft|bing|amazon|twitter|x|apple|spotify|quora|walmart|ebay|nextdoor|adroll';
+      return [
+        [new RegExp(`^(?=.*\\b(${COST})\\b)(?=.*\\b(ai ops|ai agents?|payment bridge|tracking dashboard|ad tracking)\\b)`), 'custom-price'],
+        [new RegExp(`^${PLANS}.*\\b(${COST})\\b`), 'custom-price', SYSTEMS],
+        [/\b(which|what|how many) (ad|ads|advertising) (platforms?|channels?|networks?)\b/, 'ad-platforms'],
+        [new RegExp(`\\b(${PLATFORMS}) (ads?|advertising)\\b|\\b(support|connect|connected|integrate|work with|add|track)\\b.*\\b(${PLATFORMS}|platforms?)\\b`), 'ad-platforms', ['ad-tracking']],
+        [/^(?!.*\b(plus|payment|coding|you use|amazon)\b).*\b(work|works|connect|connects|integrate|integrates|integration|support|supports|use)\b.*\b(slack|shopify|klaviyo|notion|clickup|asana|teams|chatgpt|claude|tools?|apps?)\b|\bwhich tools does\b/, 'ai-ops-tools', ['ai-ops']],
+        [/\brefund(s|ed|ing)?\b/, 'bridge-refunds', ['payment-bridge']],
+        [/\b(klarna|paypal|stripe|mollie|adyen|ideal|sepa|twint|visa|mastercard|credit cards?|payment methods?|which (payment )?providers?)\b/, 'bridge-methods', ['payment-bridge']],
+        [/\bwho (builds?|built|makes?|made|is building|will build)\b(?! (you|drip))/, 'team', [...SYSTEMS, 'team']],
+        [/\b[fas] mohamed\b|\bvathan\b|\bwho is (the|your) (senior |shopify plus |automation |tech |software )+(lead|engineer|developer|expert)\b/, 'team']
+      ];
+    })(),
 
     answers: [
       /* ---------- small talk ---------- */
@@ -197,17 +216,26 @@ window.DRIP_KB = (() => {
       /* ---------- team & custom software ---------- */
       { id: 'custom', topic: 'custom', think: 'Checking what the team builds', q: ['custom app', 'build a shopify app', 'private app', 'custom software', 'integration', 'portal', 'dashboard', 'b2b wholesale portal', 'erp integration', 'sync inventory', 'order sync', 'amazon ebay integration', 'connect shopify to amazon', 'sync with ebay', 'web application', 'laravel developer', 'api integration', 'what can the team build'],
         say: ["That's one for the team. They build custom Shopify apps, partner and wholesale portals, integrations (Stripe, Amazon, eBay, ERPs), automation and full web applications.", 'Sajaath stays your single point of contact from the first call to launch.'], acts: [CALL, { label: 'Team page', href: '~/team/' }], chips: [["Who's on the team?", 'team'], ['How is it priced?', 'custom-price'], ['How does a build run?', 'team-process']] },
-      { id: 'ai-os', topic: 'custom', think: 'Opening AI OS', q: ['ai os', 'what is ai os', 'ai agents', 'ai agents for my agency', 'can you build ai agents', 'ai automation', 'ai operating system', 'mcp server', 'ai for my team', 'automate my agency with ai'],
-        say: ["**AI OS** is a private system for an agency or store team. AI agents handle the repetitive checking and drafting across ads, SEO, email, shop, sales and reporting, and people approve anything that touches a client.", "It's read-only by design, so it can't change a store or an ad account. It's set up around your team, so it starts with a call."], acts: [CALL, { label: 'See how it works', href: '~/ai-os/' }], chips: [['Tracking dashboard', 'ad-tracking'], ['Payment bridge', 'payment-bridge'], ["Who's on the team?", 'team']] },
+      { id: 'ai-ops', topic: 'custom', think: 'Opening AI Ops', q: ['ai ops', 'what is ai ops', 'ai os', 'what is ai os', 'ai operations', 'ai office', 'ai agents', 'ai agents for my agency', 'can you build ai agents', 'ai automation', 'ai operating system', 'mcp server', 'ai for my team', 'automate my agency with ai'],
+        say: ["**AI Ops** is a private AI operations system for an agency or store team. AI agents handle the repetitive checking and drafting across ads, SEO, email, shop, sales and reporting, and people approve anything that touches a client.", "It's read-only by design, so it can't change a store or an ad account. It's set up around your team, so it starts with a call."], acts: [CALL, { label: 'See how it works', href: '~/ai-ops/' }], chips: [['Tracking dashboard', 'ad-tracking'], ['Payment bridge', 'payment-bridge'], ["Who's on the team?", 'team']] },
       { id: 'payment-bridge', topic: 'custom', think: 'Opening the payment bridge', q: ['payment bridge', 'apple pay', 'google pay', 'apple pay and google pay on shopify', 'wallet payments', 'external payment provider', 'custom payment provider', 'my payment provider does not support shopify', 'high risk payment provider', 'payment gateway integration'],
-        say: ["The **payment bridge** lets a Shopify store take Apple Pay, Google Pay and cards through a payment provider that doesn't connect to Shopify's checkout.", 'Shoppers pay on the provider\'s secure page, the payment is confirmed with the provider, and the order is marked paid in Shopify. Refund routing and double payment checks are built in.'], acts: [CALL, { label: 'See how it works', href: '~/payment-bridge/' }], chips: [['AI OS', 'ai-os'], ['Tracking dashboard', 'ad-tracking']] },
+        say: ["The **payment bridge** lets a Shopify store use a payment provider that doesn't connect to Shopify's checkout. It covers cards, digital wallets such as Apple Pay and Google Pay, and bank transfers.", 'Card and wallet payments happen on the provider\'s secure page. Each one is confirmed with the provider before the order is marked paid in Shopify. Refund routing and double payment checks are built in.'], acts: [CALL, { label: 'See how it works', href: '~/payment-bridge/' }], chips: [['AI Ops', 'ai-ops'], ['Tracking dashboard', 'ad-tracking']] },
       { id: 'ad-tracking', topic: 'custom', think: 'Opening the tracking dashboard', q: ['server side tracking', 'ad tracking', 'tracking dashboard', 'roas', 'ads dashboard', 'attribution', 'conversion tracking', 'meta conversions api', 'ad spend reporting', 'facebook pixel', 'tiktok ads tracking'],
-        say: ['The **tracking dashboard** matches every paid Shopify order to one channel, so you see what your ads really return instead of each platform claiming the same sale.', 'It covers Meta, TikTok, Reddit and Google Ads, sends paid orders back to the ad platforms, and posts reports to Slack.'], acts: [CALL, { label: 'See how it works', href: '~/ad-tracking/' }], chips: [['AI OS', 'ai-os'], ['Payment bridge', 'payment-bridge']] },
+        say: ['The **tracking dashboard** brings your ad platforms into one place and matches every paid Shopify order to one source, so you see what your ads really return.', 'Meta, Google, TikTok and Reddit are already supported. Others, such as ChatGPT, Pinterest, LinkedIn or Amazon Ads, can be added after a check of what data they share. It also sends paid orders back to the ad platforms, and posts reports to Slack.'], acts: [CALL, { label: 'See how it works', href: '~/ad-tracking/' }], chips: [['AI Ops', 'ai-ops'], ['Payment bridge', 'payment-bridge']] },
+      // these have no questions of their own: the `direct` rules below send people here
+      { id: 'ai-ops-tools', topic: 'custom', q: [],
+        say: ["It connects to your ad platforms and live tracking data, your Shopify stores, email marketing, Slack, your project tool and the AI chat apps your team already uses.", "Store and ad account connections are read-only. The agents prepare, and a person applies the change."], acts: [CALL, { label: 'See how it works', href: '~/ai-ops/' }], chips: [['How is it priced?', 'custom-price'], ['The short version', 'ai-ops']] },
+      { id: 'bridge-methods', topic: 'custom', q: [],
+        say: ["Shoppers pay on your provider's secure page, so it depends on what your provider offers. That can be cards, digital wallets such as Apple Pay and Google Pay, or bank transfers.", "For anything else, like Klarna, tell Sajaath which provider you use on the call."], acts: [CALL, { label: 'See how it works', href: '~/payment-bridge/' }], chips: [['What about refunds?', 'bridge-refunds'], ['How is it priced?', 'custom-price']] },
+      { id: 'bridge-refunds', topic: 'custom', q: [],
+        say: ["A refund goes back the way the order was really paid: through the provider, or into a bank transfer file. If that isn't clear, the refund is blocked until someone has looked at it."], acts: [CALL, { label: 'See how it works', href: '~/payment-bridge/' }], chips: [['Which payment methods?', 'bridge-methods'], ['How is it priced?', 'custom-price']] },
+      { id: 'ad-platforms', topic: 'custom', q: [],
+        say: ["Meta, Google, TikTok and Reddit are already supported.", "Others, such as ChatGPT, Pinterest, Snapchat, LinkedIn, Microsoft or Amazon Ads, can be added after a check of what data they share."], acts: [CALL, { label: 'See all platforms', href: '~/ad-tracking/#platforms' }], chips: [['How does the dashboard work?', 'ad-tracking'], ['How is it priced?', 'custom-price']] },
       { id: 'custom-price', topic: 'custom', q: ['how much does an app cost', 'custom software price', 'price of a custom app', 'how is a custom build priced', 'cost of integration'],
         say: ["A **fixed price, paid in milestones**. Send a short brief or talk it through, and you'll get a proposal with the approach, hours by role, a timeline and the price."], acts: [CALL, { label: 'Send a brief', href: 'mailto:hello@sajaath.com?subject=Project%20brief' }], chips: [['How does a build run?', 'team-process']] },
       { id: 'team', topic: 'custom', q: ['who is on the team', 'team', 'how big is your team', 'do you work alone', 'team members', 'other developers', 'meet the team'],
         say: ['Small, senior and hands-on. You work directly with the people building your system.'],
-        list: [['Sajaath', 'Product owner & Shopify specialist'], ['Senior Tech Lead', '12+ years in software'], ['Senior Software Engineer', 'E-commerce integrations'], ['Shopify Plus Developer', 'Based in Europe'], ['Automation Expert', 'Make.com, Zapier, Flow']],
+        list: [['Sajaath', 'Product owner & Shopify specialist'], ['F. Mohamed', 'Senior Tech Lead'], ['A. Mohamed', 'Senior Software Engineer'], ['Vathan S.', 'Shopify Plus Developer'], ['S. Mohamed', 'Automation Expert']],
         acts: [{ label: 'Meet the team', href: '~/team/' }], chips: [['What can they build?', 'custom'], ['Their past projects', 'team-work']] },
       { id: 'team-process', topic: 'custom', q: ['how does a custom build run', 'how long does an app take', 'app development process', 'weekly demo', 'discovery phase'],
         say: ['**Days 1–3:** discovery, with a solution document, data model and acceptance criteria. **Weekly:** working software on a test environment, with a demo. **Go live** after your approval.', 'Then 30 days of free bug fixing, and support billed only for time used.'], acts: [CALL], chips: [['How is it priced?', 'custom-price'], ['Support after launch', 'after']] },

@@ -1,7 +1,7 @@
 /* Animations for the three systems. Each block runs only where its markup exists:
-   [data-os-field]  the 72 agents around the router (home, /ai-os/ hero)
-   [data-os-scene]  a request travelling through the AI OS (home)
-   #osMap           the six-step walkthrough (/ai-os/)
+   [data-os-field]  the 72 agents around the router (home, /ai-ops/ hero)
+   [data-os-scene]  a request travelling through the AI Ops (home)
+   #osMap           the six-step walkthrough (/ai-ops/)
    [data-loop]      payment and tracking scenes (home, /payment-bridge/, /ad-tracking/)
    The markup already shows the finished state, so nothing is lost without this file. */
 (() => {
@@ -17,7 +17,7 @@
     return { at: (ms, fn) => ids.push(setTimeout(fn, ms)), clear: () => { ids.forEach(clearTimeout); ids = []; } };
   };
 
-  /* ---------- AI OS: the field of agents ---------- */
+  /* ---------- AI Ops: the field of agents ---------- */
   const TEAMS = [['Reports', 300, 72], ['Ads', 500, 178], ['SEO', 500, 396], ['Email', 300, 502], ['Shop', 100, 396], ['Sales', 100, 178]];
   const CORE = [300, 287], RING = 54, PER_TEAM = 12;
 
@@ -77,7 +77,7 @@
     };
   };
 
-  /* ---------- AI OS: hero field on /ai-os/, one agent after another ---------- */
+  /* ---------- AI Ops: hero field on /ai-ops/, one agent after another ---------- */
   $$('[data-os-field="tour"]').forEach(svg => {
     const field = buildField(svg), time = clock();
     const TOUR = [['Ads', 'Daily briefing'], ['SEO', 'Meta titles'], ['Email', 'Campaign staging'], ['Shop', 'Shop QA'], ['Sales', 'Call scoring'], ['Reports', 'Weekly report']];
@@ -94,7 +94,7 @@
     watch(svg, () => { time.clear(); next(); }, time.clear);
   });
 
-  /* ---------- AI OS: a request travelling through the system (home) ---------- */
+  /* ---------- AI Ops: a request travelling through the system (home) ---------- */
   $$('[data-os-scene]').forEach(scene => {
     const field = buildField($('.os-field', scene));
     const asks = $$('.os-ask', scene.closest('.os'));
@@ -142,19 +142,25 @@
     watch(scene, () => { if (!started && !picked) { started = true; play(0, true); } });
   });
 
-  /* ---------- payment + tracking: step through data-loop phases, then rest on the last one ---------- */
+  /* ---------- payment + tracking: play the data-loop phases, then rest on the last one ----------
+     Each phase is name:milliseconds, plus :screen:step for the payment journey. */
   $$('[data-loop]').forEach(el => {
     if (reduce) return;
-    const phases = el.dataset.loop.split(' ').map(p => p.split(':')), time = clock();
+    const phases = el.dataset.loop.split(' ').map(p => p.split(':')), steps = $$('.pay-steps li', el), time = clock();
+    const show = ([name, , screen, step]) => {
+      el.dataset.phase = name;
+      if (screen) el.dataset.screen = screen;
+      steps.forEach((li, i) => { li.classList.toggle('done', i < step); li.classList.toggle('now', i === step - 1); });
+    };
     const run = left => {
       let t = 0;
-      phases.forEach(([name, ms]) => { time.at(t, () => (el.dataset.phase = name)); t += +ms; });
+      phases.forEach(p => { time.at(t, () => show(p)); t += +p[1]; });
       if (left > 1) time.at(t, () => run(left - 1));
     };
-    watch(el, () => { time.clear(); run(3); }, () => { time.clear(); el.dataset.phase = phases.at(-1)[0]; });
+    watch(el, () => { time.clear(); run(3); }, () => { time.clear(); show(phases.at(-1)); });
   });
 
-  /* ---------- AI OS: the six-step walkthrough (/ai-os/) ---------- */
+  /* ---------- AI Ops: the six-step walkthrough (/ai-ops/) ---------- */
   // Pick a request and watch it pass through the six steps. Plays once when the map scrolls
   // into view and again on each pick; with reduced motion the finished state shows straight away.
   const osMap = $('#osMap');

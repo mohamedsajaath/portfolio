@@ -247,6 +247,9 @@
     if (/^ (yes|yeah|yep|sure|ok|okay|please|yes please|go on|ja|more|tell me more) $/.test(raw)) return memory.offer ? resolve(memory.offer) : byAnswerId('help');
     if (/^ (no|nope|no thanks|nah|nein) $/.test(raw)) return { id: 'no', say: ['No problem. Ask me anything else whenever you like.'] };
 
+    const rule = (KB.direct || []).find(([test, , pages]) => test.test(raw.trim()) && (!pages || pages.includes(PAGE)));
+    if (rule) return byAnswerId(rule[1]);
+
     const hours = raw.match(/ (\d+(?:\.\d+)?) ?(?:hours?|hrs?|h|stunden) /);
     if (hours && +hours[1] > 0 && +hours[1] <= 400 && !/ (reply|respond|response|within) /.test(raw)) return hoursReply(+hours[1]);
     const count = raw.match(/ (\d+) (?:\w+ )?sections? /);
