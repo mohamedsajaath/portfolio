@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <style>
+    .body { animation: breathe 4.2s -2.6s ease-in-out infinite; }
+    .head { transform-origin: 60px 84px; animation: head 6.4s -2.6s ease-in-out infinite; }
+    .face { animation: face 6.4s -2.6s ease-in-out infinite; }
+    .eyes { transform-origin: 60px 55px; animation: blink 4.7s -2.6s infinite; }
+    @keyframes breathe { 50% { transform: translateY(-1.6px); } }
+    @keyframes blink { 0%, 45%, 49%, 92%, 96%, 100% { transform: none; } 47%, 94% { transform: scaleY(.1); } }
+    @keyframes head { 0%,40%,100%{transform:none}46%,58%,70%{transform:translateY(2.5px) rotate(2deg)}52%,64%,76%{transform:rotate(-1deg)}84%{transform:none} }
+    @keyframes face { 0%,8%,36%,100%{transform:none}14%,30%{transform:translate(3.5px,-.5px)}46%,58%,70%{transform:translate(0,1.5px)}52%,64%,76%{transform:none} }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="120" height="120" fill="#3b3424"/>
+  <g class="body">
+  <path d="M16 122v-6q0-30 44-30t44 30v6z" fill="#6d8f3f"/><path d="M38 88q22 24 44 0l6 5q-28 30-56 0z" fill="#547030"/><path d="M52 104v12M68 104v12" stroke="#f3f0e8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M49 72h22v16q-11 11-22 0z" fill="#b27a4e"/>
+  <g class="head">
+  <circle cx="33.5" cy="57" r="5.5" fill="#c98d5e"/><circle cx="86.5" cy="57" r="5.5" fill="#c98d5e"/>
+  <path d="M34 50q0-27 26-27t26 27v7q0 26-26 26T34 57z" fill="#c98d5e"/>
+  <g fill="#1f1714"><circle cx="38" cy="36" r="11"/><circle cx="50" cy="27" r="12"/><circle cx="65" cy="25" r="12"/><circle cx="79" cy="33" r="11"/><circle cx="85" cy="45" r="7"/><circle cx="35" cy="46" r="7"/></g>
+  <g class="face">
+  <g class="eyes"><circle cx="50" cy="55" r="3" fill="#1d1512"/><circle cx="70" cy="55" r="3" fill="#1d1512"/></g>
+  <path d="M52 67q8 7 16 0" fill="none" stroke="#1d1512" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

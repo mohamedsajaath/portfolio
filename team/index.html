@@ -132,7 +132,7 @@
       backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line);
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: var(--nav-h); }
-    .wordmark { font-family: var(--f-display); font-weight: 800; font-size: 24px; letter-spacing: -.045em; line-height: 1; font-variation-settings: "opsz" 96; }
+    .wordmark { white-space: nowrap; font-family: var(--f-display); font-weight: 800; font-size: 24px; letter-spacing: -.045em; line-height: 1; font-variation-settings: "opsz" 96; }
     .wordmark .j { position: relative; display: inline-block; line-height: 1; }
     .wordmark .j::after { content: ""; position: absolute; left: .006em; top: .068em; width: .24em; height: .24em; background: var(--lime); box-shadow: 0 0 0 .04em var(--bg); }
     .nav-links { display: flex; gap: 4px; }
@@ -197,9 +197,7 @@
     .member.lead { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 28px; padding: 28px 30px; border-color: rgba(193, 255, 114, .45); background: radial-gradient(320px 200px at 100% 0%, rgba(193, 255, 114, .1), transparent 70%), var(--bg-2); }
     .avatar { position: relative; width: 72px; height: 72px; border-radius: 50%; overflow: hidden; border: 1px solid var(--line-2); background: var(--bg-3); }
     .avatar img { width: 100%; height: 100%; object-fit: cover; }
-    /* a private member: a role glyph instead of a photo */
-    .avatar.private { display: grid; place-items: center; color: var(--lime); }
-    .avatar.private svg { width: 30px; height: 30px; }
+    .member:not(.lead) .avatar { width: 84px; height: 84px; }
     .member .who { margin: 18px 0 2px; font-family: var(--f-display); font-weight: 600; font-size: 21px; letter-spacing: -.03em; line-height: 1.15; }
     .member .role { color: var(--ink-3); }
     .member p { margin: 14px 0 0; color: var(--ink-2); font-size: 14.5px; }
@@ -213,7 +211,7 @@
     .lead-body .tags { padding-top: 14px; }
     .member .badge { display: inline-flex; align-self: flex-start; margin-top: 14px; padding: 4px 10px; border-radius: 999px; background: var(--lime-dim); color: var(--lime); font-size: 10.5px; }
     .team-note { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 14px 18px; border: 1px dashed var(--line-2); border-radius: 16px; color: var(--ink-2); font-size: 14px; }
-    .team-note svg { width: 18px; height: 18px; color: var(--lime); }
+    .team-note svg { flex: none; width: 18px; height: 18px; color: var(--lime); }
 
     /* process */
     .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; background: rgba(20, 20, 18, .7); }
@@ -389,11 +387,6 @@
       <symbol id="t-python" viewBox="0 0 24 24"><path fill="currentColor" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></symbol>
       <symbol id="t-php" viewBox="0 0 24 24"><path fill="currentColor" d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/></symbol>
       <symbol id="t-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></symbol>
-      <!-- role glyphs for team members shown without a photo -->
-      <symbol id="r-lead" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3 3.5 7.5 12 12l8.5-4.5z"/><path d="m3.5 12 8.5 4.5 8.5-4.5M3.5 16.5 12 21l8.5-4.5"/></g></symbol>
-      <symbol id="r-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-      <symbol id="r-shop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></g></symbol>
-      <symbol id="r-auto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-14 5.3M4 12A8 8 0 0 1 18 6.7"/><path d="M18 3v3.7h-3.7M6 21v-3.7h3.7"/></g></symbol>
     </defs>
   </svg>
 
@@ -517,7 +510,8 @@
     </section>
 
     <!-- ===== Team =====
-         Only Sajaath is named. The engineers hold roles elsewhere, so they're shown by role only. -->
+         The engineers hold roles elsewhere, so their names are shortened and they have drawings instead of photos.
+         Don't put full names here, in alt text or in file names. -->
     <section class="block" id="team">
       <div class="wrap">
         <div class="sec-head rv">
@@ -543,33 +537,33 @@
             </div>
           </article>
           <article class="member rv">
-            <div class="avatar private"><svg aria-hidden="true"><use href="#r-lead"/></svg></div>
-            <div class="who">Senior Tech Lead</div>
-            <span class="role mono">Solution architect</span>
+            <div class="avatar"><img src="../assets/images/team/avatar-senior-tech-lead.svg" alt="" width="84" height="84" loading="lazy"></div>
+            <div class="who">F. Mohamed</div>
+            <span class="role mono">Senior Tech Lead</span>
             <p>Owns the architecture, integration design, security and code quality. 12+ years in software engineering,
               including leading offshore teams for international clients.</p>
             <div class="tags"><span class="tag">Architecture</span><span class="tag">Security</span><span class="tag">Microservices</span></div>
           </article>
           <article class="member rv">
-            <div class="avatar private"><svg aria-hidden="true"><use href="#r-code"/></svg></div>
-            <div class="who">Senior Software Engineer</div>
-            <span class="role mono">E-commerce integrations</span>
+            <div class="avatar"><img src="../assets/images/team/avatar-senior-software-engineer.svg" alt="" width="84" height="84" loading="lazy"></div>
+            <div class="who">A. Mohamed</div>
+            <span class="role mono">Senior Software Engineer</span>
             <p>Builds the portals, workflows and order sync. Specialises in keeping orders, inventory and data in sync
               across Shopify, Amazon, eBay and WooCommerce.</p>
             <div class="tags"><span class="tag">Laravel</span><span class="tag">Vue.js</span><span class="tag">APIs</span></div>
           </article>
           <article class="member rv">
-            <div class="avatar private"><svg aria-hidden="true"><use href="#r-shop"/></svg></div>
-            <div class="who">Shopify Plus Developer</div>
-            <span class="role mono">Software engineer · Europe</span>
+            <div class="avatar"><img src="../assets/images/team/avatar-shopify-plus-developer.svg" alt="" width="84" height="84" loading="lazy"></div>
+            <div class="who">Vathan S.</div>
+            <span class="role mono">Shopify Plus Developer</span>
             <p>Builds custom features on Shopify Plus stores, from theme work to app and API integrations.
               Based in Europe, so EU clients get support in their own working hours.</p>
             <div class="tags"><span class="tag">Shopify Plus</span><span class="tag">Liquid</span><span class="tag">Shopify APIs</span></div>
           </article>
           <article class="member rv">
-            <div class="avatar private"><svg aria-hidden="true"><use href="#r-auto"/></svg></div>
-            <div class="who">Automation Expert</div>
-            <span class="role mono">Workflows &amp; data</span>
+            <div class="avatar"><img src="../assets/images/team/avatar-automation-expert.svg" alt="" width="84" height="84" loading="lazy"></div>
+            <div class="who">S. Mohamed</div>
+            <span class="role mono">Automation Expert</span>
             <!-- Placeholder: replace with the automation expert's details -->
             <p>Automates the work around your store: order and inventory flows, scheduled jobs, and the connections
               between your tools.</p>
@@ -577,8 +571,8 @@
           </article>
         </div>
         <div class="team-note rv"><svg aria-hidden="true"><use href="#i-lock"/></svg>
-          Our engineers also hold senior roles at international software companies, so we introduce them by name once
-          your project starts.</div>
+          Our engineers also work at international software companies. That's why their names are shortened and you see
+          drawings instead of photos. We introduce everyone properly once your project starts.</div>
       </div>
     </section>
 

@@ -1,0 +1,51 @@
+/* The AI Ops office on /ai-ops/. The picture itself is drawn by office.js; this styles the frame,
+   the team picker, the Pause button and the captions underneath. */
+
+.office { border: 1px solid var(--line-2); border-radius: 28px; background: var(--bg-2); overflow: hidden; }
+
+.of-top { display: flex; align-items: center; gap: 12px 20px; padding: 14px 16px 14px 24px; }
+.of-sign { font-family: var(--f-display); font-size: 22px; font-weight: 600; letter-spacing: -.03em; white-space: nowrap; }
+.of-teams { display: flex; gap: 6px; margin-left: auto; }
+.of-teams button, .of-pause { min-height: 44px; padding: 8px 17px; border: 1px solid var(--line-2); border-radius: 999px; background: none; color: var(--ink); font: inherit; font-size: 15px; cursor: pointer; }
+.of-teams button:hover, .of-pause:hover { border-color: var(--ink); }
+.of-teams button[aria-pressed="true"] { border-color: var(--lime); background: var(--lime); color: #0d0d0c; font-weight: 600; }
+.of-pause { min-width: 84px; border-color: transparent; background: var(--bg-3); }
+
+.of-map { position: relative; aspect-ratio: 2; background: #141412; overflow: hidden; }
+.of-map img, .of-map canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.of-map img { object-fit: cover; object-position: 0 0; }
+.office.ready .of-map { aspect-ratio: auto; }
+.office.ready .of-map img { display: none; }
+
+.of-now { display: flex; align-items: center; justify-content: space-between; gap: 14px 32px; padding: 18px 24px 20px; }
+.of-now p { margin: 0; font-size: 17px; line-height: 1.4; color: var(--ink-2); }
+.of-now p b { display: block; color: var(--ink); font-family: var(--f-display); font-size: 20px; font-weight: 600; letter-spacing: -.03em; }
+.of-steps { display: flex; flex: none; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.of-steps li { width: 118px; padding-top: 10px; border-top: 3px solid var(--line-2); color: var(--ink-2); font-size: 15px; line-height: 1.3; transition: border-color .3s, color .3s; }
+.of-steps li.done, .of-steps li.now { border-color: var(--lime); }
+.of-steps li.now { color: var(--ink); }
+
+@media (max-width: 1000px) {
+  .of-top { flex-wrap: wrap; justify-content: space-between; }
+  .of-teams { order: 3; width: 100%; margin: 0; }
+  .of-teams button { flex: 1; }
+  .of-now { display: block; }
+  .of-steps { margin-top: 16px; }
+  .of-steps li { flex: 1; width: auto; }
+}
+
+@media (max-width: 600px) {
+  .office { border-radius: 24px; }
+  .of-top { padding: 12px; }
+  .of-sign { padding-left: 4px; }
+  .of-teams { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .of-map { height: 511px; aspect-ratio: auto; }
+  .of-now { padding: 16px 16px 18px; }
+  .of-now p { min-height: 4.6em; }
+  .of-steps { gap: 6px; }
+  .of-steps li { font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .of-pause { display: none; }
+}
