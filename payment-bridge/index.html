@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment Bridge: Apple Pay &amp; Google Pay on Shopify — Sajaath Mohamed</title>
+  <!-- Google Tag Manager -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M9G8R5TB');
+  </script>
+  <!-- End Google Tag Manager -->
+  <meta name="description" content="Take Apple Pay, Google Pay and cards on Shopify through a payment provider that doesn&#x27;t connect to Shopify&#x27;s checkout. Includes payment checks, refund routing and reminders.">
+  <link rel="canonical" href="https://sajaath.com/payment-bridge/" />
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logos/sajaath-mark.svg" />
+  <meta name="theme-color" content="#0d0d0c">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="manifest" href="../manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sajaath Mohamed">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Payment Bridge: Apple Pay &amp; Google Pay on Shopify — Sajaath Mohamed">
+  <meta property="og:description" content="Take Apple Pay, Google Pay and cards on Shopify through a payment provider that doesn&#x27;t connect to Shopify&#x27;s checkout. Includes payment checks, refund routing and reminders.">
+  <meta property="og:url" content="https://sajaath.com/payment-bridge/">
+  <meta property="og:image" content="https://sajaath.com/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Payment Bridge: Apple Pay &amp; Google Pay on Shopify — Sajaath Mohamed">
+  <meta name="twitter:description" content="Take Apple Pay, Google Pay and cards on Shopify through a payment provider that doesn&#x27;t connect to Shopify&#x27;s checkout. Includes payment checks, refund routing and reminders.">
+  <meta name="twitter:image" content="https://sajaath.com/assets/images/og-image.jpg">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://sajaath.com/payment-bridge/#webpage",
+          "url": "https://sajaath.com/payment-bridge/",
+          "name": "Payment Bridge: Apple Pay & Google Pay on Shopify — Sajaath Mohamed",
+          "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://sajaath.com/#website",
+            "url": "https://sajaath.com/",
+            "name": "Sajaath Mohamed"
+          },
+          "breadcrumb": {
+            "@id": "https://sajaath.com/payment-bridge/#breadcrumb"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sajaath.com/payment-bridge/#service",
+          "name": "Payment bridge",
+          "serviceType": "Custom Shopify payment integration",
+          "description": "Take Apple Pay, Google Pay and cards on Shopify through a payment provider that doesn't connect to Shopify's checkout. Includes payment checks, refund routing and reminders.",
+          "url": "https://sajaath.com/payment-bridge/",
+          "provider": {
+            "@type": "Person",
+            "@id": "https://sajaath.com/#person",
+            "name": "Sajaath Mohamed",
+            "url": "https://sajaath.com/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://sajaath.com/payment-bridge/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://sajaath.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Payment bridge",
+              "item": "https://sajaath.com/payment-bridge/"
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/systems/page.css">
+  <link rel="stylesheet" href="../assets/systems/systems.css">
+  <link rel="stylesheet" href="../assets/chatbot/drip.css">
+  <noscript><style>.rv { opacity: 1; transform: none; }</style></noscript>
+</head>
+
+<body class="sys-page">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9G8R5TB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+      <symbol id="i-slack" viewBox="0 0 24 24"><path fill="currentColor" d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></symbol>
+      <symbol id="i-agents" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m6.5 6.5 3.3 3.3M17.5 6.5l-3.3 3.3M6.5 17.5l3.3-3.3M17.5 17.5l-3.3-3.3"/></g></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></g></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16M8.5 16v-4M13 16V8M17.5 16v-6"/></g></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4.5 7l7.5 6 7.5-6"/></g></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5l1.3-3.9A8 8 0 1 1 9 18.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="../" class="wordmark" aria-label="sajaath.com, home">sa<span class="j">j</span>aath</a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="../">Home</a>
+        <a href="../ai-os/">AI OS</a>
+        <a href="../payment-bridge/" aria-current="page">Payment bridge</a>
+        <a href="../ad-tracking/">Ad tracking</a>
+        <a href="../team/">Team</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="../#systems">All systems</a>
+        <a class="btn btn-lime" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener">Book a call <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-split">
+        <div>
+          <span class="eyebrow mono">Payment bridge</span>
+          <h1>Apple Pay and Google&nbsp;Pay, <em>your provider.</em></h1>
+          <p class="hero-lead">Some payment providers don't connect to Shopify's checkout. This bridge does it for them, so your shoppers can pay by wallet or card and your orders stay correct in Shopify.</p>
+          <div class="hero-cta">
+            <a class="btn btn-lime btn-lg" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg> Book a call</a>
+            <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+          </div>
+          <p class="hero-by">Built by <a href="../team/">my team</a>. You deal with me from the first call to launch.</p>
+        </div>
+        <div>
+          <div class="pay-scene" data-loop="open:1500 tap:1000 check:1500 paid:3000" data-phase="paid" role="img" aria-label="A shopper taps Apple Pay on the payment page. The payment is checked, then the Shopify order changes from unpaid to paid.">
+            <div class="pay-phone">
+              <div class="pay-screen">
+                <small>Secure payment page</small>
+                <span class="pay-total">€64.00</span>
+                <span class="pay-btn first">Apple Pay</span>
+                <span class="pay-btn">Google Pay</span>
+                <span class="pay-btn">Card</span>
+                <div class="pay-yes"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Paid</div>
+              </div>
+            </div>
+            <div class="pay-order">
+              <span class="pay-wire"><i></i></span>
+              <small>In Shopify</small>
+              <b>Order #1042</b>
+              <span class="pay-state"><span class="s-open">Unpaid</span><span class="s-check">Checking...</span><span class="s-paid">Paid</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>01</b> / How it works</span>
+          <div><h2 class="sec-title">From checkout to <em>paid</em></h2><p class="sec-intro">Your provider takes the payment, Shopify keeps the order, and the bridge keeps the two in step.</p></div>
+        </div>
+        <ol class="path">
+          <li class="rv"><span class="n">1</span><h3 class="h3">The order comes first</h3><p>The shopper picks "Credit card, Apple Pay &amp; Google Pay" at checkout. Shopify creates the order as unpaid, so it already exists and can get a reminder if they drop off.</p></li>
+          <li class="rv"><span class="n">2</span><h3 class="h3">A payment link is made</h3><p>The bridge hears about the new order and asks your provider for a payment link with the exact amount, currency and payment methods.</p></li>
+          <li class="rv"><span class="n">3</span><h3 class="h3">The shopper pays</h3><p>They go to the provider's secure page, from the thank-you page or the order email. They pay and return to their order status page. No card data touches your store.</p></li>
+          <li class="rv"><span class="n">4</span><h3 class="h3">The payment is checked</h3><p>When the provider reports a payment, the bridge asks the provider's API to confirm it. Only then is the order marked paid in Shopify.</p></li>
+          <li class="rv"><span class="n">5</span><h3 class="h3">Refunds find their way back</h3><p>A refund goes through the channel that was really used: back through the provider, or into a bank transfer file.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="safety">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>02</b> / Safety</span>
+          <div><h2 class="sec-title">When something <em>goes wrong</em></h2><p class="sec-intro">Taking a payment is the easy part. Most of the work went into these cases.</p></div>
+        </div>
+        <dl class="cases">
+          <div class="rv"><dt>The shopper leaves without paying</dt><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><dd>The unpaid order stays in Shopify, and reminder emails go out in the right language.</dd></div>
+          <div class="rv"><dt>An order is about to be charged twice</dt><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><dd>The bridge checks whether the order is already fully paid before it takes a payment.</dd></div>
+          <div class="rv"><dt>An order was paid twice anyway</dt><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><dd>It gets a tag in Shopify, so your team sees it straight away.</dd></div>
+          <div class="rv"><dt>It's unclear how an order was paid</dt><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><dd>The refund is blocked until someone has looked at it.</dd></div>
+          <div class="rv"><dt>The order is edited after checkout</dt><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><dd>A new payment link with the correct amount can be issued.</dd></div>
+          <div class="rv"><dt>The payment succeeds late, or a connection drops</dt><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><dd>Late payments are still matched to their order. Only temporary errors are tried again.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block" id="benefits">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>03</b> / Why it helps</span>
+          <div><h2 class="sec-title">Keep your provider, <em>add the wallets</em></h2><p class="sec-intro">Useful when your product category or market means you can't use a built-in payment gateway.</p></div>
+        </div>
+        <div class="grid g3">
+          <div class="box rv"><h3 class="h3">For your store</h3><ul class="ticks"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Apple Pay and Google Pay without changing provider</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Bank transfer orders handled too</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>One bridge for several stores and markets</span></li></ul></div>
+          <div class="box rv"><h3 class="h3">For your shoppers</h3><ul class="ticks"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>A payment they already know, in one tap</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>A secure page run by the provider</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>A clear reminder if they didn't finish</span></li></ul></div>
+          <div class="box rv"><h3 class="h3">For your team</h3><ul class="ticks"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Orders are marked paid by themselves</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Refunds go to the right place</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Double payments are flagged, not discovered later</span></li></ul></div>
+        </div>
+        <ul class="tech rv"><li>Built with</li><li class="tag">Node.js</li><li class="tag">TypeScript</li><li class="tag">Shopify Admin GraphQL API</li><li class="tag">Webhooks</li><li class="tag">Thank-you page extension</li><li class="tag">Docker</li><li class="tag">Automated tests</li></ul>
+      </div>
+    </section>
+
+    <section class="block" id="more">
+      <div class="wrap">
+        <h2 class="h3" style="margin-bottom:20px">The other two systems</h2>
+        <div class="grid g2">
+          <a class="box next rv" href="../ai-os/"><span><span class="h3" style="display:block">AI OS</span><span style="color:var(--ink-2)">AI agents that prepare the work, with people approving it</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="box next rv" href="../ad-tracking/"><span><span class="h3" style="display:block">Ad tracking</span><span style="color:var(--ink-2)">What your ads really return, matched to paid orders</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="cta rv">
+          <span class="mono">Free 30-minute call</span>
+          <h2>Which provider do you use?</h2>
+          <p>Tell me your payment provider and the markets you sell in. We'll check what its API allows and what your setup would look like.</p>
+          <div class="row">
+            <a class="btn btn-dark btn-lg" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg> Book a call</a>
+            <a class="btn btn-line btn-lg" href="mailto:hello@sajaath.com?subject=Payment%20bridge"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> hello@sajaath.com</a>
+            <a class="btn btn-line btn-lg" href="https://wa.me/94775265646" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Sajaath Mohamed</span>
+      <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="../">Home</a><a href="../team/">Team</a><a href="../shopify-sections/">Section Store</a><a href="../#pricing">Pricing</a><a href="https://wa.me/94775265646" target="_blank" rel="noopener">WhatsApp</a></span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // reveal blocks as they scroll into view
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  </script>
+  <script src="../assets/systems/systems.js" defer></script>
+  <!-- Drip, the site chatbot. Answers live in assets/chatbot/drip-knowledge.js -->
+  <script src="../assets/chatbot/drip-knowledge.js" defer></script>
+  <script src="../assets/chatbot/drip.js" defer></script>
+</body>
+
+</html>
