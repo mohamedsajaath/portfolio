@@ -1,0 +1,529 @@
+/* Visuals for the three systems (AI OS, payment bridge, ad tracking).
+   Used by the home page (#systems) and by /ai-os/, /payment-bridge/ and /ad-tracking/.
+   Colours and fonts come from the variables each page defines; systems.js runs the animations.
+   Without JavaScript or with reduced motion, every visual shows its finished state. */
+
+.systems, .sys-page { --amber: #ffb84d; --rec: #ff4d3d; }
+
+/* ---------- request buttons + the six-step map (/ai-os/) ---------- */
+/* pick a request; the map below follows it through the system */
+.os-asks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: clamp(32px, 4vw, 52px) 0 20px;
+}
+
+.os-asks > span {
+  margin-right: 8px;
+  color: var(--ink-2);
+}
+
+.os-ask {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  color: var(--ink-2);
+  font-size: 15px;
+  transition: color .25s, border-color .25s, background .25s;
+}
+
+.os-ask i,
+.os-lamps i {
+  border-radius: 50%;
+  background: var(--lvl);
+}
+
+.os-ask i {
+  width: 9px;
+  height: 9px;
+}
+
+.os-ask:hover {
+  color: var(--ink);
+}
+
+.os-ask[aria-pressed="true"] {
+  color: var(--ink);
+  border-color: var(--lvl);
+  background: var(--bg-3);
+}
+
+.lvl-green { --lvl: var(--lime); }
+.lvl-amber { --lvl: var(--amber); }
+.lvl-red { --lvl: var(--rec); }
+
+.os-map {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.os-node {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  border: 1px solid var(--line-2);
+  border-radius: 20px;
+  background: var(--bg-2);
+  transition: opacity .5s var(--ease), border-color .4s;
+}
+
+/* while a request is running, the steps it hasn't reached yet stay dim */
+.os-node.wait { opacity: .38; }
+.os-node.now { border-color: var(--lime); }
+
+/* arrow to the next step, in the gap between two cards */
+.os-node:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -21px;
+  width: 8px;
+  height: 8px;
+  border: solid var(--lime);
+  border-width: 2px 2px 0 0;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.os-node:nth-child(3)::after { display: none; }
+
+.os-node h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 6px;
+  font-family: var(--f-display);
+  font-weight: 600;
+  font-size: 21px;
+  letter-spacing: -.03em;
+  line-height: 1.2;
+}
+
+.os-node h3 span {
+  color: var(--lime);
+  letter-spacing: .04em;
+}
+
+.os-node > p {
+  margin: 0 0 18px;
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* the small picture of what happens in each step */
+.os-ui {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  min-height: 138px;
+  margin-top: auto;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--bg);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.os-msg {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 2px 12px;
+}
+
+.os-msg > span {
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--lime-dim);
+  color: var(--lime);
+}
+
+.os-msg > span .ico { width: 17px; height: 17px; }
+.os-msg small { color: var(--ink-2); font-size: 13px; }
+
+.os-kv {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 8px 12px;
+  margin: 0;
+}
+
+.os-kv dt { color: var(--ink-2); }
+.os-kv dd { margin: 0; font-weight: 500; }
+
+.os-task b { font-weight: 600; }
+
+.os-ok {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--bg);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .3s, color .3s;
+}
+
+.os-node.wait .os-ok,
+.os-node.asking .os-ok {
+  background: var(--bg-3);
+  color: var(--ink-2);
+}
+
+/* no tick until it's approved */
+.os-node.wait .os-ok .ico,
+.os-node.asking .os-ok .ico { display: none; }
+
+.os-srcs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.os-light {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.os-lamps {
+  display: grid;
+  gap: 7px;
+  padding: 9px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+}
+
+.os-lamps i {
+  width: 22px;
+  height: 22px;
+  opacity: .16;
+  transition: opacity .4s, box-shadow .4s;
+}
+
+.os-lamps i.on {
+  opacity: 1;
+  box-shadow: 0 0 18px -2px var(--lvl);
+}
+
+.os-node.wait .os-lamps i.on {
+  opacity: .16;
+  box-shadow: none;
+}
+
+.os-light b {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.os-light span span { color: var(--ink-2); }
+
+.os-done {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.os-done li,
+.sys-list li {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  gap: 10px;
+  align-items: start;
+}
+
+.os-done .ico,
+.sys-list .ico {
+  width: 16px;
+  height: 16px;
+  margin-top: .2em;
+  color: var(--lime);
+}
+
+
+.os-ask { background: none; font-family: inherit; line-height: inherit; cursor: pointer; }
+.os-ask[aria-pressed="true"] { background: var(--bg-3); }
+
+/* ---------- AI OS scene: request -> agents -> traffic light ---------- */
+.os-scene {
+  display: grid;
+  grid-template-columns: minmax(0, 250px) minmax(0, 1fr) minmax(0, 250px);
+  align-items: center;
+  gap: 20px;
+}
+
+.os-bubble {
+  position: relative;
+  padding: 20px 22px;
+  border-radius: 22px 22px 22px 6px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.35;
+  transition: opacity .45s var(--ease), transform .45s var(--ease);
+}
+
+.os-from {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+.os-from .ico { width: 20px; height: 20px; color: var(--lime); }
+.os-scene.is-reset .os-bubble { opacity: 0; transform: translateY(16px) scale(.97); }
+
+.os-field { display: block; width: 100%; height: auto; overflow: visible; }
+.os-field text { font-family: var(--f-body); fill: var(--ink-2); text-anchor: middle; }
+/* the side wires only make sense next to the request and the light */
+.os-field[data-os-field="tour"] .edge { display: none; }
+.os-field .wire { fill: none; stroke: var(--line-2); stroke-width: 1.5; }
+.os-field .live { fill: none; stroke: var(--lime); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset .7s var(--ease); }
+.os-field .live.on { stroke-dashoffset: 0; }
+
+.os-field .team { transition: opacity .5s; }
+.os-field .team text { font-size: 20px; font-weight: 600; transition: fill .4s; }
+.os-field .ring { transform-box: fill-box; transform-origin: center; animation: os-turn 60s linear infinite; }
+.os-field .team:nth-of-type(even) .ring { animation-direction: reverse; }
+.os-field .dot { fill: var(--ink); opacity: .34; transition: opacity .4s, fill .4s; }
+.os-field .team.on text { fill: var(--ink); }
+.os-field .team.on .dot { opacity: .6; }
+.os-field .team.on .dot.pick { fill: var(--lime); opacity: 1; r: 11px; filter: drop-shadow(0 0 8px var(--lime)); }
+.os-field .dot { transition: opacity .4s, fill .4s, r .5s var(--ease); }
+.os-field.busy .team:not(.on) { opacity: .45; }
+
+.os-field .core { fill: var(--bg-2); stroke: var(--lime); stroke-width: 2; }
+.os-field .halo { fill: var(--lime); opacity: .1; transform-box: fill-box; transform-origin: center; animation: os-breathe 3.6s ease-in-out infinite; }
+.os-field .core-t { fill: var(--ink); font-size: 21px; font-weight: 600; }
+.os-field .name { fill: var(--lime); font-size: 20px; font-weight: 600; opacity: 0; transition: opacity .4s; paint-order: stroke; stroke: var(--bg); stroke-width: 8px; }
+.os-field .name.on { opacity: 1; }
+.os-field .pulse { fill: var(--lime); opacity: 0; filter: drop-shadow(0 0 10px var(--lime)); }
+
+@keyframes os-turn { to { transform: rotate(360deg); } }
+@keyframes os-breathe { 50% { transform: scale(1.18); opacity: .04; } }
+
+/* traffic light: each lamp sits next to what it means */
+.os-signal { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.os-signal li {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--f-display);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -.03em;
+  line-height: 1.15;
+  color: var(--ink-2);
+  transition: color .4s;
+}
+.os-signal i { width: 58px; height: 58px; border-radius: 50%; background: var(--lvl); opacity: .18; transition: opacity .4s, box-shadow .5s; }
+.os-signal li.on { color: var(--ink); }
+.os-signal li.on i { opacity: 1; box-shadow: 0 0 46px -4px var(--lvl); }
+
+.os-out {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin-top: 24px;
+  padding: 10px 16px;
+  border: 1px solid var(--line-2);
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.35;
+  transition: opacity .4s, transform .4s var(--ease);
+}
+.os-out .ico { width: 18px; height: 18px; color: var(--lime); }
+.os-out.off { opacity: 0; transform: translateY(8px); }
+
+/* ---------- payment scene: phone + order ---------- */
+.pay-scene {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
+  align-items: center;
+  gap: 56px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.pay-phone {
+  position: relative;
+  height: 372px;
+  padding: 12px;
+  border: 1px solid var(--line-2);
+  border-radius: 38px;
+  background: var(--bg-3);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, .45);
+}
+
+.pay-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  height: 100%;
+  padding: 26px 14px 14px;
+  border-radius: 27px;
+  background: var(--ink);
+  color: var(--bg);
+  overflow: hidden;
+}
+
+.pay-screen small { color: rgba(13, 13, 12, .66); font-size: 14px; }
+.pay-total { margin-bottom: auto; font-family: var(--f-display); font-size: 38px; font-weight: 700; letter-spacing: -.05em; line-height: 1; }
+.pay-btn { position: relative; padding: 12px; border: 1px solid rgba(13, 13, 12, .22); border-radius: 12px; text-align: center; font-size: 15px; font-weight: 600; line-height: 1.2; }
+.pay-btn.first { border-color: var(--bg); background: var(--bg); color: var(--ink); transition: transform .25s var(--ease); }
+/* the tap */
+.pay-btn.first::after { content: ""; position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: var(--lime); opacity: 0; transform: scale(.3); }
+.pay-scene[data-phase="tap"] .pay-btn.first { transform: scale(.95); }
+.pay-scene[data-phase="tap"] .pay-btn.first::after { animation: pay-tap .9s var(--ease); }
+@keyframes pay-tap { 30% { opacity: .75; } 100% { opacity: 0; transform: scale(2.2); } }
+
+.pay-yes { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px; background: var(--lime); color: var(--bg); font-family: var(--f-display); font-size: 28px; font-weight: 700; letter-spacing: -.04em; clip-path: circle(150% at 50% 70%); transition: clip-path .8s var(--ease); }
+.pay-yes .ico { width: 62px; height: 62px; }
+.pay-scene[data-phase="open"] .pay-yes,
+.pay-scene[data-phase="tap"] .pay-yes { clip-path: circle(0% at 50% 70%); }
+
+.pay-order { position: relative; padding: 20px; border: 1px solid var(--line-2); border-radius: 20px; background: var(--bg); transition: border-color .5s; }
+.pay-order small { display: block; color: var(--ink-2); font-size: 14px; }
+.pay-order b { display: block; margin: 2px 0 18px; font-family: var(--f-display); font-size: 25px; font-weight: 600; letter-spacing: -.04em; }
+.pay-state { display: inline-grid; }
+.pay-state span { grid-area: 1 / 1; justify-self: start; padding: 8px 16px; border-radius: 999px; background: var(--lime); color: var(--bg); font-size: 16px; font-weight: 600; line-height: 1.3; white-space: nowrap; transition: opacity .35s, transform .35s var(--ease); }
+.pay-state .s-open { background: var(--bg-3); color: var(--amber); }
+.pay-state .s-check { background: var(--bg-3); color: var(--ink); }
+.pay-scene[data-phase="open"] .pay-state span:not(.s-open),
+.pay-scene[data-phase="tap"] .pay-state span:not(.s-open),
+.pay-scene[data-phase="check"] .pay-state span:not(.s-check),
+.pay-scene[data-phase="paid"] .pay-state span:not(.s-paid) { opacity: 0; transform: translateY(6px); }
+.pay-scene[data-phase="paid"] .pay-order { border-color: var(--lime); }
+
+/* the wire between phone and order, with a pulse while the payment is confirmed */
+.pay-wire { position: absolute; right: 100%; top: 50%; width: 56px; height: 2px; background: var(--line-2); overflow: hidden; }
+.pay-wire i { position: absolute; inset: 0; background: var(--lime); transition: transform .8s var(--ease); }
+.pay-scene[data-phase="open"] .pay-wire i,
+.pay-scene[data-phase="tap"] .pay-wire i { transform: translateX(-101%); transition: none; }
+
+/* ---------- tracking scene: three claims, one order ---------- */
+.trk-scene { display: block; width: 100%; max-width: 540px; height: auto; margin: 0 auto; overflow: visible; }
+.trk-scene text { font-family: var(--f-body); fill: var(--ink); font-size: 21px; font-weight: 600; }
+.trk-scene .src rect { fill: var(--bg); stroke: var(--line-2); stroke-width: 1.5; transition: stroke .5s; }
+.trk-scene .src { transition: opacity .5s; }
+.trk-scene .src .plus { fill: var(--lime); text-anchor: end; }
+.trk-scene path { fill: none; stroke: var(--lime); stroke-width: 3; stroke-linecap: round; transition: stroke .5s, opacity .5s; }
+.trk-scene .flow { stroke: var(--ink); stroke-width: 7; stroke-dasharray: .001 60; opacity: .9; animation: trk-flow 1.3s linear infinite; }
+@keyframes trk-flow { to { stroke-dashoffset: -60; } }
+.trk-scene .hub { fill: var(--bg); stroke: var(--lime); stroke-width: 3; }
+.trk-scene .n { font-family: var(--f-display); font-size: 108px; font-weight: 700; letter-spacing: -.05em; text-anchor: middle; fill: var(--lime); }
+.trk-scene .cap { text-anchor: middle; fill: var(--ink-2); font-size: 20px; font-weight: 500; }
+.trk-scene .many, .trk-scene .one { transition: opacity .4s; }
+.trk-scene[data-phase="claims"] .one,
+.trk-scene:not([data-phase="claims"]) .many { opacity: 0; }
+.trk-scene[data-phase="claims"] .n { fill: var(--ink); }
+.trk-scene[data-phase="claims"] .hub { stroke: var(--line-2); }
+.trk-scene[data-phase="truth"] .lose { opacity: .3; }
+.trk-scene[data-phase="truth"] .lose.src .plus { opacity: 0; }
+.trk-scene[data-phase="truth"] path.lose { stroke: var(--ink); stroke-dasharray: 3 9; }
+.trk-scene[data-phase="truth"] .flow.lose { display: none; }
+.trk-scene[data-phase="truth"] .win rect { stroke: var(--lime); }
+
+/* ---------- home page layout ---------- */
+.systems { background: var(--bg-2); border-block: 1px solid var(--line); }
+.os, .sys-card { border: 1px solid var(--line); border-radius: 28px; background: var(--bg); }
+.os { padding: clamp(22px, 3.4vw, 48px); }
+.os-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px 48px; }
+.os-title { margin: 22px 0 0; font-family: var(--f-display); font-weight: 700; font-size: clamp(34px, 4.4vw, 62px); line-height: .98; letter-spacing: -.045em; text-wrap: balance; }
+.os-title em { color: var(--lime); font-size: 1.06em; }
+.os > .os-asks { margin: clamp(24px, 3vw, 36px) 0 clamp(16px, 2vw, 28px); }
+.sys-acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.sys-acts .btn { padding: 14px 22px; font-size: 15px; }
+.os-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px 40px; margin-top: clamp(24px, 3vw, 40px); padding-top: clamp(22px, 2.4vw, 30px); border-top: 1px solid var(--line); }
+.os-foot p { margin: 0; max-width: 50ch; color: var(--ink-2); font-size: 17px; }
+
+.sys-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.sys-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; gap: 20px; padding: clamp(22px, 2.6vw, 36px); }
+.sys-card .ex-title { font-size: clamp(28px, 2.8vw, 38px); }
+.sys-stage { display: grid; align-items: center; min-height: 440px; padding: 28px 22px; border-radius: 20px; background: var(--bg-2); }
+
+/* side by side: the bubble and the middle lamp sit exactly on the wire, so the label and result hang outside */
+@media (min-width: 1081px) {
+  .os-scene > div { position: relative; }
+  .os-from { position: absolute; bottom: 100%; left: 0; }
+  .os-out { position: absolute; top: 100%; left: 0; }
+}
+
+@media (max-width: 1080px) {
+  .os-map { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .os-node:nth-child(even)::after { display: none; }
+  .os-node:nth-child(3)::after { display: block; }
+  .sys-pair { grid-template-columns: minmax(0, 1fr); }
+
+  /* the scene stacks: request on top, agents, then the light */
+  .os-scene { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 28px; }
+  .os-scene > * { width: 100%; max-width: 520px; }
+  .os-field .edge { display: none; }
+}
+
+@media (max-width: 760px) {
+  .os, .sys-card { border-radius: 24px; }
+  .os { padding: 24px 16px; }
+  .os-asks > span { width: 100%; }
+  .os-map { grid-template-columns: minmax(0, 1fr); }
+  .os-ui { min-height: 0; }
+  .os-field .team text, .os-field .name { font-size: 24px; }
+  .os-field .core-t { font-size: 24px; }
+  .sys-acts .btn { padding: 14px 17px; }
+  .sys-stage { min-height: 0; padding: 24px 14px; }
+  .trk-scene text, .trk-scene .cap { font-size: 24px; }
+  .trk-scene .n { font-size: 108px; }
+
+  /* cards stack, so the arrows point down */
+  .os-node:nth-child(n):not(:last-child)::after {
+    display: block;
+    top: auto;
+    right: auto;
+    bottom: -19px;
+    left: 50%;
+    transform: translateX(-50%) rotate(135deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .pay-scene { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 40px; }
+  .pay-phone { width: 210px; }
+  .pay-order { width: 100%; text-align: center; }
+  .pay-state span { justify-self: center; }
+  .pay-wire { right: auto; left: 50%; top: -41px; width: 2px; height: 40px; }
+  .pay-scene[data-phase="open"] .pay-wire i,
+  .pay-scene[data-phase="tap"] .pay-wire i { transform: translateY(-101%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .os-field .ring, .os-field .halo, .trk-scene .flow { animation: none !important; }
+}
