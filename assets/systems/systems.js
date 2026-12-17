@@ -1,8 +1,8 @@
 /* Animations for the three systems. Each block runs only where its markup exists:
-   [data-os-field]  the 72 agents around the router (home, /ai-ops/ hero)
-   [data-os-scene]  a request travelling through the AI Ops (home)
+   [data-os-field]  the 72 agents around the router (/ai-ops/ hero)
    #osMap           the six-step walkthrough (/ai-ops/)
-   [data-loop]      payment and tracking scenes (home, /payment-bridge/, /ad-tracking/)
+   [data-live]      the nine service tiles (home)
+   [data-loop]      payment and tracking scenes (/payment-bridge/, /ad-tracking/)
    The markup already shows the finished state, so nothing is lost without this file. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
@@ -94,52 +94,26 @@
     watch(svg, () => { time.clear(); next(); }, time.clear);
   });
 
-  /* ---------- AI Ops: a request travelling through the system (home) ---------- */
-  $$('[data-os-scene]').forEach(scene => {
-    const field = buildField($('.os-field', scene));
-    const asks = $$('.os-ask', scene.closest('.os'));
-    const say = $('.os-bubble', scene), out = $('.os-out', scene), outText = $('span', out), lamps = $$('.os-signal li', scene);
-    const time = clock();
-    const REQUESTS = [
-      { say: "How did yesterday's ads do?", team: 'Ads', agent: 'Ad briefing agent', lamp: 0, out: ['Answer posted in Slack'] },
-      { say: 'Write new meta titles for the winter collection.', team: 'SEO', agent: 'Meta title agent', lamp: 1, out: ['Draft waiting for your yes', 'Approved by your team'] },
-      { say: 'Can we raise the budget on our best campaign?', team: 'Ads', agent: 'Ad budget agent', lamp: 2, out: ['Numbers ready, you make the change'] },
-    ];
-    let current = 0, picked = false, started = false;
-
-    const finish = r => {
-      lamps.forEach((l, i) => l.classList.toggle('on', i === r.lamp));
-      outText.textContent = r.out.at(-1);
-      out.classList.remove('off');
-    };
-    const play = (i, auto) => {
-      const r = REQUESTS[current = i];
-      time.clear();
-      field.reset();
-      asks.forEach((b, j) => b.setAttribute('aria-pressed', j === i));
-      if (reduce) { say.textContent = r.say; field.pick(r.team, r.agent); finish(r); return; }
-
-      const spot = field.spot(r.team);
-      scene.classList.add('is-reset');
-      lamps.forEach(l => l.classList.remove('on'));
-      out.classList.add('off');
-      time.at(450, () => { say.textContent = r.say; scene.classList.remove('is-reset'); });
-      time.at(1300, () => { field.edge(0); field.move([0, CORE[1]], CORE, 700); });
-      time.at(1950, field.scan);
-      time.at(3000, () => field.move(CORE, spot, 650));
-      time.at(3450, () => field.pick(r.team, r.agent));
-      time.at(5000, () => field.move(spot, CORE, 600));
-      time.at(5550, () => { field.edge(1); field.move(CORE, [600, CORE[1]], 700); });
-      time.at(6150, () => lamps[r.lamp].classList.add('on'));
-      time.at(6700, () => { outText.textContent = r.out[0]; out.classList.remove('off'); });
-      if (r.out[1]) time.at(8300, () => finish(r));
-      // shows all three once, then rests; picking one stops the tour
-      if (auto && i < REQUESTS.length - 1) time.at(r.out[1] ? 10800 : 9600, () => play(i + 1, true));
-    };
-
-    asks.forEach((b, i) => b.addEventListener('click', () => { picked = true; play(i); }));
-    if (reduce) { play(0); return; }
-    watch(scene, () => { if (!started && !picked) { started = true; play(0, true); } });
+  /* ---------- the service cards: CSS stories (cards.css), each starting once its card is well in view ---------- */
+  if (!reduce) $$('[data-live]').forEach(el => new IntersectionObserver(all => {
+    const en = all[all.length - 1]; // several updates can arrive at once: only the newest counts
+    if (en.intersectionRatio >= .35) el.classList.add('live'); else if (!en.isIntersecting) el.classList.remove('live');
+  }, { threshold: [0, .35] }).observe(el));
+  if (!reduce) $$('[data-live]').forEach(el => {
+    // each tile wipes in the first time it is reached
+    const rect = el.getBoundingClientRect();
+    if (rect.top > innerHeight) {
+      el.classList.add('card-hide');
+      const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { el.classList.remove('card-hide'); io.disconnect(); } }, { rootMargin: '0px 0px -12% 0px' });
+      io.observe(el.parentElement);
+    }
+    // with a mouse, the scene leans a little towards the pointer (at most once per frame)
+    const scene = $('.more-scene', el);
+    if (!scene || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    let x = 0, y = 0, due = 0;
+    const lean = () => { due ||= requestAnimationFrame(() => { due = 0; scene.style.setProperty('--px', x.toFixed(2)); scene.style.setProperty('--py', y.toFixed(2)); }); };
+    el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); x = (e.clientX - r.left) / r.width * 2 - 1; y = (e.clientY - r.top) / r.height * 2 - 1; lean(); });
+    el.addEventListener('pointerleave', () => { x = y = 0; lean(); });
   });
 
   /* ---------- payment + tracking: play the data-loop phases, then rest on the last one ----------

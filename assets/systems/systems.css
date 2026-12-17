@@ -262,41 +262,10 @@
   color: var(--lime);
 }
 
-
 .os-ask { background: none; font-family: inherit; line-height: inherit; cursor: pointer; }
 .os-ask[aria-pressed="true"] { background: var(--bg-3); }
 
 /* ---------- AI Ops scene: request -> agents -> traffic light ---------- */
-.os-scene {
-  display: grid;
-  grid-template-columns: minmax(0, 250px) minmax(0, 1fr) minmax(0, 250px);
-  align-items: center;
-  gap: 20px;
-}
-
-.os-bubble {
-  position: relative;
-  padding: 20px 22px;
-  border-radius: 22px 22px 22px 6px;
-  background: var(--ink);
-  color: var(--bg);
-  font-size: 19px;
-  font-weight: 500;
-  line-height: 1.35;
-  transition: opacity .45s var(--ease), transform .45s var(--ease);
-}
-
-.os-from {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 14px;
-  color: var(--ink-2);
-  font-size: 15px;
-}
-
-.os-from .ico { width: 20px; height: 20px; color: var(--lime); }
-.os-scene.is-reset .os-bubble { opacity: 0; transform: translateY(16px) scale(.97); }
 
 .os-field { display: block; width: 100%; height: auto; overflow: visible; }
 .os-field text { font-family: var(--f-body); fill: var(--ink-2); text-anchor: middle; }
@@ -328,39 +297,6 @@
 @keyframes os-breathe { 50% { transform: scale(1.18); opacity: .04; } }
 
 /* traffic light: each lamp sits next to what it means */
-.os-signal { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
-.os-signal li {
-  display: grid;
-  grid-template-columns: 58px 1fr;
-  align-items: center;
-  gap: 16px;
-  font-family: var(--f-display);
-  font-size: 21px;
-  font-weight: 600;
-  letter-spacing: -.03em;
-  line-height: 1.15;
-  color: var(--ink-2);
-  transition: color .4s;
-}
-.os-signal i { width: 58px; height: 58px; border-radius: 50%; background: var(--lvl); opacity: .18; transition: opacity .4s, box-shadow .5s; }
-.os-signal li.on { color: var(--ink); }
-.os-signal li.on i { opacity: 1; box-shadow: 0 0 46px -4px var(--lvl); }
-
-.os-out {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
-  margin-top: 24px;
-  padding: 10px 16px;
-  border: 1px solid var(--line-2);
-  border-radius: 14px;
-  font-size: 15px;
-  line-height: 1.35;
-  transition: opacity .4s, transform .4s var(--ease);
-}
-.os-out .ico { width: 18px; height: 18px; color: var(--lime); }
-.os-out.off { opacity: 0; transform: translateY(8px); }
 
 /* ---------- payment scene: the whole journey on a phone, with the steps next to it ---------- */
 .pay-box { container-type: inline-size; width: 100%; }
@@ -506,52 +442,23 @@
 .trk-scene[data-phase="one"] .win rect { stroke: var(--lime); }
 
 /* ---------- home page layout ---------- */
-.systems { background: var(--bg-2); border-block: 1px solid var(--line); }
-.os, .sys-card { border: 1px solid var(--line); border-radius: 28px; background: var(--bg); }
-.os { padding: clamp(22px, 3.4vw, 48px); }
-.os-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px 48px; }
-.os-title { margin: 22px 0 0; font-family: var(--f-display); font-weight: 700; font-size: clamp(34px, 4.4vw, 62px); line-height: .98; letter-spacing: -.045em; text-wrap: balance; }
-.os-title em { color: var(--lime); font-size: 1.06em; }
-.os > .os-asks { margin: clamp(24px, 3vw, 36px) 0 clamp(16px, 2vw, 28px); }
-.sys-acts { display: flex; flex-wrap: wrap; gap: 10px; }
-.sys-acts .btn { padding: 14px 22px; font-size: 15px; }
-.os-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px 40px; margin-top: clamp(24px, 3vw, 40px); padding-top: clamp(22px, 2.4vw, 30px); border-top: 1px solid var(--line); }
-.os-foot p { margin: 0; max-width: 50ch; color: var(--ink-2); font-size: 17px; }
-
-.sys-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
-.sys-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; gap: 20px; padding: clamp(22px, 2.6vw, 36px); }
-.sys-card .ex-title { font-size: clamp(28px, 2.8vw, 38px); }
-.sys-stage { display: grid; align-items: center; min-height: 440px; padding: 28px 22px; border-radius: 20px; background: var(--bg-2); }
-
-/* side by side: the bubble and the middle lamp sit exactly on the wire, so the label and result hang outside */
-@media (min-width: 1081px) {
-  .os-scene > div { position: relative; }
-  .os-from { position: absolute; bottom: 100%; left: 0; }
-  .os-out { position: absolute; top: 100%; left: 0; }
-}
+.section.systems { padding: 0; scroll-margin-top: 76px; }
 
 @media (max-width: 1080px) {
   .os-map { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .os-node:nth-child(even)::after { display: none; }
   .os-node:nth-child(3)::after { display: block; }
-  .sys-pair { grid-template-columns: minmax(0, 1fr); }
 
   /* the scene stacks: request on top, agents, then the light */
-  .os-scene { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 28px; }
-  .os-scene > * { width: 100%; max-width: 520px; }
   .os-field .edge { display: none; }
 }
 
 @media (max-width: 760px) {
-  .os, .sys-card { border-radius: 24px; }
-  .os { padding: 24px 16px; }
   .os-asks > span { width: 100%; }
   .os-map { grid-template-columns: minmax(0, 1fr); }
   .os-ui { min-height: 0; }
   .os-field .team text, .os-field .name { font-size: 24px; }
   .os-field .core-t { font-size: 24px; }
-  .sys-acts .btn { padding: 14px 17px; }
-  .sys-stage { min-height: 0; padding: 24px 14px; }
   .trk-scene text, .trk-scene .cap { font-size: 24px; }
   .trk-scene .n { font-size: 108px; }
 

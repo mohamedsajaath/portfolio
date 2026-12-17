@@ -185,6 +185,7 @@
       background: linear-gradient(180deg, rgba(27, 27, 24, .9), rgba(20, 20, 18, .9)); transition: border-color .4s, transform .5s var(--ease);
     }
     .svc:hover { border-color: var(--line-2); transform: translateY(-3px); }
+    .svc:target { border-color: var(--lime); } /* opened from a home page card */
     .svc .n { color: var(--lime); }
     .svc h3 { margin: 18px 0 8px; font-family: var(--f-display); font-weight: 600; font-size: 22px; letter-spacing: -.03em; line-height: 1.15; }
     .svc p { margin: 0; color: var(--ink-2); font-size: 15px; }
@@ -469,37 +470,37 @@
           </div>
         </div>
         <div class="svc-grid">
-          <article class="svc rv">
+          <article class="svc rv" id="apps">
             <span class="n mono">01</span>
             <h3>Custom Shopify apps</h3>
             <p>Private and public apps built on Shopify's current GraphQL Admin API, with webhooks for real-time updates.</p>
             <ul><li>Admin API</li><li>Webhooks</li><li>App extensions</li></ul>
           </article>
-          <article class="svc rv">
+          <article class="svc rv" id="portals">
             <span class="n mono">02</span>
             <h3>Portals &amp; dashboards</h3>
             <p>Secure partner, wholesale and admin portals next to your store, with their own logins, roles and reports.</p>
             <ul><li>Roles &amp; permissions</li><li>Reports</li><li>B2B</li></ul>
           </article>
-          <article class="svc rv">
+          <article class="svc rv" id="integrations">
             <span class="n mono">03</span>
             <h3>Integrations</h3>
             <p>Connecting Shopify with the rest of your stack: email, subscriptions, affiliates, payments, ERPs and marketplaces.</p>
             <ul><li>Stripe</li><li>Amazon &amp; eBay</li><li>ERP</li></ul>
           </article>
-          <article class="svc rv">
+          <article class="svc rv" id="automation">
             <span class="n mono">04</span>
             <h3>Automation</h3>
             <p>Order, inventory and data sync that runs on its own, with scheduled checks that catch anything a webhook missed.</p>
             <ul><li>Order sync</li><li>Inventory</li><li>Scheduled jobs</li></ul>
           </article>
-          <article class="svc rv">
+          <article class="svc rv" id="web">
             <span class="n mono">05</span>
             <h3>Custom web applications</h3>
             <p>Software beyond Shopify: multi-role platforms, internal tools and customer systems, built to last.</p>
             <ul><li>Laravel</li><li>Vue / React</li><li>PostgreSQL</li></ul>
           </article>
-          <article class="svc rv">
+          <article class="svc rv" id="support">
             <span class="n mono">06</span>
             <h3>Support &amp; maintenance</h3>
             <p>Bug fixes, small changes, monitoring and Shopify API version updates after launch, billed only for time used.</p>
