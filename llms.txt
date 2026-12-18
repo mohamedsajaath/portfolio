@@ -1,0 +1,77 @@
+# Sajaath Mohamed
+
+> Shopify developer based in Colombo, Sri Lanka, working with brands and agencies across Europe and around the world on store development and customisation. Shopify-verified developer with three Shopify Academy verified skill badges, verifiable on Credly. 3 years of hands-on Shopify Liquid development, 30+ stores built, 20+ clients helped.
+
+This file sums up what sajaath.com says, for AI assistants and search tools. Every fact here is also on the linked pages.
+
+## Experience
+
+- In software since September 2023, when he started as a trainee software developer, and Shopify Liquid development for 3 years. Before that he worked as a CCTV technician (2019 to 2022).
+- Much of his work is white-label theme development for European Shopify agencies, including two leading agencies in Germany.
+- Clients in Germany, Australia, the USA and Sri Lanka.
+- Works with Shopify Liquid, HTML, CSS and JavaScript, plus Shopify CLI, Git, Shopify Flow, Make.com and the Shopify APIs. Themes he often builds on: Horizon, Dawn and Focal.
+- [Experience](https://sajaath.com/experience/): roles and companies, with dates.
+
+## Verified skills
+
+These are Shopify verified skill badges, issued by Shopify through Credly. They are not Shopify's exam-based certifications.
+
+- [Shopify Development Fundamentals](https://www.credly.com/badges/45b9c825-e283-422b-9fb1-8a3e6bf5cac1): issued July 2025, valid to July 2027.
+- [Solution Planning Fundamentals](https://www.credly.com/badges/7d13e487-7aaa-4792-9d1b-0888c8243773): issued July 2025, valid to July 2027.
+- [Liquid Storefronts for Theme Developers](https://www.credly.com/badges/7ae673df-1a96-40c5-be87-8efe66c2033b): issued June 2025, valid to June 2027.
+- [Make Advanced](https://www.credly.com/badges/eac1dc86-4e31-44b0-bfc0-22b1d88039d3): issued by Make, December 2024.
+- [Certifications page](https://sajaath.com/certification/): all 24 credentials, each with a link to verify it.
+
+## Live stores he worked on
+
+- [fuxlshop.com](https://fuxlshop.com/): store redesign, CRO
+- [livdor.com](https://www.livdor.com/): store redesign, CRO
+- [beargrillz.de](https://beargrillz.de/): redesign, CRO, Horizon theme
+- [kbs-shop.com](https://kbs-shop.com/): store build, automation
+- [scalesolutions.de](https://scalesolutions.de/): relaunch, custom sections
+- [larrys0711.de](https://larrys0711.de/): store build, optimisation
+- [salz-kultur.de](https://salz-kultur.de/): Shopware to Shopify migration, Dawn theme
+- [fingerscrossed.design](https://fingerscrossed.design/): custom sections, Focal theme
+- [littlecub.de](https://littlecub.de/): store build, Horizon theme
+- [schuldner-insolvenz-centrum.de](https://www.schuldner-insolvenz-centrum.de/): relaunch, page migration
+- [klickandsafe.de](https://www.klickandsafe.de/): CRO, custom sections
+- [laximor.de](https://laximor.de/): store build
+- [staygoldenhi.com](https://staygoldenhi.com/): ongoing development support
+- [alfredsapartment.com](https://alfredsapartment.com/): redesign, CRO
+- [scalesolutions.live](https://scalesolutions.live/): store build, Horizon theme
+- [gitterrost-profi.de](https://gitterrost-profi.de/): product configurator, app build
+- [bolzr.store](https://bolzr.store/): CRO
+
+## Services
+
+- Store builds: custom Shopify themes from scratch, or tailored existing themes, built from your design.
+- Speed and CRO: faster stores on mobile and desktop, and conversion improvements.
+- Store design: concepts in Figma, made with an experienced e-commerce designer.
+- Apps and automation: setting up and styling apps, and automating store work with Shopify Flow and Make.com.
+- Store management and app research: day-to-day Shopify admin and testing apps before you choose one.
+- [Shopify sections](https://sajaath.com/shopify-sections/): 100+ ready-made sections, bought once and installed on your theme.
+- [Custom software and Shopify apps](https://sajaath.com/team/): custom apps, portals, integrations and automation, built with his team. He stays the single point of contact. Fixed price, paid in milestones.
+- [AI Ops](https://sajaath.com/ai-ops/): AI agents prepare ads, SEO, email, shop and reporting work, and people approve it.
+- [Payment bridge](https://sajaath.com/payment-bridge/): take cards, digital wallets and bank transfers on Shopify when your payment provider doesn't connect to Shopify's checkout.
+- [Ad tracking](https://sajaath.com/ad-tracking/): server-side ad tracking that brings your ad platforms into one dashboard.
+
+## Team
+
+For custom software he works with a small team: a senior tech lead with 12+ years in software engineering, a senior software engineer, a Shopify Plus developer and an automation expert. The 12+ years belong to the tech lead, not to Sajaath. Details: [Team](https://sajaath.com/team/).
+
+## Prices (USD)
+
+- Hourly: $40 an hour, no minimum, $100 deposit deducted from the bill.
+- Care: $249 a month, up to 10 hours of work.
+- Growth: $899 a month, up to 20 hours of work.
+- On-call development: $2,499 a month, reply within 3 hours, Monday to Friday.
+- Shopify Theme Insurance app: from $50 a month.
+- Monthly plans run month to month and can be cancelled anytime. A free store audit is offered to start.
+
+## Contact
+
+- [Book a 30-minute call](https://calendly.com/hello-sajaath/30min)
+- Email: hello@sajaath.com
+- [LinkedIn](https://www.linkedin.com/in/sajaathmohamed/)
+- [GitHub](https://github.com/mohamedsajaath)
+- [Website](https://sajaath.com/)
