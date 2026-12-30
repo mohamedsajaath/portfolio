@@ -1,0 +1,185 @@
+/* LaundroCare versions page (versions.html): a timeline of glass cards, one per version, newest first.
+   It builds on css/site.css (the top bar, the buttons, the aura, the glass, the type and the download facts) and
+   adds only what this page needs. Round things stay round at every width: flex:none and aspect-ratio:1. */
+
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.vp h4{margin:0}
+
+/* ---------- the title of the page, straight on the aura ---------- */
+.v-head{position:relative;padding:clamp(120px,11.5vw,164px) var(--pad) clamp(38px,4vw,58px)}
+.v-head h1{max-width:13.5em;font-size:calc(clamp(40px,4.5vw,68px) * var(--ds,1))}
+.v-head h1 .soft{display:block;color:#a6d3ff}
+.v-head .lead{max-width:35em;color:#e6edf2}
+
+/* ---------- the timeline: a round node for each version, joined by a line of light ---------- */
+.v-line{position:relative;padding:0 var(--pad) clamp(88px,9vw,140px)}
+.tl{--nd:56px;--gx:clamp(18px,2.4vw,34px);--gy:clamp(44px,5vw,76px);--ny:clamp(24px,2.8vw,42px);display:grid;gap:var(--gy)}
+.rel{position:relative;display:grid;grid-template-columns:var(--nd) minmax(0,1fr);column-gap:var(--gx);align-items:start;scroll-margin-top:96px}
+/* the line from this node down to the next one (js/versions.js draws it in when movement is welcome). Its end stays
+   at 3:1 or more against the page: .5 is the least alpha that does, so .55 */
+.rel::before{content:"";position:absolute;left:calc(var(--nd) / 2 - 1px);top:calc(var(--ny) + var(--nd) + 12px);bottom:calc(12px - var(--gy) - var(--ny));width:2px;border-radius:2px;
+  background:linear-gradient(rgba(214,236,255,.85),rgba(124,192,255,.55));box-shadow:0 0 14px rgba(124,192,255,.35);transform-origin:50% 0;transform:scaleY(var(--draw,1))}
+/* after the first version the line fades into the dark */
+.rel:last-child::before{bottom:auto;height:min(180px,40%);background:linear-gradient(rgba(124,192,255,.45),rgba(124,192,255,0));box-shadow:none}
+/* the node: the glass orb of the page's step numbers, with the version inside (the card's title says it too) */
+.node{position:relative;width:var(--nd);height:var(--nd);flex:none;aspect-ratio:1;border-radius:50%;margin-top:var(--ny);display:grid;place-items:center;
+  font:600 16px/1 var(--font-mono);letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:#fff;
+  background:radial-gradient(circle at 50% 62%,rgba(47,141,255,.75),rgba(22,112,238,.3) 52%,rgba(13,95,214,0) 74%),linear-gradient(155deg,rgba(255,255,255,.2),rgba(255,255,255,.04) 45%,rgba(170,225,255,.14)),#0b141c;
+  box-shadow:5px 7px 12px -7px rgba(255,255,255,.7) inset,-5px -7px 14px -7px rgba(180,232,255,.6) inset,0 16px 28px -14px rgba(0,6,30,.95),0 0 26px -6px rgba(47,141,255,.5)}
+.node b{font-weight:600}
+/* the newest: brighter, with a soft halo that breathes out (none when less movement is asked for) */
+.new .node{background:radial-gradient(circle at 50% 56%,rgba(13,95,214,.96),rgba(22,112,238,.6) 58%,rgba(13,95,214,.14) 80%),linear-gradient(155deg,rgba(255,255,255,.2),rgba(255,255,255,.03) 40%,rgba(170,225,255,.2)),#0d2342;
+  box-shadow:5px 7px 12px -7px rgba(255,255,255,.8) inset,-5px -7px 14px -7px rgba(180,232,255,.7) inset,0 16px 28px -14px rgba(0,6,30,.95),0 0 0 6px rgba(47,141,255,.12),0 0 40px -4px rgba(47,141,255,.75)}
+@media (prefers-reduced-motion:no-preference){
+  .new .node::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px solid rgba(166,211,255,.7);opacity:0;animation:v-halo 3.4s ease-out infinite;pointer-events:none}
+}
+@keyframes v-halo{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(1.6);opacity:0}}
+/* an older version: the same orb, quieter */
+.old .node{color:#dfe8ee;background:radial-gradient(circle at 50% 62%,rgba(47,141,255,.38),rgba(22,112,238,.14) 52%,rgba(13,95,214,0) 74%),linear-gradient(155deg,rgba(255,255,255,.16),rgba(255,255,255,.03) 45%,rgba(170,225,255,.1)),#0b141c;
+  box-shadow:5px 7px 12px -7px rgba(255,255,255,.55) inset,-5px -7px 14px -7px rgba(180,232,255,.4) inset,0 16px 28px -14px rgba(0,6,30,.95)}
+
+/* ---------- the card of a version: dark glass with the slanted light of the page's cards ---------- */
+.vcard{position:relative;padding:clamp(22px,2.8vw,42px);border-radius:24px;
+  background:linear-gradient(102deg,rgba(255,255,255,.08) 0,rgba(255,255,255,.025) 40%,transparent 40.3%),linear-gradient(165deg,rgba(16,25,34,.9),rgba(8,13,18,.86));
+  box-shadow:0 0 0 1px rgba(255,255,255,.1) inset,0 1px 0 rgba(255,255,255,.12) inset,0 50px 100px -50px rgba(0,0,0,.95);
+  -webkit-backdrop-filter:blur(16px) saturate(1.35);backdrop-filter:blur(16px) saturate(1.35)}
+/* the newest card stands out: a blue edge and glow, a line of light along its top, and the aura gathers behind it */
+.new{isolation:isolate}
+.new::after{content:"";position:absolute;z-index:-1;left:6%;right:-6%;top:-90px;height:640px;background:radial-gradient(closest-side,rgba(22,112,238,.28),rgba(22,112,238,.09) 55%,rgba(22,112,238,0));pointer-events:none}
+.new .vcard{box-shadow:0 0 0 1px rgba(124,192,255,.34) inset,0 1px 0 rgba(255,255,255,.18) inset,0 50px 100px -50px rgba(0,0,0,.95),0 0 110px -40px rgba(47,141,255,.8)}
+.new .vcard::before{content:"";position:absolute;left:32px;right:32px;top:0;height:1px;background:linear-gradient(90deg,rgba(166,211,255,0),rgba(226,242,255,.95) 32%,rgba(124,192,255,.85) 68%,rgba(166,211,255,0));pointer-events:none}
+.old .vcard{background:linear-gradient(102deg,rgba(255,255,255,.06) 0,rgba(255,255,255,.02) 40%,transparent 40.3%),linear-gradient(165deg,rgba(14,21,28,.9),rgba(8,12,16,.88))}
+
+/* the top of a card: its name and summary, and beside it the download (or why there is none) */
+.vtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,380px);gap:clamp(22px,3vw,48px);align-items:start}
+.vsum{padding-top:4px}
+.vsum h2 .acc{color:#fff}
+.latest+h2{margin-top:18px}
+.vsum .lead{margin-top:16px;max-width:30em}
+/* "Latest": an icon and a word, on the app's blue (white words on it reach 4.6:1) */
+.latest{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:0 15px 0 11px;border-radius:99px;font-size:14.5px;font-weight:600;letter-spacing:.02em;line-height:1;color:#fff;
+  background:linear-gradient(180deg,#1670ee,#0d5fd6);box-shadow:0 0 0 1px rgba(255,255,255,.22) inset,0 1px 0 rgba(255,255,255,.25) inset,0 8px 22px -8px rgba(22,112,238,.9),0 0 26px -6px rgba(47,141,255,.8)}
+.latest svg.i{width:18px;height:18px;stroke-width:2.2}
+
+/* the download box (1.1), or the box that says why there is none (older versions) */
+.vget{display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:18px;background:rgba(4,9,14,.58);box-shadow:0 0 0 1px rgba(255,255,255,.09) inset,0 24px 50px -30px rgba(0,0,0,.9)}
+.new .vget{background:linear-gradient(160deg,rgba(22,112,238,.17),rgba(22,112,238,0) 62%),rgba(4,9,14,.62);box-shadow:0 0 0 1px rgba(124,192,255,.24) inset,0 1px 0 rgba(255,255,255,.08) inset,0 24px 50px -30px rgba(0,0,0,.9)}
+.when{display:flex;align-items:center;gap:10px;font-size:15.5px;font-weight:600;color:#e3eaf0}
+.when svg.i{width:20px;height:20px;color:var(--sky)}
+.vget .big{align-self:stretch}
+.vget .facts{margin-top:2px}
+.vget .check{margin-top:-4px;font-size:14px;line-height:1.5;color:var(--on-2)}
+.vget .handheld{margin:0;font-size:16px}
+/* a value only the build knows: a dashed amber box that nobody takes for the real value (step 5 fills it) */
+.tbd{display:inline-block;padding:2px 8px;border-radius:6px;font:600 12.5px/1.45 var(--font-body);letter-spacing:.04em;color:#ffcf70;background:rgba(255,180,31,.1);outline:1.5px dashed rgba(255,180,31,.8);outline-offset:-1.5px;white-space:normal;word-break:normal;-webkit-user-select:text;user-select:text}
+/* under the summary: which Macs, and Windows on its way */
+.needs{display:flex;gap:10px;align-items:flex-start;margin-top:22px;font-size:15.5px;line-height:1.5;color:var(--on-3)}
+.needs svg.i{width:20px;height:20px;margin-top:1px;color:var(--sky);stroke-width:2.4}
+.winsoon{display:flex;gap:14px;align-items:flex-start;max-width:520px;margin-top:16px;padding:14px 16px;border-radius:var(--r);background:rgba(255,255,255,.035);box-shadow:0 0 0 1px rgba(255,255,255,.09) inset}
+.winsoon .pc{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:12px;background:rgba(255,255,255,.06);box-shadow:0 0 0 1px rgba(255,255,255,.1) inset;color:#dbe4ea}
+.winsoon .pc svg.i{width:22px;height:22px;stroke-width:1.8}
+.winsoon p{font-size:15px;line-height:1.55;color:var(--on-3)}
+.winsoon b{color:#fff;font-size:16px}
+.winsoon .soon{display:inline-block;margin:0 0 4px 6px}
+/* an older version: replaced, no download */
+.gone .replaced{display:flex;align-items:center;gap:10px;font:600 19px/1.3 var(--font-body);letter-spacing:-.01em;color:#fff}
+.gone .replaced svg.i{color:var(--sky)}
+.gone .replaced+p{font-size:15.5px;line-height:1.55;color:var(--on-3)}
+
+/* the parts of a card: what is new, how to update, what it had */
+.vnew,.vup,.vhad{margin-top:clamp(30px,3.4vw,44px);padding-top:clamp(26px,3vw,38px);border-top:1px solid rgba(255,255,255,.08)}
+.vnew>h3,.vup>h3,.vhad>h3{font-family:var(--font-display);font-size:var(--h3);font-weight:var(--dw,600);letter-spacing:var(--dt3,var(--dt,-.03em));line-height:1.15}
+/* what is new: four glass tiles, then the Wi-Fi line */
+.vtiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.vtiles li{display:flex;gap:16px;align-items:flex-start;padding:20px 20px 22px;border-radius:var(--r);background:rgba(255,255,255,.04);box-shadow:0 0 0 1px rgba(255,255,255,.09) inset}
+.vtiles h4,.vkeep h4{padding-top:11px;font-size:18.5px;font-weight:650;letter-spacing:-.012em;line-height:1.3;color:#fff}
+.vtiles p,.vkeep p{margin-top:5px;font-size:16px;line-height:1.55;color:var(--on-3)}
+.vwifi{display:flex;gap:14px;align-items:flex-start;margin-top:12px;padding:18px 20px;border-radius:var(--r);font-size:16.5px;line-height:1.55;color:#e3eaf0;
+  background:linear-gradient(100deg,rgba(47,141,255,.17),rgba(47,141,255,.05));box-shadow:0 0 0 1px rgba(124,192,255,.26) inset}
+.vwifi svg.i{color:var(--sky);margin-top:1px}
+.vnew .fine{margin-top:16px;max-width:80ch}
+/* how to update: three numbered steps, then what happens to the records */
+.vsteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;margin-top:22px}
+.vsteps li{display:flex;gap:14px;align-items:flex-start}
+.vsteps p{padding-top:8px;font-size:16.5px;line-height:1.55;color:var(--on-3)}
+.sn{width:40px;height:40px;flex:none;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:600 16px/1 var(--font-mono);color:#fff;
+  background:radial-gradient(circle at 50% 62%,rgba(47,141,255,.7),rgba(22,112,238,.28) 52%,rgba(13,95,214,0) 74%),linear-gradient(155deg,rgba(255,255,255,.2),rgba(255,255,255,.04) 45%,rgba(170,225,255,.14)),#0b141c;
+  box-shadow:4px 5px 9px -6px rgba(255,255,255,.7) inset,-4px -5px 10px -6px rgba(180,232,255,.6) inset,0 10px 18px -10px rgba(0,6,30,.9),0 0 18px -6px rgba(47,141,255,.5)}
+/* a link inside the words: the padding makes it at least 44 px tall to press, as in the footer */
+/* the link in step 3: a 44 px target (padding, given back by the margin), while its focus ring hugs the words */
+.vsteps a{color:#fff;text-underline-offset:3px;padding:13px;margin:0 -13px;white-space:nowrap}
+.vsteps a:focus-visible{outline-offset:-10px}
+.vkeep{display:flex;gap:16px;align-items:flex-start;margin-top:18px;padding:20px 22px;border-radius:var(--r);background:rgba(255,255,255,.04);box-shadow:0 0 0 1px rgba(255,255,255,.09) inset}
+.vkeep .fine{margin-top:10px;font-size:14.5px}
+.vkeep code{font:500 13.5px/1.5 var(--font-mono);color:#e3eaf0;overflow-wrap:anywhere;-webkit-user-select:all;user-select:all}
+/* what an older version had: the page's ticked list, in two columns */
+.vhad .ticks{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 30px;margin-top:20px}
+
+/* ---------- sizes ---------- */
+@media (max-width:1180px){
+  .vtop{grid-template-columns:minmax(0,1fr) minmax(290px,340px)}
+}
+@media (max-width:1060px){
+  .vsteps{grid-template-columns:minmax(0,1fr);gap:14px}
+  .vsteps p{max-width:60ch}
+}
+@media (max-width:860px){
+  .vtop{grid-template-columns:minmax(0,1fr)}
+  .tl{--nd:46px}
+  .node{font-size:14.5px}
+  .vtiles{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .vhad .ticks{grid-template-columns:minmax(0,1fr)}
+}
+/* short windows: a smaller title, so the newest version and its download start in the first screen */
+@media (max-height:720px) and (min-width:861px){
+  .v-head{padding-top:106px;padding-bottom:30px}
+  .v-head h1{font-size:calc(clamp(36px,3.8vw,54px) * var(--ds,1))}
+  .v-head .lead{margin-top:12px}
+  .tl{--ny:22px}
+  .vcard{padding-top:24px}
+}
+/* phones: the line and the nodes move close to the edge, so the cards keep their width */
+@media (max-width:520px){
+  .tl{--nd:38px;--gx:10px;--ny:20px}
+  .node{font-size:13px}
+  /* the smaller orb gets the smaller inner light of the step numbers (.sn), so its "1.1" keeps its contrast */
+  .new .node{box-shadow:4px 5px 9px -6px rgba(255,255,255,.75) inset,-4px -5px 10px -6px rgba(180,232,255,.65) inset,0 12px 22px -12px rgba(0,6,30,.95),0 0 0 5px rgba(47,141,255,.12),0 0 30px -4px rgba(47,141,255,.75)}
+  .vcard{padding:20px 16px 22px;border-radius:20px}
+  .new .vcard::before{left:20px;right:20px}
+  .vget{padding:16px}
+  .vget .big{padding:0 16px}
+  /* a tile: the icon beside its title, the words below at the tile's full width */
+  .vtiles li,.vkeep{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 12px;align-items:center;padding:16px 14px 18px}
+  .vtiles li>div,.vkeep>div{display:contents}
+  .vtiles h4,.vkeep h4{padding-top:0}
+  .vtiles p,.vkeep p{grid-column:1/-1;margin-top:10px}
+  .vtiles .tile,.vkeep .tile{width:40px;height:40px} .vtiles .tile svg.i,.vkeep .tile svg.i{width:22px;height:22px}
+  .vwifi{display:block;padding:16px 14px;font-size:16px}
+  /* the icon beside the first line only: -2px keeps its float (24 + 1 px) inside that line's 24.8 px */
+  .vwifi svg.i{float:left;margin:1px 10px -2px 0}
+  .winsoon{padding:12px 14px}
+  .winsoon .pc{display:none}
+}
+/* the narrowest phones, and a 1280 px window at 400% zoom: a little less padding and a slightly smaller label, so
+   "Download for Mac" stays on one line down to 344 px; below that its words wrap inside the button, never out of it */
+@media (max-width:374px){
+  .vcard{padding-left:12px;padding-right:12px}
+  .vget{padding:14px 12px}
+  .vget .big{padding:8px 12px;gap:8px;font-size:16.5px;line-height:1.25;white-space:normal;text-align:center}
+}
+
+/* ---------- movement (js/versions.js) ----------
+   html.rv: movement is welcome and GSAP is on its way, so the parts that come in later wait unseen. GSAP then
+   takes over (opacity and transform only, so every word stays readable by screen readers and reachable by Tab).
+   Without JavaScript or with reduced motion there is no html.rv: everything simply shows. */
+.rv [data-rv]{opacity:0}
+
+@media print{
+  .rv [data-rv],[data-rv]{opacity:1!important;transform:none!important}
+  .vp *,.vp *::before,.vp *::after{color:#000!important;background:none!important;box-shadow:none!important;text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  .new::after,.rel::before,.node::after{display:none}
+  .vcard{outline:1px solid #999}
+  .foot{display:none}
+}

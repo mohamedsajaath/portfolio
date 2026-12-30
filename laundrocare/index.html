@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src data:; manifest-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050a0f">
+<title>LaundroCare: free laundry shop app for your computer</title>
+<meta name="description" content="LaundroCare is a free desktop app for laundry shops. It keeps customers, orders, kilos and money on the shop’s own computer, and it works without internet.">
+<!-- tab icons: logo 2 (see README). The PNG is for browsers without SVG icons. -->
+<link rel="canonical" href="https://sajaath.com/laundrocare/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Sajaath Mohamed">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sajaath Mohamed">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="LaundroCare: free laundry shop app for your computer">
+<meta property="og:description" content="LaundroCare is a free desktop app for laundry shops. It keeps customers, orders, kilos and money on the shop’s own computer, and it works without internet.">
+<meta property="og:url" content="https://sajaath.com/laundrocare/">
+<meta property="og:image" content="https://sajaath.com/laundrocare/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The LaundroCare window: a washing machine with the buttons for orders and prices.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LaundroCare: free laundry shop app for your computer">
+<meta name="twitter:description" content="LaundroCare is a free desktop app for laundry shops. It keeps customers, orders, kilos and money on the shop’s own computer, and it works without internet.">
+<meta name="twitter:image" content="https://sajaath.com/laundrocare/assets/og.jpg">
+<!-- RELEASE: softwareVersion and downloadUrl below change with every new version; the questions repeat the ones on the page -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://sajaath.com/laundrocare/#webpage",
+   "url": "https://sajaath.com/laundrocare/",
+   "name": "LaundroCare: free laundry shop app for your computer",
+   "description": "LaundroCare is a free desktop app for laundry shops. It keeps customers, orders, kilos and money on the shop’s own computer, and it works without internet.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://sajaath.com/#website",
+    "url": "https://sajaath.com/",
+    "name": "Sajaath Mohamed"
+   },
+   "about": {
+    "@id": "https://sajaath.com/laundrocare/#app"
+   },
+   "breadcrumb": {
+    "@id": "https://sajaath.com/laundrocare/#breadcrumb"
+   },
+   "primaryImageOfPage": "https://sajaath.com/laundrocare/assets/og.jpg"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://sajaath.com/laundrocare/#app",
+   "name": "LaundroCare",
+   "description": "LaundroCare is a free desktop app for laundry shops. It keeps customers, orders, kilos and money on the shop’s own computer, and it works without internet.",
+   "url": "https://sajaath.com/laundrocare/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "macOS 12.3 or newer",
+   "softwareVersion": "1.2.1",
+   "downloadUrl": "https://sajaath.com/laundrocare/downloads/LaundroCare_1.2.1_aarch64.dmg",
+   "image": "https://sajaath.com/laundrocare/assets/og.jpg",
+   "screenshot": "https://sajaath.com/laundrocare/assets/og.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@type": "Person",
+    "@id": "https://sajaath.com/#person",
+    "name": "Sajaath Mohamed",
+    "url": "https://sajaath.com/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://sajaath.com/#person",
+    "name": "Sajaath Mohamed",
+    "url": "https://sajaath.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://sajaath.com/laundrocare/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://sajaath.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "LaundroCare",
+     "item": "https://sajaath.com/laundrocare/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://sajaath.com/laundrocare/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does LaundroCare need the internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. LaundroCare works without internet, every day, and nothing goes to the internet. Phones and a second computer you add get the orders over the shop’s own Wi-Fi only. You need internet only to download LaundroCare from this page, and WhatsApp needs it to send a message."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where are my records kept? Do I need an account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your customers, orders and money are kept in one file on the shop’s own computer, not in the cloud. There is no account and no sign-up. Open LaundroCare and start."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which computers does it run on? What about Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Mac with Apple Silicon (M1 or newer) and macOS 12.3 or newer. This version does not run on Macs with an Intel chip. A Windows version, for Windows 10 and 11, is coming soon. If your Mac feels slow, turn off Moving pictures in Settings."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change my prices?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, any time. Press Prices at the top of the screen. For each wash, type the price of the first kg and of each extra kg. LaundroCare shows examples as you type, such as “3 kg is Rs 700”. Each kind of clothes has its own prices too. Orders you already saved keep their price."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to count every piece of clothing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. For washing, the kilos set the price, and counting is up to you: press Count the clothes too. Clothes you give an extra price, such as a saree, are added to the bill. For dry cleaning, you count the pieces, because each has its own price. Counted clothes are printed on the receipt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if a customer pays later, or pays only part?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "When you save the order, choose Pay later, Paid all or Paid some. LaundroCare keeps what is left to pay. If money is still owed when you press Hand over, it asks if they paid. Everyone who still owes money is listed under Still to collect on the Money screen. Press They paid when they pay the rest."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I keep a safe copy, or move to a new computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open Settings and press Make a copy, then Make a copy now, and choose a USB drive or a folder. LaundroCare does not make copies by itself, so make one often, for example at the end of the day. To move to a new computer, install LaundroCare there. Open Settings, press Make a copy, then Bring back an old copy, and choose your copy. You see what is inside before anything is replaced."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I print receipts and a monthly report?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Press Print receipt after you save an order, or in the order’s details. The receipt shows your shop’s name, the order, the price, what is paid and the ready day. For a month, open Settings, then Monthly report: you see earned, orders and kilos for every day. Press Download for Excel or Print."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change or delete an order?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Open the order and press Edit order or Delete order. A message with Undo shows for a few seconds. A deleted order is kept, so nothing is lost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I make a mistake?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most steps can be undone. After It is ready, Hand over, They paid, Edit order or Delete order, a message with Undo shows for a few seconds. Press a customer’s name in the To wash, Ready or Money list to open the order. There you can move it back a step, take back a payment made this month, change the order with Edit order, or delete it. In Find, press a name to change the customer’s name or phone number."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I update to a new version?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "LaundroCare does not update itself. When a new version is on this page, download it and drag it into Applications, as the first time, to replace the old one. Your records are kept apart from the app, so they stay. To be extra safe, make a safe copy first. If macOS shows the warning again, follow steps 2 and 3 of How to install."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my Mac show a warning the first time?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Apple has not checked this version of LaundroCare, so macOS asks you to confirm before it opens. Close the message: press Done, or OK on older macOS. Then open System Settings, then Privacy & Security, and press Open Anyway. Type your login password, and LaundroCare opens."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use it on my phone, or on two computers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, both, over the shop’s own Wi-Fi. Phones: on the main computer, open Settings, then Use on your phone, turn on Allow phones and scan the code with the phone’s camera. The phone page opens in its browser, so there is nothing to install. A second computer: on the main computer, open Settings, then Add another computer, and turn on This is the main computer. On the other computer, open the same place, choose Join with a code and type the 8 digits. Set to Orders only on the main computer, the other one cannot delete orders or take back payments, and it hides earnings, prices and settings. The main computer keeps the records, so keep it on, with LaundroCare open, and make safe copies there. On macOS 15 and newer, the second computer asks once to find devices on the network: press Allow."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon/icon-180.png">
+<!-- the fonts are inside css/fonts.css (data: addresses), so they load from file:// too -->
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<!-- head.js runs at once: it only sets classes on <html>. The rest waits for the page.
+     three.js and the machine (js/vendor/three.min.js, js/machine.js) are fetched by site.js only when the 3D stage can run. -->
+<script src="js/head.js"></script>
+<script defer src="js/vendor/gsap.min.js"></script>
+<script defer src="js/vendor/ScrollTrigger.min.js"></script>
+<script defer src="js/stage.js"></script>
+<script defer src="js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<!-- The slim top bar, like the app's: name on the left, smoked glass keys in the middle, the buttons on the right. -->
+<header class="top" id="top">
+  <a class="brand" href="#hero">
+    <!-- LOGO: logo 2, the LC monogram, in its version for dark backgrounds (see README) -->
+    <img class="logo" src="assets/logo/mark.svg" width="34" height="34" alt="">
+    <span><b>LaundroCare</b><span>For laundry shops</span></span>
+  </a>
+  <nav class="keys" aria-label="On this page">
+    <a class="key" href="#order" data-spy="order">What it does</a>
+    <a class="key" href="#install" data-spy="install">How to install</a>
+    <a class="key" href="#faq" data-spy="faq">Questions</a>
+  </nav>
+  <div class="acts">
+    <a class="pill ghost" href="demo/index.html">Try the demo</a>
+    <a class="pill go" href="#download" data-spy="download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 17v3.5h16V17"/></svg>Download</a>
+  </div>
+</header>
+
+<!-- The section rail on the right edge: one dot per section, a plain link each, its name shown on hover and
+     keyboard focus. js/site.js lights the dot of the section in front (aria-current) and fills the line.
+     Phones and short windows get only a thin progress line instead (.progress, decoration). -->
+<nav class="rail" id="rail" aria-label="Sections of the page">
+  <ol>
+    <li><a href="#hero"><span>Start</span></a></li>
+    <li><a href="#about"><span>What it is</span></a></li>
+    <li><a href="#order"><span>A new order</span></a></li>
+    <li><a href="#screens"><span>Inside the app</span></a></li>
+    <li><a href="#prices"><span>Prices</span></a></li>
+    <li><a href="#money"><span>Money</span></a></li>
+    <li><a href="#safe"><span>Your records</span></a></li>
+    <li><a href="#together"><span>Work together</span></a></li>
+    <li><a href="#download"><span>Download</span></a></li>
+    <li><a href="#install"><span>How to install</span></a></li>
+    <li><a href="#faq"><span>Questions</span></a></li>
+  </ol>
+</nav>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<!-- The 3D stage (js/stage.js): the washing machine in its aura (WebGL), and the glass screen views placed in 3D
+     (CSS3D, real pictures). Only decoration: every word and picture is also in <main>, in reading order.
+     Without the 3D stage, the CSS aura below stands in. -->
+<div class="world" id="world" aria-hidden="true">
+  <div class="aura-css"><i></i><i></i><i></i></div>
+  <canvas class="gl" id="gl"></canvas>
+  <div class="css3d" id="css3d"></div>
+</div>
+
+<main id="main">
+
+  <!-- Each section is one camera shot (js/site.js moves the camera; data-shot names the shot in js/stage.js).
+       Its words sit in a glass panel on the free side of the picture (side-l: the left, side-r: the right).
+       Without the 3D stage the same sections make a plain, complete page. -->
+
+  <!-- 1. HERO: black, then the aura rises and the machine comes forward out of the dark -->
+  <section class="shot hero" id="hero" data-shot="hero" aria-labelledby="hero-h">
+    <div class="pin">
+      <div class="panel side-l bare">
+        <p class="eyebrow">The laundry shop app for your computer</p>
+        <h1 id="hero-h">Every order, every kilo, every rupee. <span class="soft">In one place.</span></h1>
+        <p class="lead">LaundroCare keeps your customers and orders, works out the price by weight, and shows what you earned today. It runs on the shop’s own computer, with no internet needed.</p>
+        <div class="cta">
+          <a class="big go" href="#download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 17v3.5h16V17"/></svg>Download for Mac</a>
+          <a class="big ghost" href="demo/index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m10.2 8.6 5.3 3.4-5.3 3.4z"/></svg>Try the demo</a>
+        </div>
+        <!-- WINDOWS (hero): when the Windows file exists, replace this button with
+             <a class="chip" href="#download">Download for Windows</a>  (see README) -->
+        <p class="also"><button class="chip" type="button" disabled>Windows<span class="soon">Coming soon</span></button></p>
+        <p class="fine">For Macs with Apple Silicon (M1 or newer) and macOS 12.3 or newer.</p>
+        <p class="handheld">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20.5h6M12 16.5v4"/></svg>
+          <span>LaundroCare runs on the shop’s computer. Open this page there to download it.</span>
+        </p>
+      </div>
+      <!-- the scroll cue: the page goes on below. A plain link to the next section; js/site.js fades it once the
+           page moves and brings it back at the top. Touch screens say "Swipe up" (css/site.css). -->
+      <a class="cue" href="#about">
+        <svg class="cue-i cue-mouse" viewBox="0 0 24 36" aria-hidden="true"><rect x="2" y="2" width="20" height="32" rx="10"/><path class="cue-a" d="M12 9.5v9m-3.5-3.5 3.5 3.5 3.5-3.5"/></svg>
+        <svg class="cue-i cue-phone" viewBox="0 0 24 36" aria-hidden="true"><rect x="3" y="2" width="18" height="32" rx="4"/><path d="M10 29.5h4"/><path class="cue-a" d="M12 22.5v-11m-3.5 3.5 3.5-3.5 3.5 3.5"/></svg>
+        <span class="cue-scroll">Scroll down</span><span class="cue-swipe">Swipe up</span>
+      </a>
+    </div>
+    <!-- the film still: shown when the 3D stage does not run (no JavaScript, reduced motion, no WebGL, phones) -->
+    <figure class="still"><img src="assets/film/home.webp" width="1600" height="900" alt="The LaundroCare washing machine in a sunny room, with blue water turning behind its glass door." fetchpriority="high"></figure>
+  </section>
+
+  <!-- 2. WHAT IT IS: the camera orbits to the machine's front-left corner; the words on the right -->
+  <section class="shot" id="about" data-shot="about" aria-labelledby="about-h">
+    <div class="pin">
+      <div class="panel side-r">
+        <p class="eyebrow">What it is</p>
+        <h2 id="about-h">Your whole counter, <span class="acc">in one app.</span></h2>
+        <p class="lead">LaundroCare is made for laundry shops. It runs on the computer at your counter, works without internet and needs no account.</p>
+        <ul class="four">
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.5" cy="8" r="3.5"/><path d="M3 19.5a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.2a6.5 6.5 0 0 1 2.5 5.3"/></svg></span><h3>Customers</h3><p>Find anyone by name or phone number.</p></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg></span><h3>Orders</h3><p>Clothes to wash, and clothes ready to hand over.</p></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5h11l2 12h-15z"/><path d="M9.5 8.5a2.5 2.5 0 0 1 5 0M9.5 14.5h5"/></svg></span><h3>Prices</h3><p>Worked out by weight, or by the piece for dry&nbsp;cleaning.</p></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M6.5 17v-5M12 17V5M17.5 17V9"/></svg></span><h3>Money</h3><p>What you earned, and who still has to pay.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. A NEW ORDER: the camera comes close to the door. For each step, its real picture floats out of the door as a
+       glass panel and comes to the front (the 3D copy is only decoration; the pictures below are the real ones). -->
+  <section class="shot multi" id="order" data-shot="order" data-stops="5" aria-labelledby="order-h">
+    <div class="pin">
+      <div class="panel side-l">
+        <p class="eyebrow">A new order</p>
+        <h2 id="order-h">Take in clothes in <span class="acc">four short steps.</span></h2>
+        <p class="lead">Press the plus on the machine’s door. LaundroCare asks one question at a time, and the price is always in view.</p>
+        <ol class="bar" aria-hidden="true"><li>Customer</li><li>Wash</li><li>Kilos</li><li>Pay</li><li>Save</li></ol>
+        <div class="stops">
+          <ol class="list">
+            <li class="stop">
+              <span class="n" aria-hidden="true">01</span>
+              <div class="txt"><h3>Customer</h3><p>Type a name or phone number to find them, or add a new customer.</p></div>
+              <figure class="pic app"><img src="assets/steps/order-customer.webp" srcset="assets/steps/order-customer.webp 698w, assets/steps/order-customer@2x.webp 1396w" sizes="(max-width: 860px) 80vw, 400px" width="698" height="868" loading="lazy" decoding="async" alt="The Customer step in LaundroCare: “Whose clothes are these?”, with “ni” typed in the search box, the New customer button and two customers found."></figure>
+            </li>
+            <li class="stop">
+              <span class="n" aria-hidden="true">02</span>
+              <div class="txt"><h3>Wash</h3><p>Choose <b>Wash and fold</b>, <b>Wash and iron</b> or <b>Dry clean</b>.</p></div>
+              <figure class="pic app"><img src="assets/steps/order-wash.webp" srcset="assets/steps/order-wash.webp 698w, assets/steps/order-wash@2x.webp 1396w" sizes="(max-width: 860px) 80vw, 400px" width="698" height="868" loading="lazy" decoding="async" alt="The Wash step: “What should we do?”, with three cards, Wash and fold, Wash and iron and Dry clean, each showing its price."></figure>
+            </li>
+            <li class="stop">
+              <span class="n" aria-hidden="true">03</span>
+              <div class="txt"><h3>Kilos</h3><p>Turn the dial or type the kilos. Count the clothes too, only if you want to.</p></div>
+              <figure class="pic app"><img src="assets/steps/order-kilos.webp" srcset="assets/steps/order-kilos.webp 698w, assets/steps/order-kilos@2x.webp 1396w" sizes="(max-width: 860px) 80vw, 400px" width="698" height="868" loading="lazy" decoding="async" alt="The Kilos step: “How many kilos?”, with the dial at 3 kg, the Count the clothes too button, and the price, Rs 700, at the top."></figure>
+            </li>
+            <li class="stop">
+              <span class="n" aria-hidden="true">04</span>
+              <div class="txt"><h3>Pay</h3><p>Pick the ready day and choose <b>Pay later</b>, <b>Paid all</b> or <b>Paid some</b>. Add a note if you like.</p></div>
+              <figure class="pic app"><img src="assets/steps/order-pay.webp" srcset="assets/steps/order-pay.webp 698w, assets/steps/order-pay@2x.webp 1396w" sizes="(max-width: 860px) 80vw, 400px" width="698" height="868" loading="lazy" decoding="async" alt="The Pay step: “Almost done”, with the price worked out, Monday picked as the ready day, Paid all chosen, a box for a note, and the Save order button."></figure>
+            </li>
+          </ol>
+          <div class="stop end">
+            <span class="n" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+            <div class="txt"><h3>Save order</h3><p>Press <b>Save order</b>. Then print a receipt, or press <b>Add next order</b> for the next customer in line.</p></div>
+            <figure class="pic app"><img src="assets/steps/order-saved.webp" srcset="assets/steps/order-saved.webp 698w, assets/steps/order-saved@2x.webp 1396w" sizes="(max-width: 860px) 80vw, 400px" width="698" height="868" loading="lazy" decoding="async" alt="The order is saved: order 1055, wash and fold, 3 kg, Rs 700, ready on Monday, nothing to pay at pickup, with the Add next order, Print receipt and Finish buttons."></figure>
+          </div>
+        </div>
+        <p class="fine">For dry cleaning, step 3 is <b>Clothes</b>: you count each piece. A note, such as “take care of the white shirt”, shows in the lists and on the receipt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. THE FIVE SCREENS: the real screens circle the machine like a carousel, and each comes to the centre in turn
+       (3D copies; the real pictures are below, with their descriptions).
+       Which version: these are the screens of LaundroCare 1.1, the finished app (commit 2c30271, phase 7 included),
+       with sample customers, at 1440 × 900 and 2880 × 1800. On 20 December all five were compared with 1.1 at the
+       same size. In 1.1 the navigation always shows the phone pill ("No phone"), so Home, To wash, Ready and Money
+       were taken again that day (the machine's clock and the To wash day names follow the time and the day). New
+       order has no navigation; its pixels are the same in 1.1, so its picture stays. How they are made: README,
+       "The app's screens". -->
+  <section class="shot multi" id="screens" data-shot="screens" data-stops="5" aria-labelledby="screens-h">
+    <div class="pin">
+      <div class="panel side-l">
+        <p class="eyebrow">Inside the app</p>
+        <h2 id="screens-h">The main screens. <span class="acc">Big, plain words.</span></h2>
+        <p class="lead">Few buttons and large text, so everyone at the counter can use it.</p>
+        <ol class="bar" aria-hidden="true"><li>Home</li><li>New order</li><li>To wash</li><li>Ready</li><li>Money</li></ol>
+        <div class="stops">
+          <ol class="list">
+            <li class="stop">
+              <div class="txt"><p class="kick">Home</p><h3>Your shop at a glance</h3><p>Press the plus on the machine to start a new order. Along the top: <b>Find</b>, <b>To wash</b>, <b>Ready</b>, <b>Prices</b> and what you earned today.</p></div>
+              <figure class="pic win"><img src="assets/screens/home-1440.webp" srcset="assets/screens/home-1440.webp 1440w, assets/screens/home-2880.webp 2880w" sizes="(min-width: 900px) 56vw, 92vw" width="1440" height="900" loading="lazy" decoding="async" alt="The LaundroCare home screen: a washing machine with a glass plus button on its door. Along the top are Find, To wash 5, Ready 4 with 2 late, Prices, a “No phone” sign, and Earned today Rs 8,650."></figure>
+            </li>
+            <li class="stop">
+              <div class="txt"><p class="kick">New order</p><h3>The price is always in view</h3><p>Turn the dial half a kilo at a time, or type the kilos. The price changes as you go, on the machine and in the corner.</p></div>
+              <figure class="pic win"><img src="assets/screens/order-kilos-1440.webp" srcset="assets/screens/order-kilos-1440.webp 1440w, assets/screens/order-kilos-2880.webp 2880w" sizes="(min-width: 900px) 56vw, 92vw" width="1440" height="900" loading="lazy" decoding="async" alt="A new order at the Kilos step: the dial stands at 3 kg, and the price, Rs 700, shows on the machine and in the corner."></figure>
+            </li>
+            <li class="stop">
+              <div class="txt"><p class="kick">To wash</p><h3>Clothes to wash</h3><p>Every order that is waiting or washing, with the day it is needed. Press <b>Start washing</b>, then <b>It is ready</b> when the wash is done.</p></div>
+              <figure class="pic win"><img src="assets/screens/wash-1440.webp" srcset="assets/screens/wash-1440.webp 1440w, assets/screens/wash-2880.webp 2880w" sizes="(min-width: 900px) 56vw, 92vw" width="1440" height="900" loading="lazy" decoding="async" alt="The Clothes to wash list: five orders marked Washing now or Waiting, each with the day it is needed and a button, It is ready or Start washing. One has a note: Iron the sarees on low heat."></figure>
+            </li>
+            <li class="stop">
+              <div class="txt"><p class="kick">Ready</p><h3>Ready to hand over</h3><p>Press <b>Hand over</b> when the customer comes. If money is still owed, LaundroCare asks if they paid. Clothes not collected by their ready day are marked <b>Late</b>, with the phone number beside them.</p></div>
+              <figure class="pic win"><img src="assets/screens/ready-1440.webp" srcset="assets/screens/ready-1440.webp 1440w, assets/screens/ready-2880.webp 2880w" sizes="(min-width: 900px) 56vw, 92vw" width="1440" height="900" loading="lazy" decoding="async" alt="The Ready to hand over list: four orders, two marked Late. Each shows the phone number, Paid or the amount to pay, and a Hand over button."></figure>
+            </li>
+            <li class="stop">
+              <div class="txt"><p class="kick">Money</p><h3>See what you earned</h3><p>Press <b>Earned today</b> at the top of the home screen. See today, the last 7 days and this month, and everyone who still has to pay. Press <b>They paid</b> when they do.</p></div>
+              <figure class="pic win"><img src="assets/screens/earned-1440.webp" srcset="assets/screens/earned-1440.webp 1440w, assets/screens/earned-2880.webp 2880w" sizes="(min-width: 900px) 56vw, 92vw" width="1440" height="900" loading="lazy" decoding="async" alt="The Money screen: Earned today Rs 8,650, Last 7 days Rs 41,200 and This month Rs 96,400. Below, Still to collect Rs 4,100, with five customers and a They paid button for each."></figure>
+            </li>
+          </ol>
+        </div>
+        <div class="after">
+          <a class="big ghost" href="demo/index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m10.2 8.6 5.3 3.4-5.3 3.4z"/></svg>Try the demo</a>
+          <p>Try the screens yourself, with sample customers. Nothing is saved.</p>
+        </div>
+        <p class="fine sample">The pictures show LaundroCare 1.1 with sample customers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PRICES: a close-up of the machine's amber display, which counts the example up, 1 kg Rs 300 to 3 kg Rs 700.
+       The sentence says the same in words, so the display and the meter are only pictures. -->
+  <section class="shot" id="prices" data-shot="prices" aria-labelledby="prices-h">
+    <div class="pin">
+      <div class="panel side-l">
+        <p class="eyebrow">Prices</p>
+        <h2 id="prices-h">Your prices. <span class="acc">LaundroCare does the sums.</span></h2>
+        <p class="lead">Set one price for the first kilo and one for each extra kilo. Every bill is worked out for you, with no calculator.</p>
+        <div class="meter" aria-hidden="true">
+          <span class="lcd num"><b data-kg>3</b><small>kg</small></span>
+          <svg class="i" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg>
+          <span class="lcd num"><small>Rs</small><b data-rs>700</b></span>
+        </div>
+        <p class="eg">The first kg is Rs&nbsp;300 and each extra kg is Rs&nbsp;200, so 3&nbsp;kg is Rs&nbsp;700.</p>
+        <ul class="ticks">
+          <li><b>Wash and fold</b> and <b>Wash and iron</b> each have their own price by weight. <b>Dry clean</b> is priced by the piece.</li>
+          <li>Part of a kilo counts as a full kilo, so 2.3&nbsp;kg is priced like 3&nbsp;kg.</li>
+          <li>Some clothes, such as a saree or a blanket, can cost extra when washed. Add your own clothes with <b>Add clothes to the list</b>.</li>
+          <li>Change a price any time in <b>Prices</b>. Orders you already saved keep their price.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. MONEY: the camera pulls back to the right corner; the money tiles on the left -->
+  <section class="shot" id="money" data-shot="money" aria-labelledby="money-h">
+    <div class="pin">
+      <div class="panel side-l wide">
+        <p class="eyebrow">Money</p>
+        <h2 id="money-h">Know what you earned, <span class="acc">and who still has to pay.</span></h2>
+        <p class="lead">What you earned today is on the home screen. It counts the money you received, on the day you received it.</p>
+        <ul class="tiles">
+          <li class="w2"><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span><div><h3>Pay now or later</h3><p>Choose <b>Pay later</b>, <b>Paid all</b> or <b>Paid some</b>. LaundroCare keeps what is left to pay.</p></div></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 7.5h13l1 13h-15z"/><path d="M9 7.5V6a3 3 0 0 1 6 0v1.5"/><path d="m9.3 14 2 2 3.6-3.6"/></svg></span><div><h3>Nothing forgotten</h3><p>If money is still owed, <b>Hand over</b> asks if they paid.</p></div></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg></span><div><h3>Still to collect</h3><p>Everyone who owes money, in one list. Press <b>They paid</b> when they pay.</p></div></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M6.5 17v-5M12 17V5M17.5 17V9"/></svg></span><div><h3>Monthly report</h3><p>Earned, orders and kilos for every day of a month. Download it for Excel, or print it.</p></div></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3.5h10V8M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M7 14h10v6.5H7z"/></svg></span><div><h3>Print a receipt</h3><p>When you save an order, or later from its details. Your shop’s name is on top.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. RECORDS KEPT SAFE: the machine turns slowly and the aura cools -->
+  <section class="shot" id="safe" data-shot="safe" aria-labelledby="safe-h">
+    <div class="pin">
+      <div class="panel side-r wide">
+        <p class="eyebrow">Your records</p>
+        <h2 id="safe-h">Your records <span class="acc">stay with you.</span></h2>
+        <p class="lead">LaundroCare works without internet. Your customers, orders and money are kept in one file on the shop’s own computer.</p>
+        <ul class="vault">
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.8 9a15 15 0 0 1 20.4 0M5 12.6a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01M3 3l18 18"/></svg><h3>Works without internet</h3><p>A bad connection never stops your counter.</p></li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20.5h6M12 16.5v4"/></svg><h3>Kept on your computer</h3><p>Nothing is sent to the internet, and there is no cloud.</p></li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8.5 10.5v-3a3.5 3.5 0 0 1 7 0v3"/></svg><h3>No account</h3><p>No sign-up and nothing to log in to. Open it and start.</p></li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5v-3a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></svg><h3>Keep a safe copy</h3><p>Copy everything to a USB drive or a folder. If the computer breaks, bring the copy back on a new one.</p></li>
+        </ul>
+        <p class="fine">In Settings, press <b>Make a copy</b>. Make one often, for example at the end of the day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. WORK TOGETHER (new in 1.1): phones and a second computer on the shop's own Wi-Fi. The camera swings to the
+       machine's right front and comes in low; the real phone page rises beside the machine as a glass phone (the 3D
+       copy is only decoration; the real picture is below, with its description). The words on the left. -->
+  <section class="shot" id="together" data-shot="together" aria-labelledby="together-h">
+    <div class="pin">
+      <div class="panel side-l wide">
+        <p class="eyebrow">Phones and a second computer</p>
+        <h2 id="together-h">Work together <span class="acc">on the shop’s own <span class="nw">Wi-Fi.</span></span></h2>
+        <p class="lead">Add your workers’ phones and a second computer at the counter. They connect to the shop’s main computer over your own <span class="nw">Wi-Fi</span>, not the internet, so everything stays in your shop.</p>
+        <!-- the phone page of 1.1 (To wash), 390 × 844 at 3x from the app's test server with sample customers; no QR code (see README) -->
+        <figure class="pic phone"><span class="phone-f"><img src="assets/phone/to-wash.webp" srcset="assets/phone/to-wash.webp 390w, assets/phone/to-wash@2x.webp 780w" sizes="(max-width: 860px) 64vw, 280px" width="390" height="844" loading="lazy" decoding="async" alt="LaundroCare on a phone: the To wash list of a sample shop, connected to the shop’s computer. Each order shows the customer, the wash and the kilos, Washing now, the day it is needed and an It is ready button. At the bottom are the tabs To wash, 5, and Ready, 4. This tab shows no money."></span></figure>
+        <ul class="net">
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg></span><div><h3>Phones: scan to join.</h3> <p>Turn on <b>Allow phones</b> in Settings and scan the code. Nothing to install.</p></div></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20.5h6M12 16.5v4"/></svg></span><div><h3>A second computer.</h3> <p>Join with an 8-digit code. Choose <b>Everything</b> or <b>Orders&nbsp;only</b>.</p></div></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10.5A8 8 0 0 0 5.6 7.2M4.5 13.5a8 8 0 0 0 13.9 3.3"/><path d="M5 3.5v4h4M19 20.5v-4h-4"/></svg></span><div><h3>Same orders everywhere.</h3> <p>Both computers can add orders. A change shows on the other screens within seconds.</p></div></li>
+          <li><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="5"/><circle cx="7.5" cy="12" r="2.5"/></svg></span><div><h3>Off until you turn it on.</h3> <p><b>Allow phones</b> and <b>This is the main computer</b> start off. Turn them off, and no phone or other computer can connect.</p></div></li>
+        </ul>
+        <p class="fine">Up to 10 phones and tablets at once. They see <b>To wash</b> and <b>Ready</b>, but not what you earned. The main computer keeps the records, so keep it on, with LaundroCare open.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. DOWNLOAD: the machine comes back to the centre, close and glowing -->
+  <section class="shot dl" id="download" data-shot="download" aria-labelledby="dl-h">
+    <div class="pin">
+      <div class="panel trio">
+        <header class="dl-head">
+          <p class="eyebrow">Download</p>
+          <h2 id="dl-h">Get LaundroCare <span class="acc">for the shop’s&nbsp;computer.</span></h2>
+          <p class="lead">Download it on the computer at your counter. After the download, follow the four steps below.</p>
+        </header>
+        <!-- What is new in this version, with a link to the versions page. On the stage it sits at the top right
+             (above Windows and the demo); on the plain page under the words above. -->
+        <p class="new11"><a href="versions.html#v1-2"><span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.9 9 19.5 10.5 13.9 12.1 12 17.5 10.1 12.1 4.5 10.5 10.1 9z"/><path d="M18.5 16.5v4M16.5 18.5h4"/></svg>New in 1.2</span> <span>Your currency · Extra charge · A receipt page with your logo</span></a></p>
+        <p class="handheld">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20.5h6M12 16.5v4"/></svg>
+          <span>You are on a phone or tablet. LaundroCare runs on the shop’s computer, so open this page there to download it.</span>
+        </p>
+        <article class="card mac" aria-labelledby="mac-h">
+          <p class="mine"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>This computer</p>
+          <div class="who">
+            <img class="logo" src="assets/icon/icon-256.webp" width="72" height="72" alt="" loading="lazy" decoding="async">
+            <div><h3 id="mac-h">Mac</h3><p>Apple Silicon (M1 or newer)<br>macOS 12.3 or newer</p></div>
+          </div>
+          <!-- ===== RELEASE: the Mac download. Change only these lines when the version changes (see README). ===== -->
+          <a class="big go" href="downloads/LaundroCare_1.2.1_aarch64.dmg" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 17v3.5h16V17"/></svg>Download for Mac</a>
+          <dl class="facts">
+            <div><dt>Version</dt><dd>1.2.1</dd></div>
+            <div><dt>Size</dt><dd>11.3 MB</dd></div>
+            <div class="file"><dt>File</dt><dd>LaundroCare_1.2.1_aarch64.dmg</dd></div>
+            <div class="sha"><dt>SHA-256</dt><dd><code>2e5ecd081b94e1be83ba990093f3e25fd62d83dd4137c8606d7943f475e85dac</code></dd></div>
+          </dl>
+          <!-- ===== /RELEASE ===== -->
+          <p class="check">The SHA-256 is for checking the file. You can ignore it.</p>
+          <a class="more" href="versions.html">What’s new, and earlier versions<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></a>
+          <p class="intel">This Mac seems to have an Intel chip. This version needs a Mac with Apple Silicon (M1 or newer).</p>
+        </article>
+        <div class="side-cards">
+          <article class="card win" aria-labelledby="win-h">
+            <p class="mine"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>This computer</p>
+            <div class="who">
+              <span class="pc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20.5h6M12 16.5v4"/></svg></span>
+              <div><h3 id="win-h">Windows</h3><p>Windows 10 and 11</p></div>
+            </div>
+            <!-- WINDOWS (card): when downloads/LaundroCare-setup.exe exists, replace this button with
+                 <a class="big go" href="downloads/LaundroCare-setup.exe" download>Download for Windows</a>  (see README) -->
+            <button class="big ghost" type="button" disabled>Coming soon</button>
+            <p class="later">The Windows version is on its way. Until then, LaundroCare is for Mac.</p>
+          </article>
+          <article class="card demo" aria-labelledby="demo-h">
+            <div class="who">
+              <span class="pc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m10.2 8.6 5.3 3.4-5.3 3.4z"/></svg></span>
+              <div><h3 id="demo-h">Try it first</h3><p>In your browser, with sample customers. Nothing is saved.</p></div>
+            </div>
+            <a class="big ghost" href="demo/index.html">Try the demo</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTALL ON A MAC: for an app signed ad-hoc, not notarized. If the app is notarized later,
+       replace this whole section (steps 2 and 3 are then not needed), and the question “Why does my Mac show a warning the first time?” too. See README. =====
+       Calm: the machine drifts back into the dark and the words lead. -->
+  <section class="flow install" id="install" data-shot="install" aria-labelledby="install-h">
+    <div class="wrap">
+      <header class="head">
+        <p class="eyebrow">How to install</p>
+        <h2 id="install-h">Installing <span class="acc">on a Mac</span></h2>
+        <p class="lead">Four short steps. After that, LaundroCare opens like any other app.</p>
+      </header>
+      <!-- Steps 1 and 4 are real pictures: the window of the downloaded file, and LaundroCare's first start.
+           Steps 2 and 3 are simple icon cards, not copies of macOS windows ("Open Anyway" has that name on every macOS). -->
+      <ol class="walk">
+        <li class="wstep">
+          <span class="wnum" aria-hidden="true"><i></i><b>01</b></span>
+          <div class="wtxt"><h3>Drag it into Applications</h3><p>Open the downloaded file. In the window that opens, drag LaundroCare onto&nbsp;Applications.</p></div>
+          <figure class="wpic">
+            <div class="win"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>LaundroCare</span></div>
+              <div class="dmg-in" role="img" aria-label="The window that opens: “Install LaundroCare, drag LaundroCare onto Applications”, with the LaundroCare icon (white letters LC on a rounded blue square) on the left, an arrow, and the Applications folder on the right.">
+                <img class="bg" src="assets/install/dmg-window.webp" srcset="assets/install/dmg-window.webp 660w, assets/install/dmg-window@2x.webp 1320w" sizes="(max-width: 860px) 80vw, 520px" width="660" height="400" loading="lazy" decoding="async" alt="">
+                <img class="app" src="assets/icon/icon-256.webp" width="256" height="256" alt="" loading="lazy" decoding="async">
+                <span class="apps"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h14l5 5h29a4 4 0 0 1 4 4v29a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path class="lid" d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/></svg></span>
+                <span class="cap app-cap">LaundroCare</span><span class="cap apps-cap">Applications</span>
+              </div>
+            </div>
+          </figure>
+        </li>
+        <li class="wstep">
+          <span class="wnum" aria-hidden="true"><i></i><b>02</b></span>
+          <div class="wtxt"><h3>Open it, then close the message</h3><p>Open LaundroCare from Applications. macOS says it cannot check the app, so close the message: press <b>Done</b>, or <b>OK</b> on older macOS.</p></div>
+          <figure class="wpic">
+            <div class="icard" role="img" aria-label="The LaundroCare icon with a warning sign: macOS cannot check the app. Close the message with Done, or OK.">
+              <span class="ic-app"><img src="assets/icon/icon-256.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><span class="ic-badge"><svg class="i" viewBox="0 0 24 24"><path d="M12 4.5 21 19.5H3z"/><path d="M12 10v4M12 16.8h.01"/></svg></span></span>
+              <span class="ic-say">macOS cannot check the app</span>
+              <span class="ic-keys"><span class="ic-key">Done</span><span>or</span><span class="ic-key">OK</span></span>
+            </div>
+          </figure>
+        </li>
+        <li class="wstep">
+          <span class="wnum" aria-hidden="true"><i></i><b>03</b></span>
+          <div class="wtxt"><h3>Press Open Anyway</h3><p>Open System Settings, then Privacy &amp; Security, and press <b>Open Anyway</b>. It is shown for about an hour after the first try. Then type your Mac’s login password.</p></div>
+          <figure class="wpic">
+            <div class="icard" role="img" aria-label="System Settings, then Privacy and Security, then the Open Anyway button, then your login password.">
+              <span class="ic-path"><span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="m12 3.5 1.6 2.3 2.7-.6.9 2.6 2.6.9-.6 2.7 2.3 1.6-2.3 1.6.6 2.7-2.6.9-.9 2.6-2.7-.6-1.6 2.3-1.6-2.3-2.7.6-.9-2.6-2.6-.9.6-2.7L3.5 12l2.3-1.6-.6-2.7 2.6-.9.9-2.6 2.7.6z"/></svg>System Settings</span><svg class="i" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></svg><span><svg class="i" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/></svg>Privacy &amp; Security</span></span>
+              <span class="ic-btn">Open Anyway<svg class="ic-ptr" viewBox="0 0 24 24"><path d="M5.5 3 19 9.8l-6 1.8-2.6 6.1z"/></svg></span>
+              <span class="ic-pass"><svg class="i" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m10.9 12.1 8.6-8.6M16.2 6.8l2.6 2.6M13.8 9.2l2 2"/></svg><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+          </figure>
+        </li>
+        <li class="wstep">
+          <span class="wnum" aria-hidden="true"><i></i><b>04</b></span>
+          <div class="wtxt"><h3>Name your shop</h3><p>LaundroCare opens and asks for your shop’s name, which goes on your receipts. From now on, it opens like any other app.</p></div>
+          <figure class="wpic room"><img src="assets/steps/first-start.webp" srcset="assets/steps/first-start.webp 800w, assets/steps/first-start@2x.webp 1600w" sizes="(max-width: 860px) 80vw, 520px" width="800" height="600" loading="lazy" decoding="async" alt="LaundroCare’s first start: “What is your shop called?”, with boxes for the shop name and the shop phone, a Start button, and Later."></figure>
+        </li>
+      </ol>
+      <p class="fine">On macOS 12, these are called System Preferences and Security &amp; Privacy.</p>
+    </div>
+  </section>
+  <!-- ===== /INSTALL ON A MAC ===== -->
+
+  <!-- 10. QUESTIONS: <details> and <summary>, so every answer opens without JavaScript and from the keyboard.
+       With movement allowed, site.js only smooths the opening. -->
+  <section class="flow faq-sect" id="faq" data-shot="faq" aria-labelledby="faq-h">
+    <div class="wrap faq-grid">
+      <header class="head">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-h">Questions <span class="acc">shop owners ask</span></h2>
+        <p class="lead">Short answers about LaundroCare.</p>
+      </header>
+      <div class="faq">
+        <details>
+          <summary><span class="q">Does LaundroCare need the internet?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>No. LaundroCare works without internet, every day, and nothing goes to the internet. Phones and a second computer you add get the orders over the shop’s own <span class="nw">Wi-Fi</span> only. You need internet only to download LaundroCare from this page, and WhatsApp needs it to send a message.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">Where are my records kept? Do I need an account?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>Your customers, orders and money are kept in one file on the shop’s own computer, not in the cloud. There is no account and no sign-up. Open LaundroCare and start.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">Which computers does it run on? What about Windows?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>A Mac with Apple Silicon (M1 or newer) and macOS 12.3 or newer. This version does not run on Macs with an Intel chip. A Windows version, for Windows 10 and 11, is coming soon. If your Mac feels slow, turn off <b>Moving pictures</b> in Settings.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">Can I change my prices?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>Yes, any time. Press <b>Prices</b> at the top of the screen. For each wash, type the price of the first kg and of each extra kg. LaundroCare shows examples as you type, such as “3&nbsp;kg is Rs&nbsp;700”. Each kind of clothes has its own prices too. Orders you already saved keep their price.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">Do I have to count every piece of clothing?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>No. For washing, the kilos set the price, and counting is up to you: press <b>Count the clothes too</b>. Clothes you give an extra price, such as a saree, are added to the bill. For dry cleaning, you count the pieces, because each has its own price. Counted clothes are printed on the receipt.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">What if a customer pays later, or pays only part?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>When you save the order, choose <b>Pay later</b>, <b>Paid all</b> or <b>Paid some</b>. LaundroCare keeps what is left to pay. If money is still owed when you press <b>Hand over</b>, it asks if they paid. Everyone who still owes money is listed under <b>Still to collect</b> on the Money screen. Press <b>They paid</b> when they pay the rest.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">How do I keep a safe copy, or move to a new computer?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>Open Settings and press <b>Make a copy</b>, then <b>Make a copy now</b>, and choose a USB drive or a folder. LaundroCare does not make copies by itself, so make one often, for example at the end of the day. To move to a new computer, install LaundroCare there. Open Settings, press <b>Make a copy</b>, then <b>Bring back an old copy</b>, and choose your copy. You see what is inside before anything is replaced.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">Can I print receipts and a monthly report?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>Yes. Press <b>Print receipt</b> after you save an order, or in the order’s details. The receipt shows your shop’s name, the order, the price, what is paid and the ready day. For a month, open Settings, then <b>Monthly report</b>: you see earned, orders and kilos for every day. Press <b>Download for Excel</b> or <b>Print</b>.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">Can I change or delete an order?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>Yes. Open the order and press <b>Edit order</b> or <b>Delete order</b>. A message with <b>Undo</b> shows for a few seconds. A deleted order is kept, so nothing is lost.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">What if I make a mistake?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>Most steps can be undone. After <b>It is ready</b>, <b>Hand over</b>, <b>They paid</b>, <b>Edit order</b> or <b>Delete order</b>, a message with <b>Undo</b> shows for a few seconds. Press a customer’s name in the To wash, Ready or Money list to open the order. There you can move it back a step, take back a payment made this month, change the order with <b>Edit order</b>, or delete it. In <b>Find</b>, press a name to change the customer’s name or phone number.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">How do I update to a new version?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>LaundroCare does not update itself. When a new version is on this page, download it and drag it into Applications, as the first time, to replace the old one. Your records are kept apart from the app, so they stay. To be extra safe, make a safe copy first. If macOS shows the warning again, follow steps 2 and 3 of How to install.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">Why does my Mac show a warning the first time?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>Apple has not checked this version of LaundroCare, so macOS asks you to confirm before it opens. Close the message: press <b>Done</b>, or <b>OK</b> on older macOS. Then open System Settings, then Privacy &amp; Security, and press <b>Open Anyway</b>. Type your login password, and LaundroCare opens.</p></div></div>
+        </details>
+        <details>
+          <summary><span class="q">Can I use it on my phone, or on two computers?</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><div class="a-in"><p>Yes, both, over the shop’s own <span class="nw">Wi-Fi</span>. <b>Phones:</b> on the main computer, open Settings, then <b>Use on your phone</b>, turn on <b>Allow phones</b> and scan the code with the phone’s camera. The phone page opens in its browser, so there is nothing to install. <b>A second computer:</b> on the main computer, open Settings, then <b>Add another computer</b>, and turn on <b>This is the main computer</b>. On the other computer, open the same place, choose <b>Join with a code</b> and type the 8&nbsp;digits. Set to <b>Orders&nbsp;only</b> on the main computer, the other one cannot delete orders or take back payments, and it hides earnings, prices and settings. The main computer keeps the records, so keep it on, with LaundroCare open, and make safe copies there. On macOS 15 and newer, the second computer asks once to find devices on the network: press <b>Allow</b>.</p></div></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" id="foot" data-shot="foot">
+  <div class="wrap">
+  <!-- sajaath.com: the Trustpilot review request -->
+  <div class="tp-ask">
+    <p><b>LaundroCare is free.</b> If it helps you, a review on Trustpilot is the one thing I ask for. It takes a minute.</p>
+    <a class="tp-btn" href="https://www.trustpilot.com/evaluate/sajaath.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.6l2.5 7.6h8L16 13.9l2.5 7.6L12 16.8l-6.5 4.7L8 13.9 1.5 9.2h8z"/></svg><span>Rate it on Trustpilot</span></a>
+  </div>
+    <p class="by"><img src="assets/sajaath-logo-white.svg" width="105" height="34" alt="Sajaath" loading="lazy" decoding="async"><span>© 2026 Sajaath</span></p>
+    <p class="lic"><a href="https://sajaath.com/">sajaath.com</a> · <a href="versions.html">All versions</a> · Font: Sora, under the <span class="nw"><a href="LICENSES/sora-OFL.txt">SIL Open Font License 1.1</a>.</span> Movement by <a href="LICENSES/gsap-NOTICE.txt">GSAP</a> and <span class="nw"><a href="LICENSES/three.js-LICENSE.txt">three.js</a>.</span></p>
+  </div>
+</footer>
+</body>
+</html>

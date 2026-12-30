@@ -1,0 +1,18 @@
+/* what the real app adds to the approved design */
+.wm{font:800 2.5em/1.05 var(--d);letter-spacing:-.035em;max-width:9em;overflow-wrap:anywhere}
+.lbox .wm{font:800 24px/1.1 "Bricolage Grotesque";text-align:center;color:#0d0d0c}
+#duemore:empty{display:none}#duemore{font-size:16px;opacity:.85}
+.told{display:flex;gap:10px;align-items:flex-start;margin-top:10px;font-size:16px;line-height:1.35;color:#33352e}.told:empty{display:none}.told span{flex:1}.told .b{height:36px;padding:0 12px;font-size:15px;width:auto;flex:none}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}.duo .b{width:100%;font-size:16px;padding:0 8px}.rmv{color:#9c1f13}
+form.thinking{pointer-events:none}form.thinking .b,form.thinking.ask button{position:relative;color:transparent!important}
+form.thinking .b::after,form.thinking.ask button::after{content:'';position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;border-radius:50%;border:3px solid #7a7d70;border-top-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){form.thinking .b::after,form.thinking.ask button::after{animation:spin 2s linear infinite!important}}
+.tw{display:flex;flex-direction:column;gap:6px}.tw>.b{align-self:center}
+.keyok{display:flex;align-items:center;gap:14px;margin-bottom:12px}.keyok b{color:#1f6b3c}
+.sure p{margin:0 0 20px;font-size:18px;line-height:1.45}.sure .duo .b{font-size:17px}
+.hello{max-width:760px}.hello .lead{font-size:19px;margin-bottom:22px;color:#44463e}
+body.empty #pick,body.empty .tag{display:none}
+.fatal{position:fixed;inset:0;display:grid;place-content:center;gap:12px;text-align:center;background:#1b211a;padding:40px;z-index:99;user-select:text}
+@media print{.in tr{break-inside:avoid}.in .tot,.in .pay{break-inside:avoid}.paper{overflow:visible}}
+#printout.measure{display:block;position:fixed;left:0;top:0;width:210mm;visibility:hidden}

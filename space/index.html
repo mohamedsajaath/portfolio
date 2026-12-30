@@ -10,12 +10,14 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    // no tracking on a local preview, so test visits stay out of the data
+    var NO_TRACK = /^(localhost|127\.0\.0\.1|)$/.test(location.hostname);
+    if (!NO_TRACK) (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-M9G8R5TB');
   </script>
   <!-- End Google Tag Manager -->
-  <meta name="description" content="A 3D flight through the work of Sajaath Mohamed, Shopify developer from Colombo: the person, the path and 18 stores, made of stardust. Scroll to fly.">
+  <meta name="description" content="A 3D flight through the work of Sajaath Mohamed, Shopify &amp; e-commerce engineer from Colombo: the person, the path and 18 stores, made of stardust. Scroll to fly.">
   <link rel="canonical" href="https://sajaath.com/space/">
   <link rel="icon" type="image/svg+xml" href="../assets/images/logos/sajaath-mark.svg">
   <meta name="theme-color" content="#0a0a0c">
@@ -76,7 +78,7 @@
     <section id="arrive" style="--len:170">
       <div class="copy center" data-show="-1 .5">
         <h1>Step into<br>my <em>space</em></h1>
-        <p class="lede">Sajaath Mohamed, Shopify developer. Scroll to fly.</p>
+        <p class="lede">Sajaath Mohamed, Shopify &amp; e-commerce engineer. Scroll to fly.</p>
       </div>
     </section>
 
@@ -147,7 +149,7 @@
           <footer>Adam B, Livdor</footer>
         </blockquote>
         <dl>
-          <div><dt>Shopify stores</dt><dd>30+</dd></div>
+          <div><dt>Shopify stores</dt><dd>35+</dd></div>
           <div><dt>clients helped</dt><dd>20+</dd></div>
           <div><dt>years of Liquid</dt><dd>3</dd></div>
         </dl>

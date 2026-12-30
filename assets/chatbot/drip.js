@@ -721,11 +721,20 @@
   else setTimeout(() => {
     root.classList.add('ready');
     mascot.fall(innerHeight * .8);
-    setTimeout(() => {
+    // The bubble waits until the visitor has scrolled past the hero, so it never covers the hero buttons.
+    // Pages without a #hero show it after the mascot lands, as before.
+    const showBubble = () => {
       if (open) return;
       mascot.hello(2600); mascot.mood('happy'); bubble.hidden = false; requestAnimationFrame(() => bubble.classList.add('show'));
       setTimeout(() => { if (!busy) mascot.mood('idle'); }, 2800);
       setTimeout(() => { if (!open && !bubble.hidden) hideBubble(); }, 11000);
+    };
+    const heroEl = document.getElementById('hero');
+    const pastHero = () => heroEl.getBoundingClientRect().bottom < innerHeight * .5;
+    setTimeout(() => {
+      if (!heroEl || pastHero()) return showBubble();
+      const onScroll = () => { if (pastHero()) { removeEventListener('scroll', onScroll); showBubble(); } };
+      addEventListener('scroll', onScroll, { passive: true });
     }, 1500);
   }, 1800);
 

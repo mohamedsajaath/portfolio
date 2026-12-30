@@ -1,0 +1,80 @@
+/* Invoicer home page: the shared look. Plain page first, then the 3D stage (html.st). Sections add their own file. */
+:root{--ink:#0d0d0c;--bone:#f3f0e8;--paper:#fdfcf8;--lime:#c1ff72;--leaf:#2f5a12;--room:#1b211a;--soft:#dbe2d4;--mute:#5b5d54;
+  --glass:rgba(19,26,18,.78);--card:rgba(255,255,255,.07);--rim:rgba(255,255,255,.14);
+  --body:"Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--show:"Bricolage Grotesque","Albert Sans",sans-serif;
+  --ease:cubic-bezier(.22,.8,.24,1);--gut:clamp(20px,4vw,64px);--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--room);color:#fff;scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font:500 18px/1.5 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg,video,canvas{display:block;max-width:100%}img{height:auto}
+a{color:inherit}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--show);font-weight:750;letter-spacing:-.03em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(46px,6.2vw,92px);letter-spacing:-.045em;line-height:.96}
+h2{font-size:clamp(34px,3.7vw,56px)}
+h3{font-size:22px;letter-spacing:-.02em;line-height:1.2}
+p{text-wrap:pretty}.lead{font-size:20px;line-height:1.5;color:var(--soft);max-width:34em}.fine{font-size:16px;color:#c3ccba;line-height:1.45}
+.skip{position:fixed;left:16px;top:-80px;z-index:50;background:var(--lime);color:var(--ink);padding:12px 18px;border-radius:9px;font-weight:650}.skip:focus{top:12px}
+.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* buttons */
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:10px;font-size:18px;font-weight:680;text-decoration:none;white-space:nowrap;background:rgba(255,255,255,.12);box-shadow:0 0 0 1px var(--rim) inset;transition:background-color .2s,transform .2s var(--ease)}
+.b:hover{background:rgba(255,255,255,.2)}.b:active{transform:translateY(1px)}
+.b.go{background:var(--lime);color:var(--ink);box-shadow:none}.b.go:hover{background:#d3ff99}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* top bar and rail */
+.top{position:fixed;inset:0 0 auto;z-index:20;height:76px;padding:0 var(--gut);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;transition:background-color .3s}
+.scrolled .top{background:rgba(19,26,18,.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;justify-self:start}.brand img{width:36px;height:36px}.brand b{display:block;font-size:20px;letter-spacing:-.015em;line-height:1.15}.brand span span{font-size:15px;color:var(--soft);line-height:1.2;display:block}
+.keys{display:flex;gap:2px;padding:4px;border-radius:12px;background:var(--glass);box-shadow:0 0 0 1px var(--rim) inset}
+.keys a{min-height:44px;padding:0 17px;display:flex;align-items:center;border-radius:8px;text-decoration:none;font-size:16px;font-weight:620}.keys a:hover{background:rgba(255,255,255,.1)}.keys a.on{background:var(--paper);color:var(--ink)}
+.acts{display:flex;gap:8px;justify-self:end}.acts .b{min-height:46px;font-size:16px;padding:0 17px}
+.rail{position:fixed;right:10px;top:50%;transform:translateY(-50%);z-index:15}
+.rail ol{position:relative}.rail ol::before,.rail ol::after{content:'';position:absolute;left:50%;top:14px;bottom:14px;width:2px;margin-left:-1px;background:rgba(255,255,255,.28)}.rail ol::after{background:var(--lime);transform:scaleY(var(--p,0));transform-origin:top}
+.rail a{position:relative;display:block;width:44px;height:30px}.rail a::before{content:'';position:absolute;z-index:1;left:50%;top:50%;width:9px;height:9px;margin:-4.5px;border-radius:2px;background:#aab6a0;transition:transform .25s var(--ease),background-color .2s}
+.rail a.done::before,.rail a[aria-current]::before{background:var(--lime)}.rail a[aria-current]::before{transform:scale(1.7)}
+.rail a span{position:absolute;right:42px;top:50%;transform:translateY(-50%);padding:6px 11px;border-radius:7px;background:var(--ink);color:#fff;font-size:15px;font-weight:600;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s}.rail a:hover span,.rail a:focus-visible span{opacity:1}
+
+/* sections, plain page */
+.shot{position:relative;padding:clamp(64px,9vw,120px) var(--gut)}
+.pin{max-width:1280px;margin:0 auto}
+.panel{display:grid;gap:22px;justify-items:start}
+.panel>*{max-width:100%}
+.stops{display:grid;gap:44px;width:100%}
+.stop{display:grid;gap:12px}
+.stop p{color:var(--soft);max-width:34em}.stop b{color:#fff}
+.bar{display:none}
+.pic{margin-top:10px}.pic img{width:100%;border-radius:10px;box-shadow:0 26px 60px -28px rgba(0,0,0,.8)}
+.world{display:none}
+.views{display:none}
+@media(min-width:900px){html:not(.st) .stop:has(.pic){grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}}
+
+/* the part after the room: a sheet of paper */
+.sheet{position:relative;z-index:3;background:var(--bone);color:var(--ink);padding:clamp(72px,9vw,132px) var(--gut)}
+.sheet .in{max-width:1180px;margin:0 auto}.sheet .lead,.sheet p{color:#44463e}.sheet .fine{color:var(--mute)}.sheet :focus-visible{outline-color:#3f7d12}
+.sheet .b{background:#e2dfd3;box-shadow:none;color:var(--ink)}.sheet .b.go{background:var(--ink);color:#fff}
+
+/* ---------- the 3D stage: every section is one camera shot, its words in a glass panel on the free side ---------- */
+.st .world{display:block;position:fixed;inset:0;z-index:0;background:var(--room)}.st .world canvas{width:100%;height:100%}
+.st .world::after{content:'';position:absolute;inset:0;background:radial-gradient(120% 95% at 50% 42%,transparent 50%,rgba(8,14,8,.5))}
+.st main{position:relative;z-index:1}
+.st .shot{padding:0;height:calc(var(--len,2.1)*100vh)}
+.st .shot>.pin{position:sticky;top:0;height:100vh;max-width:none;display:flex;align-items:center;padding:86px 76px 24px var(--gut);perspective:1500px;overflow:clip}
+.st .panel{width:min(520px,40vw);max-height:calc(100vh - 116px);padding:32px;border-radius:var(--r);background:var(--glass);box-shadow:0 0 0 1px var(--rim) inset,0 34px 80px -34px rgba(0,10,0,.8);will-change:opacity,transform}
+.st .panel.wide{width:min(600px,44vw)}
+.st .panel.bare{background:none;box-shadow:none;padding:0;width:min(620px,46vw)}
+.st .panel.side-r{margin-left:auto}
+.st .panel h2{font-size:clamp(32px,3.2vw,50px)}.st .panel .lead{font-size:18px}
+.st .stops{display:grid;gap:0}.st .stop{grid-area:1/1;align-content:start}
+.st .stop .pic{display:none}
+.st .bar{display:flex;gap:6px;width:100%}.st .bar li{flex:1;padding-top:9px;border-top:3px solid rgba(255,255,255,.24);font-size:15px;font-weight:620;color:#c3ccba;transition:border-color .25s,color .25s}.st .bar li.done{border-color:#fff}.st .bar li.now{border-color:var(--lime);color:#fff}
+/* js/site.js puts a copy of each stop's picture here, beside the words */
+.st .views{display:block;position:absolute;left:calc(var(--gut) + min(520px,40vw) + 40px);right:84px;top:86px;bottom:24px;perspective:1600px;pointer-events:none}
+.st .views .view{position:absolute;inset:0;display:grid;place-items:center;will-change:opacity,transform}
+.st .views img{max-width:100%;max-height:100%;width:auto;border-radius:11px;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 50px 110px -40px #000}
+@media(max-height:780px){.st .panel{padding:24px;gap:15px}.st .panel h2{font-size:32px}}
+
+@media(max-width:900px){.keys,.rail,.acts .b:not(.go){display:none}.top{grid-template-columns:1fr auto;height:66px}body{font-size:17px}.lead{font-size:18px}}
+@media(max-width:560px){.brand span span{display:none}.cta .b{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}

@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Office: See Your Claude Code and Codex Agents at Work — Sajaath Mohamed</title>
+  <!-- Google Tag Manager -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // no tracking on a local preview, so test visits stay out of the data
+    var NO_TRACK = /^(localhost|127\.0\.0\.1|)$/.test(location.hostname);
+    if (!NO_TRACK) (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M9G8R5TB');
+  </script>
+  <!-- End Google Tag Manager -->
+  <meta name="description" content="Agent Office is a free desktop app that shows your running projects and AI agents (Claude Code and Codex) as people in an office. See who is working, who is on a break and who needs you.">
+  <link rel="canonical" href="https://sajaath.com/agent-office/" />
+  <link rel="icon" type="image/png" href="assets/icon-256.png" />
+  <meta name="theme-color" content="#0d0d0c">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="manifest" href="../manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sajaath Mohamed">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Agent Office: See Your Claude Code and Codex Agents at Work — Sajaath Mohamed">
+  <meta property="og:description" content="Agent Office is a free desktop app that shows your running projects and AI agents (Claude Code and Codex) as people in an office. See who is working, who is on a break and who needs you.">
+  <meta property="og:url" content="https://sajaath.com/agent-office/">
+  <meta property="og:image" content="https://sajaath.com/agent-office/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agent Office: See Your Claude Code and Codex Agents at Work — Sajaath Mohamed">
+  <meta name="twitter:description" content="Agent Office is a free desktop app that shows your running projects and AI agents (Claude Code and Codex) as people in an office. See who is working, who is on a break and who needs you.">
+  <meta name="twitter:image" content="https://sajaath.com/agent-office/assets/og.jpg">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://sajaath.com/agent-office/#webpage",
+          "url": "https://sajaath.com/agent-office/",
+          "name": "Agent Office: See Your Claude Code and Codex Agents at Work — Sajaath Mohamed",
+          "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://sajaath.com/#website",
+            "url": "https://sajaath.com/",
+            "name": "Sajaath Mohamed"
+          },
+          "breadcrumb": {
+            "@id": "https://sajaath.com/agent-office/#breadcrumb"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://sajaath.com/agent-office/#app",
+          "name": "Agent Office",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "macOS 13 or newer",
+          "softwareVersion": "2.3",
+          "description": "Agent Office is a free desktop app that shows your running projects and AI agents (Claude Code and Codex) as people in an office. See who is working, who is on a break and who needs you.",
+          "url": "https://sajaath.com/agent-office/",
+          "image": "https://sajaath.com/agent-office/assets/og.jpg",
+          "screenshot": "https://sajaath.com/agent-office/assets/og.jpg",
+          "sameAs": "https://github.com/mohamedsajaath/Agent-Office",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1fAMArQ-pdSez-3vmz9gKTgICO5iddBRM",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "author": { "@type": "Person", "@id": "https://sajaath.com/#person", "name": "Sajaath Mohamed", "url": "https://sajaath.com/" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sajaath.com/agent-office/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is Agent Office free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Agent Office is free. If it helps you, a review on Trustpilot or a star on GitHub is all I ask for."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which AI agents does it show?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It shows Claude Code sessions and their helper agents, and Codex sessions. Each one is a person in the office."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it send my data anywhere?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The app itself sends nothing. It reads the folders Claude Code and Codex keep on your computer and the list of local servers. When you use Chats, Pause, HR or the usage refresh, it runs Claude Code for you, and Claude Code goes online as it always does."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I know an agent needs me?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The agent walks to your desk and its label turns amber. The list shows it under \"Need you\" with the reason, like a question or a plan to check."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What do the t-shirt colours mean?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "They show the team, taken from the agent's type: leads lime, developers blue, QA yellow, creative pink, security red, research purple, other helpers teal and Codex white."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I talk to my agents from the app?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Click a main Claude agent to read its session and write the next prompt, or call a meeting where each agent says what it is doing. Claude changes files only when you switch that on."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why is the download 134 MB?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most of it is the voice files. They are included so that the agents can speak without the internet."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there a Windows version?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not yet. It is coming soon. Version 2.3 needs a Mac with Apple Silicon (M1 or newer) and macOS 13 or newer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does my Mac show a warning the first time?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The app is not signed with an Apple developer certificate. Open System Settings, go to Privacy & Security, and press \"Open Anyway\". You do this once."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://sajaath.com/agent-office/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://sajaath.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Agent Office",
+              "item": "https://sajaath.com/agent-office/"
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/systems/page.css">
+  <link rel="stylesheet" href="../assets/systems/systems.css">
+    <link rel="stylesheet" href="../assets/chatbot/drip.css">
+  <noscript><style>.rv { opacity: 1; transform: none; }</style></noscript>
+  <style>
+    /* this page only */
+    .hero-split h1 { max-width: 11ch; }
+    .ao-name { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+    .ao-name img { width: 56px; height: 56px; }
+    .ao-fine { margin: 18px 0 0; color: var(--ink-2); font-size: 15px; }
+    .shot { display: block; border: 1px solid var(--line-2); border-radius: 22px; background: var(--bg-2); overflow: hidden; }
+    .shot img { display: block; width: 100%; height: auto; }
+    .shot-big { border-radius: 28px; }
+    .ao-teams { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .ao-teams li { display: flex; align-items: center; gap: 14px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); }
+    .ao-teams i { flex: none; width: 22px; height: 22px; border-radius: 6px; background: var(--c); }
+    .ao-teams b { display: block; font-family: var(--f-display); font-size: 19px; font-weight: 600; letter-spacing: -.03em; line-height: 1.2; }
+    .ao-teams span span { color: var(--ink-2); font-size: 15px; }
+    .keys { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; color: var(--ink-2); }
+    .keys li { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 14px; align-items: baseline; }
+    .keys kbd { font-family: var(--f-mono); font-size: 13px; color: var(--ink); }
+    .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 28px 0 0; }
+    .facts div { padding: 16px 18px; border-radius: 16px; background: var(--bg); }
+    .facts dt { color: var(--ink-2); font-size: 14px; }
+    .facts dd { margin: 2px 0 0; font-weight: 600; }
+    .sum { margin: 18px 0 0; color: var(--ink-2); font-size: 14px; overflow-wrap: anywhere; }
+    .sum code { font-family: var(--f-mono); font-size: 12.5px; color: var(--ink); }
+.faq { border-top: 1px solid var(--line); }
+    .faq details { border-bottom: 1px solid var(--line); }
+    .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; cursor: pointer; list-style: none; font-family: var(--f-display); font-size: clamp(19px, 2vw, 24px); font-weight: 600; letter-spacing: -.03em; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; flex: none; color: var(--lime); font-family: var(--f-body); font-size: 26px; font-weight: 400; line-height: 1; transition: transform .3s var(--ease); }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq p { margin: 0; padding: 0 0 24px; max-width: 70ch; color: var(--ink-2); font-size: 17px; }
+    .tp-ask { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; margin-top: clamp(28px, 4vw, 48px); }
+    .tp-ask .h3 { margin-bottom: 4px; }
+    .tp-ask .btn { color: var(--ink); }
+    .tp-ask .btn:hover { border-color: currentColor; }
+    @media (max-width: 900px) { .ao-teams, .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 480px) { .ao-teams { grid-template-columns: minmax(0, 1fr); } .keys li { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+  </style>
+</head>
+
+<body class="sys-page">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9G8R5TB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+      <symbol id="i-slack" viewBox="0 0 24 24"><path fill="currentColor" d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></symbol>
+      <symbol id="i-agents" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m6.5 6.5 3.3 3.3M17.5 6.5l-3.3 3.3M6.5 17.5l3.3-3.3M17.5 17.5l-3.3-3.3"/></g></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></g></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16M8.5 16v-4M13 16V8M17.5 16v-6"/></g></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4.5 7l7.5 6 7.5-6"/></g></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5l1.3-3.9A8 8 0 1 1 9 18.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3.5v11.5M7.5 10.5 12 15l4.5-4.5M4 17v3.5h16V17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="../" class="wordmark" aria-label="sajaath.com, home">sa<span class="j">j</span>aath</a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="../">Home</a>
+        <a href="../agent-office/" aria-current="page">Agent Office</a>
+        <a href="../invoicer/">Invoicer</a>
+        <a href="../laundrocare/">LaundroCare</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-lime" href="#download"><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg> Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-split">
+        <div>
+          <div class="ao-name"><img src="assets/icon-256.png" width="56" height="56" alt=""><span class="eyebrow mono">Agent Office, desktop app</span></div>
+          <h1>Your AI agents, <em>in one office.</em></h1>
+          <p class="hero-lead">Agent Office shows your running projects and AI agents as people in an office. One look tells you who is working, who is on a break and who needs you. You can also talk to them, call a meeting or pause them.</p>
+          <div class="hero-cta">
+            <a class="btn btn-lime btn-lg" href="#download"><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg> Download</a>
+            <a class="btn btn-ghost btn-lg" href="#office">See the office</a>
+          </div>
+          <p class="ao-fine">Works with Claude Code and Codex. The Mac version is ready. The Windows version is coming soon.</p>
+        </div>
+        <a class="shot" href="assets/office-2720.webp" aria-label="Open the screenshot in full size"><img src="assets/office-1440.webp" srcset="assets/office-1440.webp 1440w, assets/office-2720.webp 2720w" sizes="(max-width: 1000px) 92vw, 46vw" width="1440" height="911" alt="The Agent Office window: an office seen from above with a room for each project and agents at their desks, the list of agents, usage and temperature on the right, and the bar with Meeting, Chats, Projects, HR and Pause at the bottom."></a>
+      </div>
+    </section>
+
+    <section class="block" id="office">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>01</b> / The office</span>
+          <div><h2 class="sec-title">Every project <em>is a room</em></h2><p class="sec-intro">The office builds itself from what is running on your computer. You don't set anything up.</p></div>
+        </div>
+        <a class="shot shot-big rv" href="assets/office-2720.webp" aria-label="Open the screenshot in full size"><img src="assets/office-2720.webp" width="2720" height="1720" loading="lazy" alt="Five project rooms with agents at desks, two agents in the lounge, one agent waiting at your desk, the list with usage, teams and temperature, and the bar with Meeting, Chats, Projects, HR and Pause."></a>
+        <div class="grid g3" style="margin-top:16px">
+          <div class="box rv"><h3 class="h3">Rooms and racks</h3><p>Each project gets a room. A server rack with a port number means a dev server is running there. Click the rack or the port to open it in your browser.</p></div>
+          <div class="box rv"><h3 class="h3">Agents at desks</h3><p>An agent at a desk is working. Its screen and its label show what it is doing right now, like editing a file or running a command.</p></div>
+          <div class="box rv"><h3 class="h3">Lounge and your desk</h3><p>An agent in the lounge is on a break. An agent standing at your desk needs you: it has a question, or a plan for you to check.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="teams">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>02</b> / Teams</span>
+          <div><h2 class="sec-title">T-shirts show <em>the team</em></h2><p class="sec-intro">The colour comes from the agent's type, so you can tell a lead from a helper without reading a label.</p></div>
+        </div>
+        <ul class="ao-teams"><li class="rv"><i style="--c:#a9e25c" aria-hidden="true"></i><span><b>Leads</b><span>Main sessions</span></span></li><li class="rv"><i style="--c:#4f8fe0" aria-hidden="true"></i><span><b>Developers</b><span>Build and edit</span></span></li><li class="rv"><i style="--c:#e8a93a" aria-hidden="true"></i><span><b>QA</b><span>Test and check</span></span></li><li class="rv"><i style="--c:#e0699f" aria-hidden="true"></i><span><b>Creative</b><span>Design and ideas</span></span></li><li class="rv"><i style="--c:#d65246" aria-hidden="true"></i><span><b>Security</b><span>Look for risks</span></span></li><li class="rv"><i style="--c:#9b78dc" aria-hidden="true"></i><span><b>Research</b><span>Read and look up</span></span></li><li class="rv"><i style="--c:#3fb0a2" aria-hidden="true"></i><span><b>Helpers</b><span>Other helpers</span></span></li><li class="rv"><i style="--c:#dfe3e6" aria-hidden="true"></i><span><b>Codex</b><span>Codex sessions</span></span></li></ul>
+      </div>
+    </section>
+
+    <section class="block" id="list">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>03</b> / The list</span>
+          <div><h2 class="sec-title">Numbers <em>beside the office</em></h2><p class="sec-intro">The list on the right says the same in words, with your usage and the heat of your computer.</p></div>
+        </div>
+        <div class="grid g3">
+          <div class="box rv"><h3 class="h3">Who does what</h3><ul class="ticks"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>How many agents are working, need you or are on a break</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Every agent by project, with its task and how long it has run</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Tokens used today, for each project</span></li></ul></div>
+          <div class="box rv"><h3 class="h3">Your plan limits</h3><ul class="ticks"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>This session and this week, in percent</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>When each limit resets</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Taken from the copy Claude Code saves on your computer</span></li></ul></div>
+          <div class="box rv"><h3 class="h3">Temperature</h3><ul class="ticks"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>The temperature of the chip and the battery</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>The office glows red with a sign at 90°C</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>It clears again below 85°C</span></li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="do">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>04</b> / Work with them</span>
+          <div><h2 class="sec-title">More than <em>watching</em></h2><p class="sec-intro">New since version 1.0: the bar at the bottom lets you act on what you see.</p></div>
+        </div>
+        <div class="grid g3">
+          <div class="box rv"><h3 class="h3">Chats</h3><p>Click a main Claude agent to read its session and write the next prompt. It is the same session you have in the terminal, and it changes files only when you switch that on.</p></div>
+          <div class="box rv"><h3 class="h3">Meetings and voices</h3><p>Call everyone, only the team leads, or one role. Each agent says what it is really doing while the work carries on. With Sound on, every agent has its own voice, made on your Mac.</p></div>
+          <div class="box rv"><h3 class="h3">Pause</h3><p>Stop one Claude agent or all of them where they are. Set it to happen at a time, or when your plan reaches a chosen percentage, and to carry on later.</p></div>
+          <div class="box rv"><h3 class="h3">HR</h3><p>Agents can send you complaints, requests and ideas. HR sits behind the meeting room and keeps every note for you to read.</p></div>
+          <div class="box rv"><h3 class="h3">Projects</h3><p>The bookshelf in the lounge lists the project folders on your Mac. Run one, start Claude in it, or open it.</p></div>
+          <div class="box rv"><h3 class="h3">Alerts and the menu bar</h3><p>The menu bar shows how many agents are running and the chip temperature. Notifications tell you when an agent needs you, has finished, or has gone quiet.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="walk">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>05</b> / Walk around</span>
+          <div><h2 class="sec-title">You are <em>in it too</em></h2><p class="sec-intro">You have a desk in the office, and you can get up and walk.</p></div>
+        </div>
+        <div class="grid g2">
+          <div class="box rv"><h3 class="h3">Keys</h3>
+            <ul class="keys">
+              <li><kbd>Arrows or WASD</kbd><span>Walk</span></li>
+              <li><kbd>Shift</kbd><span>Run</span></li>
+              <li><kbd>Click</kbd><span>Walk to that spot</span></li>
+              <li><kbd>E</kbd><span>Sit, get a drink, play, or see what a nearby agent is doing</span></li>
+            </ul>
+          </div>
+          <div class="box rv"><h3 class="h3">Places</h3><p>Doors lead to a meeting room, a game room and the street. Outside is a small city with a café, a gym and a park. Agents on a break sometimes go there, and come back when they have work. Finished work earns coins for your own office. "My desk" takes you back.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="safe">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>06</b> / Your data</span>
+          <div><h2 class="sec-title">It stays <em>on your Mac</em></h2><p class="sec-intro">Agent Office reads what is already on your computer. The app itself sends nothing anywhere and needs no account.</p></div>
+        </div>
+        <div class="grid g2">
+          <div class="box rv"><h3 class="h3">What it reads</h3><ul class="ticks"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>The folders Claude Code and Codex keep on your computer</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>The list of local servers that are running</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>The temperature of your Mac</span></li></ul></div>
+          <div class="box rv" style="border-color:var(--lime)"><h3 class="h3">What changes, and when</h3><ul class="ticks"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Watching changes nothing: no project, no agent, no file</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Chats, Pause, HR and the usage refresh run Claude Code for you, which goes online as it always does</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>The voices are made on your Mac, with no internet</span></li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="download">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>07</b> / Download</span>
+          <div><h2 class="sec-title">Get <em>Agent Office</em></h2><p class="sec-intro">Agent Office is a desktop app. The Mac version is ready now. The Windows version is coming soon.</p></div>
+        </div>
+        <div class="grid g2">
+          <div class="box rv">
+            <h3 class="h3">Mac</h3>
+            <p>For Macs with Apple Silicon (M1 or newer) and macOS 13 or newer.</p>
+            <!-- RELEASE: file name, version and size change with every new version -->
+            <div class="hero-cta" style="margin-top:22px"><a class="btn btn-lime btn-lg" href="https://drive.google.com/uc?export=download&amp;id=1fAMArQ-pdSez-3vmz9gKTgICO5iddBRM" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg> Download for Mac</a></div>
+            <dl class="facts" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><dt>Version</dt><dd>2.3</dd></div><div><dt>Size</dt><dd>134 MB</dd></div></dl>
+            <p class="ao-fine" style="margin-top:14px">Most of the size is the voice files, so the voices work without the internet. The file is kept on Google Drive, which asks you to confirm the download because it is too large for it to scan.</p>
+            <!-- /RELEASE -->
+          </div>
+          <div class="box rv">
+            <h3 class="h3">How to install</h3>
+            <ol style="margin:0;padding:0;list-style:none;display:grid;gap:14px;color:var(--ink-2)">
+              <li><b style="color:var(--ink)">1. Open the file.</b> Drag Agent Office onto Applications.</li>
+              <li><b style="color:var(--ink)">2. Open Agent Office.</b> macOS warns you the first time, because the app is not signed with an Apple developer certificate.</li>
+              <li><b style="color:var(--ink)">3. Allow it once.</b> Open System Settings, go to Privacy &amp; Security, and press "Open Anyway".</li>
+            </ol>
+          </div>
+        </div>
+        <a class="shot rv" style="max-width:720px;margin-top:16px" href="assets/empty-1200.webp" aria-label="Open the screenshot in full size"><img src="assets/empty-1200.webp" width="1200" height="827" loading="lazy" alt="The office on first start: only your desk and the lounge, the street outside, and the words: The office is empty. Start a Claude Code session and someone will walk in."></a>
+        <p class="ao-fine">On the first start the office is empty. Start a Claude Code session and an agent walks in.</p>
+        <div class="box tp-ask rv">
+          <div><h3 class="h3">Agent Office is free</h3><p>If it helps you, a review on Trustpilot helps me. It takes a minute.</p></div>
+          <a class="btn btn-ghost btn-lg" href="https://www.trustpilot.com/evaluate/sajaath.com" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.6l2.5 7.6h8L16 13.9l2.5 7.6L12 16.8l-6.5 4.7L8 13.9 1.5 9.2h8z"/></svg> Rate it on Trustpilot</a>
+        </div>
+        <div class="box tp-ask rv">
+          <div><h3 class="h3">The code is open</h3><p>Agent Office is on GitHub. If you like it, give it a star. It helps other people find it.</p></div>
+          <a class="btn btn-ghost btn-lg" href="https://github.com/mohamedsajaath/Agent-Office" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.6l2.5 7.6h8L16 13.9l2.5 7.6L12 16.8l-6.5 4.7L8 13.9 1.5 9.2h8z"/></svg> Star it on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <span class="sec-label mono"><b>08</b> / Questions</span>
+          <div><h2 class="sec-title">Short <em>answers</em></h2></div>
+        </div>
+        <div class="faq rv">
+          <details><summary>Is Agent Office free?</summary><p>Yes. Agent Office is free. If it helps you, a review on Trustpilot or a star on GitHub is all I ask for.</p></details>
+          <details><summary>Which AI agents does it show?</summary><p>It shows Claude Code sessions and their helper agents, and Codex sessions. Each one is a person in the office.</p></details>
+          <details><summary>Does it send my data anywhere?</summary><p>The app itself sends nothing. It reads the folders Claude Code and Codex keep on your computer and the list of local servers. When you use Chats, Pause, HR or the usage refresh, it runs Claude Code for you, and Claude Code goes online as it always does.</p></details>
+          <details><summary>How do I know an agent needs me?</summary><p>The agent walks to your desk and its label turns amber. The list shows it under "Need you" with the reason, like a question or a plan to check.</p></details>
+          <details><summary>What do the t-shirt colours mean?</summary><p>They show the team, taken from the agent's type: leads lime, developers blue, QA yellow, creative pink, security red, research purple, other helpers teal and Codex white.</p></details>
+          <details><summary>Can I talk to my agents from the app?</summary><p>Yes. Click a main Claude agent to read its session and write the next prompt, or call a meeting where each agent says what it is doing. Claude changes files only when you switch that on.</p></details>
+          <details><summary>Why is the download 134 MB?</summary><p>Most of it is the voice files. They are included so that the agents can speak without the internet.</p></details>
+          <details><summary>Is there a Windows version?</summary><p>Not yet. It is coming soon. Version 2.3 needs a Mac with Apple Silicon (M1 or newer) and macOS 13 or newer.</p></details>
+          <details><summary>Why does my Mac show a warning the first time?</summary><p>The app is not signed with an Apple developer certificate. Open System Settings, go to Privacy &amp; Security, and press "Open Anyway". You do this once.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="more">
+      <div class="wrap">
+        <h2 class="h3" style="margin-bottom:20px">More products</h2>
+        <div class="grid g2">
+          <a class="box next rv" href="../invoicer/"><span><span class="h3" style="display:block">Invoicer</span><span style="color:var(--ink-2)">A desktop app to make, stamp and send invoices</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="box next rv" href="../laundrocare/"><span><span class="h3" style="display:block">LaundroCare</span><span style="color:var(--ink-2)">The laundry shop app for your computer</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="cta rv">
+          <span class="mono">Questions or ideas</span>
+          <h2>Tell me what your office needs.</h2>
+          <p>Found a problem, or want something added? Write to me. I read every message.</p>
+          <div class="row">
+            <a class="btn btn-dark btn-lg" href="mailto:hello@sajaath.com?subject=Agent%20Office"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> hello@sajaath.com</a>
+            <a class="btn btn-line btn-lg" href="https://wa.me/94775265646" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Sajaath Mohamed</span>
+      <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="../">Home</a><a href="../invoicer/">Invoicer</a><a href="../laundrocare/">LaundroCare</a><a href="../team/">Team</a><a href="https://www.trustpilot.com/evaluate/sajaath.com" target="_blank" rel="noopener">Rate on Trustpilot</a><a href="https://wa.me/94775265646" target="_blank" rel="noopener">WhatsApp</a></span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // reveal blocks as they scroll into view
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  </script>
+  <!-- Drip, the site chatbot. Answers live in assets/chatbot/drip-knowledge.js -->
+  <script src="../assets/chatbot/drip-knowledge.js?v=4" defer></script>
+  <script src="../assets/chatbot/drip.js?v=2" defer></script>
+</body>
+
+</html>

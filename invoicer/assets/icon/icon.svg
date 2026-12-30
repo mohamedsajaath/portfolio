@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Invoicer">
+  <!-- The fold: an invoice folded for the envelope. Chosen by the owner, 23 Dec 2026. -->
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#20221f"/><stop offset="1" stop-color="#0d0e0c"/></linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d6ff9e"/><stop offset="1" stop-color="#b4f55c"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5f9a24"/><stop offset="1" stop-color="#86c93c"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="114" fill="url(#t)"/>
+  <path d="M112 104h226l62 102H174z" fill="url(#a)"/>
+  <path d="M174 206h226l-62 102H112z" fill="url(#b)"/>
+  <path d="M112 308h226l62 102H174z" fill="url(#a)"/>
+</svg>

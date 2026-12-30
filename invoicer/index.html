@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1b211a">
+<title>Invoicer: free invoice app for freelancers. Make, stamp and send</title>
+<meta name="description" content="Invoicer is a free desktop app for freelancers. Make an invoice, stamp it and send it as a PDF. Your records stay on your own computer.">
+<link rel="canonical" href="https://sajaath.com/invoicer/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Sajaath Mohamed">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sajaath Mohamed">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Invoicer: free invoice app for freelancers. Make, stamp and send">
+<meta property="og:description" content="Invoicer is a free desktop app for freelancers. Make an invoice, stamp it and send it as a PDF. Your records stay on your own computer.">
+<meta property="og:url" content="https://sajaath.com/invoicer/">
+<meta property="og:image" content="https://sajaath.com/invoicer/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Invoicer window: an invoice in a small printer, with stamps beside it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Invoicer: free invoice app for freelancers. Make, stamp and send">
+<meta name="twitter:description" content="Invoicer is a free desktop app for freelancers. Make an invoice, stamp it and send it as a PDF. Your records stay on your own computer.">
+<meta name="twitter:image" content="https://sajaath.com/invoicer/assets/og.jpg">
+<!-- RELEASE: softwareVersion and downloadUrl below change with every new version; the questions repeat the ones on the page -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://sajaath.com/invoicer/#webpage",
+   "url": "https://sajaath.com/invoicer/",
+   "name": "Invoicer: free invoice app for freelancers. Make, stamp and send",
+   "description": "Invoicer is a free desktop app for freelancers. Make an invoice, stamp it and send it as a PDF. Your records stay on your own computer.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://sajaath.com/#website",
+    "url": "https://sajaath.com/",
+    "name": "Sajaath Mohamed"
+   },
+   "about": {
+    "@id": "https://sajaath.com/invoicer/#app"
+   },
+   "breadcrumb": {
+    "@id": "https://sajaath.com/invoicer/#breadcrumb"
+   },
+   "primaryImageOfPage": "https://sajaath.com/invoicer/assets/og.jpg"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://sajaath.com/invoicer/#app",
+   "name": "Invoicer",
+   "description": "Invoicer is a free desktop app for freelancers. Make an invoice, stamp it and send it as a PDF. Your records stay on your own computer.",
+   "url": "https://sajaath.com/invoicer/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "macOS 13 or newer",
+   "softwareVersion": "1.0.0",
+   "downloadUrl": "https://sajaath.com/invoicer/downloads/Invoicer_1.0.0_aarch64.dmg",
+   "image": "https://sajaath.com/invoicer/assets/og.jpg",
+   "screenshot": "https://sajaath.com/invoicer/assets/og.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@type": "Person",
+    "@id": "https://sajaath.com/#person",
+    "name": "Sajaath Mohamed",
+    "url": "https://sajaath.com/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://sajaath.com/#person",
+    "name": "Sajaath Mohamed",
+    "url": "https://sajaath.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://sajaath.com/invoicer/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://sajaath.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Invoicer",
+     "item": "https://sajaath.com/invoicer/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://sajaath.com/invoicer/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is my data sent anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your invoices, customers and bank details are kept in one file on your computer. There is no account, and Invoicer works offline. Something leaves your Mac only when you send a mail or ask Claude for help."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need Claude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You can make, stamp and send invoices without it. If you want Claude to help, add your own Claude API key from platform.claude.com in Settings. Each request costs a little on your Claude account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does Claude see?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The invoice or mail you are working on, and the names of your customers and contacts. When you ask from the home screen, it also gets a short list of your invoices. This goes to Anthropic, the company that makes Claude. Your saved bank details are never sent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I send an invoice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open the invoice and click Write the mail. Choose a ready text and change what you like. The mail then opens in your Mac’s mail app with the PDF attached. You read it once more and press send yourself."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use my own logo and colors?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Add your logo in Settings as a PNG, JPG or SVG file. For each design you can change the main color, the text color and the paper color. There are three templates and four layouts to start from."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use more than one bank account or currency?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Add as many bank accounts as you need, each with its own extra fields, and choose one for each invoice. The currency can be different on each invoice too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I move to a new Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the old Mac, open Settings and click Save a backup file. Copy that file to the new Mac and install Invoicer there. On the first screen, click Open a backup file. If you use Claude, add your API key again, because it is never in a backup."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my Mac show a warning?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Invoicer is not signed with an Apple Developer certificate, so Apple has not checked it and your Mac blocks it the first time. To open it, go to System Settings, then Privacy & Security, and click Open Anyway. The install steps show how."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a Windows version?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. It is coming soon, but there is no date. Invoicer 1.0 needs a Mac with Apple Silicon (M1 or newer) and macOS 13 or newer. You can try the demo in your browser on any computer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I update?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Download the new version from this page and drag it onto Applications, over the old one. Your data stays, because it is kept outside the app. If your Mac shows the warning again, repeat step 3 of the install steps."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="assets/icon/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon/icon-256.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/story.css">
+<link rel="stylesheet" href="css/features.css">
+<link rel="stylesheet" href="css/end.css">
+<script src="js/head.js"></script>
+<script defer src="js/logo.js"></script>
+<script defer src="js/vendor/three.min.js"></script>
+<script defer src="js/vendor/gsap.min.js"></script>
+<script defer src="js/vendor/ScrollTrigger.min.js"></script>
+<script defer src="js/stage.js"></script>
+<script defer src="js/site.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="brand" href="#hero"><img src="assets/icon/icon.svg" width="36" height="36" alt=""><span><b>Invoicer</b><span>Print, stamp, send.</span></span></a>
+  <nav class="keys" aria-label="On this page"><a href="#about">What it does</a><a href="#install">How to install</a><a href="#faq">Questions</a></nav>
+  <div class="acts"><a class="b" href="demo/index.html">Try the demo</a><a class="b go" href="#download">Download</a></div>
+</header>
+<nav class="rail" aria-label="Sections of the page"><ol>
+  <li><a href="#hero"><span>Start</span></a></li>
+  <li><a href="#about"><span>What it is</span></a></li>
+  <li><a href="#make"><span>Make an invoice</span></a></li>
+  <li><a href="#screens"><span>Inside the app</span></a></li>
+  <li><a href="#seals"><span>Seals</span></a></li>
+  <li><a href="#look"><span>Your look</span></a></li>
+  <li><a href="#claude"><span>Ask Claude</span></a></li>
+  <li><a href="#safe"><span>Your records</span></a></li>
+  <li><a href="#download"><span>Download</span></a></li>
+  <li><a href="#install"><span>How to install</span></a></li>
+  <li><a href="#faq"><span>Questions</span></a></li>
+</ol></nav>
+<!-- the 3D room (js/stage.js), only decoration: every word is in <main> -->
+<div class="world" aria-hidden="true"><canvas id="gl"></canvas></div>
+<main id="main">
+
+<section class="shot hero" id="hero" data-shot="hero" aria-labelledby="hero-h"><div class="pin">
+  <div class="panel side-l bare">
+    <h1 id="hero-h"><span>Print it.</span> <span>Stamp it.</span> <span>Send it.</span></h1>
+    <p class="lead">Invoicer is a desktop app for freelancers. Make an invoice, put a seal on it, and mail it to your customer as a PDF.</p>
+    <div class="cta">
+      <a class="b go" href="#download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7.5 10.5 12 15l4.5-4.5M4 17v3.5h16V17"/></svg>Download for Mac</a>
+      <a class="b" href="demo/index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 4v13.5l3.7-3.2 2.4 5.5 2.6-1.1-2.4-5.4h4.9z"/></svg>Try the demo</a>
+    </div>
+    <p class="fine needs"><span>For Macs with Apple Silicon (M1 or newer), macOS 13 or newer.</span> <span>Windows version coming soon.</span></p>
+    <p class="handheld"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10.5H5zM2.5 19h19"/></svg><span>Invoicer runs on a computer. Open this page on your Mac to download it.</span></p>
+  </div>
+  <figure class="still"><picture><source media="(max-width: 700px)" srcset="assets/film/home-tall.webp" width="900" height="1100"><img src="assets/film/home.webp" width="1600" height="1000" alt="An off-white invoice printer on a desk in a sunlit green room, with a fresh invoice standing in it and wooden rubber stamps beside it."></picture></figure>
+  <a class="cue" href="#about"><span>See how it works</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5v15M6 13.5l6 6 6-6"/></svg></a>
+</div></section>
+
+<section class="shot about" id="about" data-shot="about" aria-labelledby="about-h"><div class="pin"><div class="panel side-r">
+  <h2 id="about-h">Your invoices, start to finish.</h2>
+  <p class="lead">Invoicer is an app on your own Mac. It takes an invoice from an empty page to your customer’s inbox.</p>
+  <div class="ledger">
+    <dl>
+      <div><dt>Invoices</dt><dd>Click any words to change them. The sums are done for you.</dd></div>
+      <div><dt>Customers</dt><dd>Saved once, then ready for every invoice.</dd></div>
+      <div><dt>Seals</dt><dd>Paid, Pending, or words of your own.</dd></div>
+      <div><dt>Mail</dt><dd>A ready text, with the PDF attached.</dd></div>
+    </dl>
+    <p class="sum"><span>Total</span> <b>One app</b></p>
+  </div>
+</div></div></section>
+
+<section class="shot multi make" id="make" data-shot="make" aria-labelledby="make-h"><div class="pin"><div class="panel side-l">
+  <h2 id="make-h">Make an invoice in four steps.</h2>
+  <ol class="bar" aria-hidden="true"><li>Customer</li><li>Work</li><li>Stamp</li><li>Send</li></ol>
+  <ol class="stops">
+    <li class="stop"><div class="txt"><h3>Choose the customer</h3><p>Press the plus on the printer and pick a name. The address and the next invoice number are filled in.</p></div>
+      <figure class="pic"><img src="assets/steps/customer.webp" width="900" height="700" loading="lazy" alt="A new invoice with the customer’s name and address filled in."></figure></li>
+    <li class="stop"><div class="txt"><h3>Write down the work</h3><p>Type what you did, the hours and your rate. The total and the tax are worked out.</p></div>
+      <figure class="pic"><img src="assets/steps/work.webp" width="900" height="700" loading="lazy" alt="The invoice with lines for the work, each with hours, rate and total, and the full amount below."></figure></li>
+    <li class="stop"><div class="txt"><h3>Stamp it</h3><p>Put <b>Paid</b>, <b>Pending</b> or your own seal on the page. Or leave it without one.</p></div>
+      <figure class="pic"><img src="assets/steps/stamp.webp" width="900" height="700" loading="lazy" alt="The invoice with a seal stamped on the page."></figure></li>
+    <li class="stop"><div class="txt"><h3>Send it</h3><p>Your Mac’s mail app opens with the text written and the PDF attached. You read it and press send.</p></div>
+      <figure class="pic"><img src="assets/steps/send.webp" width="900" height="700" loading="lazy" alt="The mail for the invoice, with the PDF that goes with it."></figure></li>
+  </ol>
+</div></div></section>
+
+<section class="shot multi screens" id="screens" data-shot="screens" aria-labelledby="screens-h"><div class="pin"><div class="panel side-l">
+  <h2 id="screens-h">See it before you download it.</h2>
+  <ol class="bar" aria-hidden="true"><li>Home</li><li>Edit</li><li>Invoices</li><li>Mail</li><li>Templates</li></ol>
+  <ol class="stops">
+    <li class="stop"><div class="txt"><h3>Home</h3><p>Your latest invoice stands in the printer. <b>To come in</b> adds up what is not settled yet.</p></div>
+      <figure class="pic"><img src="assets/screens/home-1440.webp" srcset="assets/screens/home-1440.webp 1440w, assets/screens/home-2880.webp 2880w" sizes="(min-width: 1340px) 730px, (min-width: 900px) 55vw, 92vw" width="1440" height="900" loading="lazy" alt="The home screen: an invoice in the printer on a sunlit desk, rubber stamps beside it, and the amount still to come in at the top right."></figure></li>
+    <li class="stop"><div class="txt"><h3>Edit</h3><p>The invoice looks the way it will be sent. Click any words on it, also the labels, and type.</p></div>
+      <figure class="pic"><img src="assets/screens/edit-1440.webp" srcset="assets/screens/edit-1440.webp 1440w, assets/screens/edit-2880.webp 2880w" sizes="(min-width: 1340px) 730px, (min-width: 900px) 55vw, 92vw" width="1440" height="900" loading="lazy" alt="The edit screen: the invoice as a large page on the left, and the customer, seal and template to choose on the right."></figure></li>
+    <li class="stop"><div class="txt"><h3>Invoices</h3><p>Every invoice in one list, with its seal. Open one, or start a new one.</p></div>
+      <figure class="pic"><img src="assets/screens/invoices-1440.webp" srcset="assets/screens/invoices-1440.webp 1440w, assets/screens/invoices-2880.webp 2880w" sizes="(min-width: 1340px) 730px, (min-width: 900px) 55vw, 92vw" width="1440" height="900" loading="lazy" alt="The invoices screen: a list of invoices with the amount still to come in above it and a New invoice button."></figure></li>
+    <li class="stop"><div class="txt"><h3>Mail</h3><p>Start from a ready text: <b>Friendly</b>, <b>Short</b>, <b>Deutsch</b> or <b>Reminder</b>. Change what you like.</p></div>
+      <figure class="pic"><img src="assets/screens/mail-1440.webp" srcset="assets/screens/mail-1440.webp 1440w, assets/screens/mail-2880.webp 2880w" sizes="(min-width: 1340px) 730px, (min-width: 900px) 55vw, 92vw" width="1440" height="900" loading="lazy" alt="The mail screen: the subject and message for an invoice, with the PDF that goes with it beside them."></figure></li>
+    <li class="stop"><div class="txt"><h3>Templates</h3><p>Choose <b>Machine</b>, <b>Portfolio</b> or <b>Classic</b>. Then set the layout and your colors.</p></div>
+      <figure class="pic"><img src="assets/screens/templates-1440.webp" srcset="assets/screens/templates-1440.webp 1440w, assets/screens/templates-2880.webp 2880w" sizes="(min-width: 1340px) 730px, (min-width: 900px) 55vw, 92vw" width="1440" height="900" loading="lazy" alt="The templates screen: the same invoice shown in the Machine, Portfolio and Classic designs."></figure></li>
+  </ol>
+  <div class="try"><a class="b" href="demo/index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 4v13.5l3.7-3.2 2.4 5.5 2.6-1.1-2.4-5.4h4.9z"/></svg>Try the demo</a><p class="fine">Sample customers. Nothing is saved.</p></div>
+</div></div></section>
+
+<section class="shot multi" id="seals" data-shot="seals" aria-labelledby="seals-h"><div class="pin"><div class="panel side-l">
+  <svg class="ft-defs" width="0" height="0" aria-hidden="true"><filter id="ft-worn" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".16" numOctaves="3" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.3" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></svg>
+  <h2 id="seals-h">One press, and you know where it stands</h2>
+  <p class="lead">Every invoice can carry a seal. The home screen adds up what is not settled yet.</p>
+  <ol class="bar" aria-hidden="true"><li>No seal</li><li>Pending</li><li>Paid</li><li>Your own</li></ol>
+  <ol class="stops">
+    <li class="stop"><div class="ft-slip" role="img" aria-label="The bottom of an invoice with no seal on it"><div class="r"><span>Online shop setup</span><span>24</span><span>€ 45.00</span><b>€ 1,080.00</b></div><div class="t"><span>Total</span><b>€ 1,080.00</b></div></div><h3>No seal</h3><p>A new invoice starts clean. What it is worth already counts as money to come in.</p><p class="ft-lcd"><span>To come in</span><b>€ 1,620.00</b></p></li>
+    <li class="stop"><div class="ft-slip" role="img" aria-label="The bottom of an invoice with an orange Pending seal"><div class="r"><span>Online shop setup</span><span>24</span><span>€ 45.00</span><b>€ 1,080.00</b></div><div class="t"><span>Total</span><b>€ 1,080.00</b></div><svg class="ft-ink" viewBox="0 0 620 260" style="color:#b56f00" aria-hidden="true"><g filter="url(#ft-worn)"><rect x="20" y="20" width="580" height="220" rx="26" fill="none" stroke="currentColor" stroke-width="13"/><rect x="39" y="39" width="542" height="182" rx="14" fill="none" stroke="currentColor" stroke-width="4"/><text class="w" x="310" y="158" font-size="118">PENDING</text><text class="d" x="310" y="205" font-size="27">15 Dec 2026  ·  No. 0042</text></g></svg></div><h3>Pending</h3><p>The invoice is out and you are waiting for the money. It still counts.</p><p class="ft-lcd"><span>To come in</span><b>€ 1,620.00</b></p></li>
+    <li class="stop"><div class="ft-slip" role="img" aria-label="The bottom of an invoice with a green Paid seal"><div class="r"><span>Online shop setup</span><span>24</span><span>€ 45.00</span><b>€ 1,080.00</b></div><div class="t"><span>Total</span><b>€ 1,080.00</b></div><svg class="ft-ink" viewBox="0 0 620 260" style="color:#1f8a4c" aria-hidden="true"><g filter="url(#ft-worn)"><rect x="20" y="20" width="580" height="220" rx="26" fill="none" stroke="currentColor" stroke-width="13"/><rect x="39" y="39" width="542" height="182" rx="14" fill="none" stroke="currentColor" stroke-width="4"/><text class="w" x="310" y="163" font-size="131">PAID</text><text class="d" x="310" y="205" font-size="27">15 Dec 2026  ·  No. 0042</text></g></svg></div><h3>Paid</h3><p>The money is there. Press Paid, and the € 1,080.00 leaves the sum.</p><p class="ft-lcd"><span>To come in</span><b>€ 540.00</b></p></li>
+    <li class="stop"><div class="ft-slip" role="img" aria-label="The bottom of an invoice with a blue seal that says Thank you"><div class="r"><span>Online shop setup</span><span>24</span><span>€ 45.00</span><b>€ 1,080.00</b></div><div class="t"><span>Total</span><b>€ 1,080.00</b></div><svg class="ft-ink" viewBox="0 0 620 260" style="color:#2f6fde" aria-hidden="true"><g filter="url(#ft-worn)"><rect x="20" y="20" width="580" height="220" rx="26" fill="none" stroke="currentColor" stroke-width="13"/><rect x="39" y="39" width="542" height="182" rx="14" fill="none" stroke="currentColor" stroke-width="4"/><text class="w" x="310" y="148" font-size="90">THANK YOU</text><text class="d" x="310" y="205" font-size="27">15 Dec 2026  ·  No. 0042</text></g></svg></div><h3>Your own</h3><p>Up to 18 letters, in one of six inks. You decide if it counts as settled.</p><ul class="ft-inks" aria-label="The six inks"><li><i style="background:#d8382a"></i>Red</li><li><i style="background:#2f6fde"></i>Blue</li><li><i style="background:#7a3fd0"></i>Purple</li><li><i style="background:#0f7f83"></i>Teal</li><li><i style="background:#c92f7a"></i>Pink</li><li><i style="background:#22241f"></i>Black</li></ul><p class="ft-lcd"><span>To come in</span><b>€ 540.00</b></p></li>
+  </ol>
+</div></div></section>
+
+<section class="shot multi" id="look" data-shot="look" aria-labelledby="look-h"><div class="pin"><div class="panel side-r">
+  <h2 id="look-h">It should look like you</h2>
+  <p class="lead">Set it up once for every new invoice, or change a single one.</p>
+  <ol class="bar" aria-hidden="true"><li>Logo</li><li>Template</li><li>Layout</li><li>Colors</li></ol>
+  <ol class="stops">
+    <li class="stop"><div class="ft-inv m" role="img" aria-label="An invoice with the logo on the left and a lime total"><div class="s"><div class="h"><svg class="lg" viewBox="0 0 250 60"><circle cx="30" cy="30" r="28" fill="currentColor"/><path class="k" d="M19 43V18l22 25V18" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="72" y="43" fill="currentColor">Nora Lind</text></svg><div class="n"><b>0042</b><span>Invoice</span></div></div><div class="a"><p><span>To</span><b>Hillside Coffee</b></p><p><span>Issued</span> 1 Dec 2026<br><span>Due by</span> 15 Dec 2026</p></div><div class="l hd"><span>Service</span><span>Hours</span><span>Rate</span><span>Total</span></div><div class="l"><b>Online shop setup</b><span>24</span><span>€ 45.00</span><b>€ 1,080.00</b></div><div class="tt"><span>Total</span><b>€ 1,080.00</b></div><p class="py"><span>Pay to</span><b>Nora Lind</b>Example Bank</p></div></div><h3>Your logo on every invoice</h3><p>Add it once as a PNG, JPG or SVG. No logo? Then your name stands there.</p><ul class="ft-files" aria-label="Logo files"><li>PNG</li><li>JPG</li><li>SVG</li></ul></li>
+    <li class="stop"><div class="ft-inv p" role="img" aria-label="An invoice with a lime band across the top"><div class="s"><div class="h"><svg class="lg" viewBox="0 0 250 60"><circle cx="30" cy="30" r="28" fill="currentColor"/><path class="k" d="M19 43V18l22 25V18" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="72" y="43" fill="currentColor">Nora Lind</text></svg><div class="n"><b>0042</b><span>Invoice</span></div></div><div class="a"><p><span>To</span><b>Hillside Coffee</b></p><p><span>Issued</span> 1 Dec 2026<br><span>Due by</span> 15 Dec 2026</p></div><div class="l hd"><span>Service</span><span>Hours</span><span>Rate</span><span>Total</span></div><div class="l"><b>Online shop setup</b><span>24</span><span>€ 45.00</span><b>€ 1,080.00</b></div><div class="tt"><span>Total</span><b>€ 1,080.00</b></div><p class="py"><span>Pay to</span><b>Nora Lind</b>Example Bank</p></div></div><h3>Start from a template</h3><p>This one is Portfolio, with a band of color across the top. Machine and Classic are there too.</p><ul class="ft-tpl" aria-label="Templates"><li><i class="m"></i>Machine</li><li><i class="p"></i>Portfolio</li><li><i class="c"></i>Classic</li></ul></li>
+    <li class="stop"><div class="ft-inv nv" role="img" aria-label="An invoice with a navy band and everything in it centered"><div class="s"><div class="h"><svg class="lg" viewBox="0 0 250 60"><circle cx="30" cy="30" r="28" fill="currentColor"/><path class="k" d="M19 43V18l22 25V18" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="72" y="43" fill="currentColor">Nora Lind</text></svg><div class="n"><b>0042</b><span>Invoice</span></div></div><div class="a"><p><span>To</span><b>Hillside Coffee</b></p><p><span>Issued</span> 1 Dec 2026<br><span>Due by</span> 15 Dec 2026</p></div><div class="l hd"><span>Service</span><span>Hours</span><span>Rate</span><span>Total</span></div><div class="l"><b>Online shop setup</b><span>24</span><span>€ 45.00</span><b>€ 1,080.00</b></div><div class="tt"><span>Total</span><b>€ 1,080.00</b></div><p class="py"><span>Pay to</span><b>Nora Lind</b>Example Bank</p></div></div><h3>Move things around</h3><p>Here the logo and number are centered. Letter places the address for a window envelope.</p><ul class="ft-lay" aria-label="Layouts"><li><i class="l"><u></u><s></s></i>Left</li><li><i class="c"><u></u><s></s></i>Centered</li><li><i class="r"><u></u><s></s></i>Right</li><li><i class="w"><u></u><s></s></i>Letter</li></ul></li>
+    <li class="stop"><div class="ft-inv o" role="img" aria-label="An invoice on cream paper with an orange total and the logo on the right"><div class="s"><div class="h"><svg class="lg" viewBox="0 0 250 60"><circle cx="30" cy="30" r="28" fill="currentColor"/><path class="k" d="M19 43V18l22 25V18" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="72" y="43" fill="currentColor">Nora Lind</text></svg><div class="n"><b>0042</b><span>Invoice</span></div></div><div class="a"><p><span>To</span><b>Hillside Coffee</b></p><p><span>Issued</span> 1 Dec 2026<br><span>Due by</span> 15 Dec 2026</p></div><div class="l hd"><span>Service</span><span>Hours</span><span>Rate</span><span>Total</span></div><div class="l"><b>Online shop setup</b><span>24</span><span>€ 45.00</span><b>€ 1,080.00</b></div><div class="tt"><span>Total</span><b>€ 1,080.00</b></div><p class="py"><span>Pay to</span><b>Nora Lind</b>Example Bank</p></div></div><h3>Use your own colors</h3><p>Pick the main color, the text and the paper. Here: orange on warm cream.</p><ul class="ft-col" aria-label="Colors on this invoice"><li><i style="background:#f08a3c"></i>Main</li><li><i style="background:#2b1d14"></i>Text</li><li><i style="background:#f8ecd6"></i>Paper</li></ul></li>
+  </ol>
+</div></div></section>
+
+<section class="shot" id="claude" data-shot="claude" aria-labelledby="claude-h"><div class="pin"><div class="panel side-l wide">
+  <h2 id="claude-h">Or just ask Claude</h2>
+  <p class="lead">Type one sentence. Check what comes back, and change what you like.</p>
+  <ul class="ft-asks">
+    <li><p class="q"><span>Invoice Hillside Coffee for 24 hours</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p><div class="ft-back row"><b>Hillside Coffee</b><span>24 hours</span><span>€ 45.00</span><b class="sum">€ 1,080.00</b></div></li>
+    <li><p class="q"><span>Write the mail for invoice 0042</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p><div class="ft-back mail"><b>Invoice 0042</b><span>Hello, here is the invoice for your online shop setup.</span></div></li>
+    <li><p class="q"><span>Make a template in navy with a serif font</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p><div class="ft-back tpl"><i><b>0042</b></i><span><b>Navy serif</b> is ready under Templates.</span></div></li>
+  </ul>
+  <dl class="ft-know">
+    <div><dt>Claude is optional</dt><dd>You need your own Claude API key. Each request costs a little on your Claude account. Changes to an invoice can be undone.</dd></div>
+    <div><dt>What is sent to Anthropic</dt><dd>The invoice or mail you work on, and names of customers and contacts. From the home screen also a short list of invoices. Never your saved bank details.</dd></div>
+  </dl>
+</div></div></section>
+
+<section class="shot" id="safe" data-shot="safe" aria-labelledby="safe-h"><div class="pin"><div class="panel side-r">
+  <h2 id="safe-h">Your records stay with you</h2>
+  <p class="lead">Your invoices, customers and bank accounts are saved on your computer.</p>
+  <div class="ft-file"><div class="ft-tabs" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i></div><dl><div><dt>Kept in</dt><dd>One file on your computer</dd></div><div><dt>Internet</dt><dd>Not needed, except to ask Claude</dd></div><div><dt>Account</dt><dd>None</dd></div><div><dt>Copies</dt><dd>The last 14 days you used it</dd></div><div><dt>Backup</dt><dd>Save it as a file, open it when you need it</dd></div></dl></div>
+</div></div></section>
+
+<section class="shot dl" id="download" data-shot="download" style="--len:1.9" aria-labelledby="download-h"><div class="pin"><div class="panel duo">
+  <div class="dl-card dl-mac">
+    <h2 id="download-h">Get Invoicer for your&nbsp;Mac</h2>
+    <p class="dl-phone"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h14v10H5zM2.5 19h19"/></svg><span>You are on a phone or tablet. Invoicer runs on a Mac, so open this page there to download it.</span></p>
+    <div class="dl-who">
+      <img src="assets/icon/icon-256.png" width="64" height="64" alt="">
+      <div><h3>Mac</h3><p>Apple Silicon (M1 or newer)<br>macOS 13 or newer</p></div>
+      <p class="dl-this"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>This computer</p>
+    </div>
+    <p class="dl-intel">This Mac seems to have an Intel chip. This version needs a Mac with Apple Silicon (M1 or newer).</p>
+    <!-- RELEASE: file name, version, size and SHA-256 change with every new version -->
+    <a class="b go" href="downloads/Invoicer_1.0.0_aarch64.dmg" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20.5h15"/></svg>Download for Mac</a>
+    <dl class="dl-facts">
+      <div><dt>Version</dt><dd>1.0.0</dd></div>
+      <div><dt>Size</dt><dd>5.5 MB</dd></div>
+      <div class="dl-file"><dt>File</dt><dd>Invoicer_1.0.0_aarch64.dmg</dd></div>
+    </dl>
+    <details class="dl-sha"><summary>Check the file (SHA-256)</summary>
+      <div><code>e31d57d5690d8f5b5e46322fd1762e3083e5ff3563aa81a0be15cb0c047494ef</code>
+      <p>This is the file’s fingerprint. If your copy has the same one, it arrived unchanged. You do not need it to install.</p></div>
+    </details>
+    <!-- /RELEASE -->
+  </div>
+  <div class="dl-card dl-more">
+    <div class="dl-win">
+      <h3>Windows</h3>
+      <p class="dl-soon">Coming soon</p>
+      <p>The Windows version is not ready yet. For now, Invoicer is for Mac.</p>
+    </div>
+    <div class="dl-try">
+      <h3>Try it first</h3>
+      <p>Use Invoicer in your browser with sample invoices. Nothing is saved.</p>
+      <a class="b" href="demo/index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Try the demo</a>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="sheet inst" id="install" aria-labelledby="install-h"><div class="in">
+  <header class="inst-head">
+    <h2 id="install-h">Install it in four steps</h2>
+    <p class="lead">Step 3 is only for the first start. After that, Invoicer opens like any other app.</p>
+  </header>
+  <ol class="inst-steps">
+    <li class="inst-step">
+      <span class="inst-n" aria-hidden="true">1</span>
+      <div class="inst-txt"><h3>Open the file</h3><p>Open your Downloads folder and double-click the file you downloaded.</p></div>
+      <figure class="inst-pic"><div class="pc-file" role="img" aria-label="The downloaded file, Invoicer_1.0.0_aarch64.dmg, selected in the Downloads folder.">
+        <span class="pc-title">Downloads</span>
+        <span class="pc-row"><svg viewBox="0 0 40 48"><path d="M5 1.5h21L38 13v31a2.5 2.5 0 0 1-2.5 2.5H5A2.5 2.5 0 0 1 2.5 44V4A2.5 2.5 0 0 1 5 1.5z" fill="#fff" stroke="#b9b7aa"/><path d="M26 1.5V13h12z" fill="#e6e4d9" stroke="#b9b7aa" stroke-linejoin="round"/><path d="M11.5 20h13l4 6H15.5z" fill="#a8e84f"/><path d="M15.5 26h13l-4 6h-13z" fill="#6ea82e"/><path d="M11.5 32h13l4 6H15.5z" fill="#a8e84f"/></svg><b>Invoicer_1.0.0_aarch64.dmg</b><i>5.5 MB</i></span>
+        <svg class="pc-ptr" viewBox="0 0 24 24"><path d="M5 2.5v16.2l4.3-3.9 2.7 6.2 3-1.3-2.7-6.1h5.9z"/></svg>
+      </div></figure>
+    </li>
+    <li class="inst-step">
+      <span class="inst-n" aria-hidden="true">2</span>
+      <div class="inst-txt"><h3>Drag Invoicer onto Applications</h3><p>A green window opens. Drag the Invoicer icon onto the Applications folder next to it. Then close the window.</p></div>
+      <figure class="inst-pic"><div class="pc-win" role="img" aria-label="The window that opens. It says: Install Invoicer, drag Invoicer onto Applications. The Invoicer icon is on the left, the Applications folder on the right, with an arrow between them.">
+        <span class="pc-bar"><i></i><i></i><i></i><b>Invoicer</b></span>
+        <span class="pc-dmg">
+          <b class="t">Install Invoicer</b><b class="s">Drag Invoicer onto Applications</b>
+          <img src="assets/icon/icon-256.png" width="128" height="128" loading="lazy" alt="">
+          <svg class="a" viewBox="0 0 88 52"><path d="M4 26h78M60 4l22 22-22 22"/></svg>
+          <svg class="f" viewBox="0 0 128 104"><path d="M4 16a9 9 0 0 1 9-9h29a9 9 0 0 1 6.6 2.9l5 5.2A9 9 0 0 0 60.2 18H115a9 9 0 0 1 9 9v64a9 9 0 0 1-9 9H13a9 9 0 0 1-9-9z" fill="#4f9fd0"/><path d="M4 35a7 7 0 0 1 7-7h106a7 7 0 0 1 7 7v56a9 9 0 0 1-9 9H13a9 9 0 0 1-9-9z" fill="#7cc3ea"/><path d="M50 80 64 47l14 33M54.5 70h19" fill="none" stroke="#3b86b5" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="l l1">Invoicer</span><span class="l l2">Applications</span>
+        </span>
+      </div></figure>
+    </li>
+    <li class="inst-step">
+      <span class="inst-n" aria-hidden="true">3</span>
+      <div class="inst-txt"><h3>Allow it once</h3>
+        <p>Open Invoicer from Applications. The first time, your Mac blocks it.</p>
+        <ul class="inst-sub">
+          <li>Close the message with <b>Done</b>, not Move to Trash. On older versions of macOS the button is called OK or Cancel.</li>
+          <li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down and click <b>Open Anyway</b>.</li>
+          <li>Confirm, with your Mac’s password if it asks.</li>
+        </ul>
+        <p class="inst-why"><b>Why this happens.</b> Invoicer is not signed with an Apple Developer certificate, so Apple has not checked it. Your Mac asks you to decide.</p>
+      </div>
+      <figure class="inst-pic pc-two">
+        <div class="pc-msg" role="img" aria-label="The message from macOS, simplified: Invoicer was not opened, because Apple could not check it. Two buttons: Move to Trash, and Done. Done is marked.">
+          <span class="pc-app"><img src="assets/icon/icon-256.png" width="56" height="56" loading="lazy" alt=""><svg viewBox="0 0 24 24"><path d="M12 3 22.5 21h-21z" fill="#f5c542" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.6v.1" stroke="#0d0d0c" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+          <b>Invoicer was not opened</b><span>Apple could not check this app.</span>
+          <span class="pc-btns"><i>Move to Trash</i><i class="on">Done</i></span>
+        </div>
+        <div class="pc-set" role="img" aria-label="System Settings, Privacy and Security: a row says that Invoicer was blocked, with the button Open Anyway.">
+          <span class="pc-bar"><i></i><i></i><i></i><b>Privacy &amp; Security</b></span>
+          <span class="pc-sec">Security</span>
+          <span class="pc-allow"><span>Invoicer was blocked to protect your Mac.</span><i>Open Anyway<svg class="pc-ptr" viewBox="0 0 24 24"><path d="M5 2.5v16.2l4.3-3.9 2.7 6.2 3-1.3-2.7-6.1h5.9z"/></svg></i></span>
+        </div>
+      </figure>
+    </li>
+    <li class="inst-step">
+      <span class="inst-n" aria-hidden="true">4</span>
+      <div class="inst-txt"><h3>Enter your details</h3><p>Type your name, address and bank account. They go on your invoices, and you can change them later. Did you use Invoicer before? Click <b>Open a backup file</b> instead.</p></div>
+      <figure class="inst-pic"><div class="pc-room" role="img" aria-label="The first screen of Invoicer: Welcome to Invoicer, with the button Open a backup file, boxes for name, email, phone, street, city and bank, and a Start button.">
+        <span class="pc-hello">
+          <span class="h"><b>Welcome to Invoicer</b><i>Open a backup file</i></span>
+          <span class="p">These details go on your invoices. You can change them later in Settings.</span>
+          <span class="f w"><span>Your name or company</span><i class="now">Nora Lind</i></span>
+          <span class="f"><span>Email</span><i></i></span><span class="f"><span>Phone</span><i></i></span>
+          <span class="f"><span>Street</span><i></i></span><span class="f"><span>Postcode and city</span><i></i></span>
+          <span class="f"><span>Account holder</span><i>Nora Lind</i></span><span class="f"><span>Bank</span><i>Example Bank</i></span>
+          <span class="go">Start</span>
+        </span>
+      </div></figure>
+    </li>
+  </ol>
+</div></section>
+
+<section class="sheet faq" id="faq" aria-labelledby="faq-h"><div class="in faq-in">
+  <header class="faq-head">
+    <h2 id="faq-h">Questions</h2>
+    <p class="lead">Short answers about Invoicer 1.0.</p>
+    <a class="b" href="demo/index.html">Try the demo</a>
+  </header>
+  <div class="faq-list">
+    <details class="q"><summary>Is my data sent anywhere?</summary><div class="a"><p>No. Your invoices, customers and bank details are kept in one file on your computer. There is no account, and Invoicer works offline. Something leaves your Mac only when you send a mail or ask Claude for help.</p></div></details>
+    <details class="q"><summary>Do I need Claude?</summary><div class="a"><p>No. You can make, stamp and send invoices without it. If you want Claude to help, add your own Claude API key from platform.claude.com in Settings. Each request costs a little on your Claude account.</p></div></details>
+    <details class="q"><summary>What does Claude see?</summary><div class="a"><p>The invoice or mail you are working on, and the names of your customers and contacts. When you ask from the home screen, it also gets a short list of your invoices. This goes to Anthropic, the company that makes Claude. Your saved bank details are never sent.</p></div></details>
+    <details class="q"><summary>How do I send an invoice?</summary><div class="a"><p>Open the invoice and click <b>Write the mail</b>. Choose a ready text and change what you like. The mail then opens in your Mac’s mail app with the PDF attached. You read it once more and press send yourself.</p></div></details>
+    <details class="q"><summary>Can I use my own logo and colors?</summary><div class="a"><p>Yes. Add your logo in Settings as a PNG, JPG or SVG file. For each design you can change the main color, the text color and the paper color. There are three templates and four layouts to start from.</p></div></details>
+    <details class="q"><summary>Can I use more than one bank account or currency?</summary><div class="a"><p>Yes. Add as many bank accounts as you need, each with its own extra fields, and choose one for each invoice. The currency can be different on each invoice too.</p></div></details>
+    <details class="q"><summary>How do I move to a new Mac?</summary><div class="a"><p>On the old Mac, open Settings and click <b>Save a backup file</b>. Copy that file to the new Mac and install Invoicer there. On the first screen, click <b>Open a backup file</b>. If you use Claude, add your API key again, because it is never in a backup.</p></div></details>
+    <details class="q"><summary>Why does my Mac show a warning?</summary><div class="a"><p>Invoicer is not signed with an Apple Developer certificate, so Apple has not checked it and your Mac blocks it the first time. To open it, go to System Settings, then Privacy &amp; Security, and click <b>Open Anyway</b>. <a href="#install">The install steps</a> show how.</p></div></details>
+    <details class="q"><summary>Is there a Windows version?</summary><div class="a"><p>Not yet. It is coming soon, but there is no date. Invoicer 1.0 needs a Mac with Apple Silicon (M1 or newer) and macOS 13 or newer. You can <a href="demo/index.html">try the demo</a> in your browser on any computer.</p></div></details>
+    <details class="q"><summary>How do I update?</summary><div class="a"><p>Download the new version from this page and drag it onto Applications, over the old one. Your data stays, because it is kept outside the app. If your Mac shows the warning again, repeat step 3 of the install steps.</p></div></details>
+  </div>
+</div></section>
+
+</main>
+<footer class="foot"><div class="foot-in">
+  <!-- sajaath.com: the Trustpilot review request -->
+  <div class="tp-ask">
+    <p><b>Invoicer is free.</b> If it helps you, a review on Trustpilot is the one thing I ask for. It takes a minute.</p>
+    <a class="tp-btn" href="https://www.trustpilot.com/evaluate/sajaath.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.6l2.5 7.6h8L16 13.9l2.5 7.6L12 16.8l-6.5 4.7L8 13.9 1.5 9.2h8z"/></svg><span>Rate it on Trustpilot</span></a>
+  </div>
+  <p class="foot-by"><img src="assets/logo/sajaath-logo-primary-light.svg" width="111" height="36" alt="Sajaath" loading="lazy"><span>© 2026 Sajaath</span></p>
+  <nav class="foot-nav" aria-label="Footer"><a href="demo/index.html">Try the demo</a><a href="#top">Back to top</a><a href="https://sajaath.com/">sajaath.com</a></nav>
+  <p class="foot-lic">Fonts: Albert Sans and Bricolage Grotesque, under the SIL Open Font License. Movement by <a href="LICENSES/gsap-NOTICE.txt">GSAP</a> and <a href="LICENSES/three.js-LICENSE.txt">three.js</a>.</p>
+</div></footer>
+</body>
+</html>

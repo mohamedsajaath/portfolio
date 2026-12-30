@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src data:; manifest-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050a0f">
+<title>LaundroCare versions: what is new, and how to update</title>
+<link rel="canonical" href="https://sajaath.com/laundrocare/versions.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Sajaath Mohamed">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sajaath Mohamed">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="LaundroCare versions: what is new, and how to update">
+<meta property="og:description" content="Every version of LaundroCare, newest first: what is new in each one, and how to update from 1.0. Download the newest version.">
+<meta property="og:url" content="https://sajaath.com/laundrocare/versions.html">
+<meta property="og:image" content="https://sajaath.com/laundrocare/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The LaundroCare window.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LaundroCare versions: what is new, and how to update">
+<meta name="twitter:description" content="Every version of LaundroCare, newest first: what is new in each one, and how to update from 1.0. Download the newest version.">
+<meta name="twitter:image" content="https://sajaath.com/laundrocare/assets/og.jpg">
+<meta name="description" content="Every version of LaundroCare, newest first: what is new in each one, and how to update from 1.0. Download the newest version.">
+<!-- tab icons: logo 2 (see README), as on index.html. The PNG is for browsers without SVG icons. -->
+<link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon/icon-180.png">
+<!-- the fonts are inside css/fonts.css (data: addresses), so they load from file:// too. css/site.css gives the
+     top bar, the buttons, the aura and the glass; css/versions.css adds only what this page needs. -->
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/versions.css">
+<!-- js/versions.js runs at once: it only sets classes on <html>. GSAP (js/vendor/gsap.min.js) is fetched by it
+     only when movement is welcome, for the gentle reveals. No three.js on this page. -->
+<script src="js/versions.js"></script>
+</head>
+<body class="vp">
+<a class="skip" href="#main">Skip to the content</a>
+
+<!-- TOP BAR: the same as index.html. Its links go to the sections of index.html; Download goes to its download card. -->
+<header class="top" id="top">
+  <a class="brand" href="index.html">
+    <!-- LOGO: logo 2, the LC monogram, in its version for dark backgrounds (see README) -->
+    <img class="logo" src="assets/logo/mark.svg" width="34" height="34" alt="">
+    <span><b>LaundroCare</b><span>For laundry shops</span></span>
+  </a>
+  <nav class="keys" aria-label="LaundroCare pages">
+    <a class="key" href="index.html#order">What it does</a>
+    <a class="key" href="index.html#install">How to install</a>
+    <a class="key" href="index.html#faq">Questions</a>
+  </nav>
+  <div class="acts">
+    <a class="pill ghost" href="demo/index.html">Try the demo</a>
+    <a class="pill go" href="index.html#download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 17v3.5h16V17"/></svg>Download</a>
+  </div>
+</header>
+
+<!-- the aura of the plain page (css/site.css), only decoration -->
+<div class="world" aria-hidden="true">
+  <div class="aura-css"><i></i><i></i><i></i></div>
+</div>
+
+<main id="main">
+
+  <!-- The page's title. Elements marked data-rv come in gently (js/versions.js), only when movement is welcome. -->
+  <header class="v-head">
+    <div class="wrap">
+      <p class="eyebrow" data-rv>Versions</p>
+      <h1 data-rv>Every version of LaundroCare, <span class="soft">newest first.</span></h1>
+      <p class="lead" data-rv>What is new in each version, and how to update. LaundroCare does not update itself: a new version is downloaded from this website.</p>
+    </div>
+  </header>
+
+  <!-- THE TIMELINE: one glass card per version, newest first. To add a version, see README "The versions page":
+       a new card goes at the top, and the card that was newest loses its download and its "Latest" label. -->
+  <section class="v-line" aria-label="Versions, newest first">
+    <div class="wrap">
+      <ol class="tl">
+
+        <!-- VERSION 1.2: the newest, so it has the "Latest" label and the download -->
+        <li class="rel new" id="v1-2">
+          <span class="node" aria-hidden="true" data-rv><b>1.2</b></span>
+          <article class="vcard" aria-labelledby="v12-h" data-rv>
+            <div class="vtop">
+              <div class="vsum">
+                <p class="latest"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.7 5.8 5.8 1.7-5.8 1.7L12 18.5l-1.7-5.8L4.5 11l5.8-1.7z"/></svg>Latest</p>
+                <h2 id="v12-h">LaundroCare <span class="acc">1.2</span></h2>
+                <p class="lead">Your own currency, an extra charge on an order, and a receipt page with your logo. A phone can now hand an order over.</p>
+                <p class="needs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>For Macs with Apple Silicon (M1 or newer) and macOS 12.3 or newer.</p>
+                <div class="winsoon">
+                  <span class="pc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20.5h6M12 16.5v4"/></svg></span>
+                  <p><b>Windows</b> <span class="soon">Coming soon</span><br>The Windows version, for Windows 10 and 11, is on its way. Until then, LaundroCare is for Mac.</p>
+                </div>
+              </div>
+              <div class="vget" role="group" aria-labelledby="get12-h">
+                <h3 class="sr" id="get12-h">Download LaundroCare 1.2</h3>
+                <p class="handheld">
+                  <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20.5h6M12 16.5v4"/></svg>
+                  <span>You are on a phone or tablet. LaundroCare runs on the shop’s computer, so open this page there to download it.</span>
+                </p>
+                <!-- ===== RELEASE 1.2 =====
+                     Only the build knows these values. Filled on 30 December 2026 from the built DMG (built on 22 December 2026):
+                     - the date: the day the DMG was built
+                     - Size: as on index.html, bytes divided by 1,000,000 (11,327,488 bytes is 11.3 MB)
+                     - SHA-256: the 64 letters of `shasum -a 256 downloads/LaundroCare_1.2.1_aarch64.dmg`
+                     The file name and version are those of the DMG (its app is 1.2.1), the same as on index.html. -->
+                <p class="when"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg><time datetime="2026-12-22">22 December 2026</time></p>
+                <a class="big go" href="downloads/LaundroCare_1.2.1_aarch64.dmg" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 17v3.5h16V17"/></svg>Download for Mac</a>
+                <dl class="facts">
+                  <div><dt>Version</dt><dd>1.2.1</dd></div>
+                  <div><dt>Size</dt><dd>11.3 MB</dd></div>
+                  <div class="file"><dt>File</dt><dd>LaundroCare_1.2.1_aarch64.dmg</dd></div>
+                  <div class="sha"><dt>SHA-256</dt><dd><code>2e5ecd081b94e1be83ba990093f3e25fd62d83dd4137c8606d7943f475e85dac</code></dd></div>
+                </dl>
+                <!-- ===== /RELEASE 1.2 ===== -->
+                <p class="check">The SHA-256 is for checking the file. You can ignore it.</p>
+                <p class="intel">This Mac seems to have an Intel chip. This version needs a Mac with Apple Silicon (M1 or newer).</p>
+              </div>
+            </div>
+
+            <!-- 1.2: WHAT IS NEW (true of 1.2: the app's PLAN.md, "Version 1.2", and its README, "Updating to 1.2") -->
+            <section class="vnew">
+              <h3 id="new12-h">What is new</h3>
+              <ul class="vtiles">
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M14.8 9.2c-.5-.9-1.5-1.4-2.8-1.4-1.7 0-2.9.8-2.9 2.1 0 3 5.9 1.2 5.9 4.3 0 1.3-1.3 2.1-3 2.1-1.4 0-2.5-.6-3-1.5M12 6v1.8M12 16.3V18"/></svg></span><div><h4>Your currency</h4><p>Choose the shop’s currency at the first start. You can change it later in Settings.</p></div></li>
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><div><h4>Extra charge</h4><p>Add an <b>Extra charge</b> to an order when the work needs it. It shows on the order and on the receipt.</p></div></li>
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h11v18l-2.75-1.8L12 21l-2.75-1.8L6.5 21z"/><path d="M9.5 8h5M9.5 12h5"/></svg></span><div><h4>The receipt has its own page</h4><p>In Settings, <b>Receipt</b> is now a page of its own. Add your shop’s logo and choose the paper: <b>80 mm roll</b>, <b>58 mm roll</b> or <b>A4 page</b>.</p></div></li>
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg></span><div><h4>Hand over on the phone</h4><p>A phone can now <b>Hand over</b> an order, note that the customer paid, and send the receipt with WhatsApp.</p></div></li>
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg></span><div><h4>Order numbers</h4><p>The <b>To wash</b> and <b>Ready</b> lists now show each order’s number.</p></div></li>
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><h4>Order history</h4><p><b>Order history</b> in Settings lists what was changed, with <b>Undo</b>.</p></div></li>
+              </ul>
+              <p class="fine">1.2.1 is 1.2 with one fix: a chosen logo no longer covers the words under it on the Receipt page.</p>
+            </section>
+
+            <!-- 1.2: HOW TO UPDATE FROM 1.1 (the app's README, "Updating to 1.2") -->
+            <section class="vup">
+              <h3 id="up12-h">How to update from 1.1</h3>
+              <ol class="vsteps">
+                <li data-rv><span class="sn" aria-hidden="true">1</span><p><b>Make a safe copy first.</b> Open Settings, press <b>Make a copy</b>, then <b>Make a copy now</b>.</p></li>
+                <li data-rv><span class="sn" aria-hidden="true">2</span><p><b>Download 1.2</b> above. Quit LaundroCare (<span class="nw">Command-Q</span>), then open the file and drag LaundroCare onto Applications. When the Mac asks, press <b>Replace</b>.</p></li>
+                <li data-rv><span class="sn" aria-hidden="true">3</span><p><b>Open LaundroCare.</b> If macOS shows the warning again, follow steps 2 and 3 of <a href="index.html#install">How to install</a>.</p></li>
+                <li data-rv><span class="sn" aria-hidden="true">4</span><p><b>Update every computer on the same day.</b> A second computer on 1.2 hides the new parts until the main computer is on 1.2 too. On each phone, open the phone page again or reload it.</p></li>
+              </ol>
+              <div class="vkeep" data-rv>
+                <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.2"/></svg></span>
+                <div>
+                  <h4>Your records stay</h4>
+                  <p>The first time 1.2 opens, it brings them up to date by itself. Just before, it keeps a copy of them as they were, named “laundrocare before update” with the date and time, next to them in LaundroCare’s folder on this Mac. After the update, 1.1 cannot open the records any more.</p>
+                  <p class="fine">Printing on A4 paper: 1.2 prints on an 80 mm roll until you choose <b>A4 page</b> once, in Settings, on the Receipt page, under Paper.</p>
+                </div>
+              </div>
+            </section>
+
+          </article>
+        </li>
+
+        <!-- VERSION 1.1: replaced, so no download -->
+        <li class="rel old" id="v1-1">
+          <span class="node" aria-hidden="true" data-rv><b>1.1</b></span>
+          <article class="vcard" aria-labelledby="v11-h" data-rv>
+            <div class="vtop">
+              <div class="vsum">
+                <h2 id="v11-h">LaundroCare <span class="acc">1.1</span></h2>
+                <p class="lead">Phones and a second computer work together on the shop’s own Wi-Fi. And you can change an order.</p>
+                <p class="needs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>For Macs with Apple Silicon (M1 or newer) and macOS 12.3 or newer.</p>
+              </div>
+              <div class="vget gone">
+                <p class="when"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg><time datetime="2026-12-20">20 December 2026</time></p>
+                <h3 class="replaced"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 16V8.5M8.5 11.5 12 8l3.5 3.5"/></svg>Replaced by 1.2</h3>
+                <p>No download. Only the newest version can be downloaded: once 1.2 has brought a shop’s records up to date, 1.1 cannot open them any more.</p>
+              </div>
+            </div>
+
+            <!-- 1.1: WHAT IS NEW (true of 1.1: release-1.1-dec19.md "What 1.1 is"; see the hand-off for each source) -->
+            <section class="vnew">
+              <h3 id="new11-h">What was new</h3>
+              <ul class="vtiles">
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg></span><div><h4>Phones and tablets</h4><p>Turn on <b>Allow phones</b> in Settings, under <b>Use on your phone</b>. A phone scans the code on the computer, with nothing to install. Up to 10 at once.</p></div></li>
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg></span><div><h4>What workers see</h4><p>The phone shows <b>To wash</b> and <b>Ready</b>, with <b>Start washing</b>, <b>It is ready</b> and <b>Send message</b>, which opens WhatsApp with the message filled in. Only open orders. A phone shows what a customer still has to pay, but never what the shop earned.</p></div></li>
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="12.5" height="9" rx="1.2"/><path d="M6 17.5h4.5M8.25 13.5v4"/><rect x="16" y="7.5" width="6" height="9.5" rx="1.2"/></svg></span><div><h4>A second computer</h4><p>Join it with an 8-digit code. Both computers show the same orders and customers, and both can add orders at the same time. On the main computer, choose <b>Everything</b> or <b>Orders only</b> for the second one. Orders only hides earnings, prices and settings.</p></div></li>
+                <li data-rv><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9a2.83 2.83 0 0 0-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg></span><div><h4>Edit order</h4><p>Open an order and press <b>Edit order</b> to change it. A message with <b>Undo</b> shows, and the change keeps what it replaced. <b>Cancel order</b> is now called <b>Delete order</b>. A deleted order is kept, and <b>Undo</b> in the message brings it back.</p></div></li>
+              </ul>
+              <p class="vwifi" data-rv><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.6a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01"/></svg><span><b>Only your shop’s Wi-Fi.</b> Phones and computers connect over the shop’s own Wi-Fi, never the internet, so everything stays in your shop. It is all off until you turn it on, and a change shows on the other screens within a few seconds.</span></p>
+              <p class="fine">The main computer keeps the records, so keep it on, with LaundroCare open. WhatsApp uses the phone’s own internet to send a message. On macOS 15 and newer, the second computer asks once to allow LaundroCare to find devices on the local network: press <b>Allow</b>.</p>
+            </section>
+
+            <!-- 1.1: HOW TO UPDATE FROM 1.0 (what is kept: src-tauri/src/db.rs, open_with, version and beside) -->
+            <section class="vup">
+              <h3 id="up11-h">How to update from 1.0</h3>
+              <ol class="vsteps">
+                <li data-rv><span class="sn" aria-hidden="true">1</span><p><b>Make a safe copy first.</b> Open Settings, press <b>Make a copy</b>, then <b>Make a copy now</b>.</p></li>
+                <li data-rv><span class="sn" aria-hidden="true">2</span><p><b>Download 1.1</b> above. Quit LaundroCare (<span class="nw">Command-Q</span>), then open the file and drag LaundroCare onto Applications. When the Mac asks, press <b>Replace</b>.</p></li>
+                <li data-rv><span class="sn" aria-hidden="true">3</span><p><b>Open LaundroCare.</b> If macOS shows the warning again, follow steps 2 and 3 of <a href="index.html#install">How to install</a>.</p></li>
+              </ol>
+              <div class="vkeep" data-rv>
+                <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.2"/></svg></span>
+                <div>
+                  <h4>Your records stay</h4>
+                  <p>They are kept apart from the app. The first time 1.1 opens, it brings them up to date by itself. Just before, it keeps a copy of them as they were, named “laundrocare before update” with the date and time, next to them in LaundroCare’s folder on this Mac.</p>
+                  <p class="fine">For whoever looks after the computer: that folder is <code>~/Library/Application Support/com.sajaath.laundrocare</code>.</p>
+                </div>
+              </div>
+            </section>
+
+          </article>
+        </li>
+
+        <!-- VERSION 1.0: replaced, so no download (why: src-tauri/src/db.rs, version(), since 1.0) -->
+        <li class="rel old" id="v1-0">
+          <span class="node" aria-hidden="true" data-rv><b>1.0</b></span>
+          <article class="vcard" aria-labelledby="v10-h" data-rv>
+            <div class="vtop">
+              <div class="vsum">
+                <h2 id="v10-h">LaundroCare <span class="acc">1.0</span></h2>
+                <p class="lead">The first version.</p>
+                <p class="needs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>For Macs with Apple Silicon (M1 or newer) and macOS 12.3 or newer.</p>
+              </div>
+              <div class="vget gone">
+                <p class="when"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg><time datetime="2026-12-19">19 December 2026</time></p>
+                <h3 class="replaced"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 16V8.5M8.5 11.5 12 8l3.5 3.5"/></svg>Replaced by 1.1</h3>
+                <p>No download. Only the newest version can be downloaded: once 1.1 has brought a shop’s records up to date, 1.0 cannot open them any more.</p>
+              </div>
+            </div>
+            <section class="vhad">
+              <h3 id="had10-h">What it had</h3>
+              <ul class="ticks">
+                <li>A new order in four short steps: Customer, Wash, Kilos and Pay.</li>
+                <li>Prices worked out by weight, or by the piece for dry cleaning.</li>
+                <li>The To wash and Ready lists. Clothes not collected by their ready day are marked Late.</li>
+                <li>What you earned today, in the last 7 days and this month, and who still has to pay.</li>
+                <li>Printed receipts, and a monthly report for Excel.</li>
+                <li>A safe copy on a USB drive or in a folder.</li>
+                <li>One computer at the counter, with no internet and no account needed.</li>
+              </ul>
+            </section>
+          </article>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER: the same as index.html. This page uses GSAP but not three.js, so only GSAP is named. -->
+<footer class="foot" id="foot">
+  <div class="wrap">
+    <p class="by"><img src="assets/sajaath-logo-white.svg" width="105" height="34" alt="Sajaath" loading="lazy" decoding="async"><span>© 2026 Sajaath</span></p>
+    <p class="lic"><a href="https://sajaath.com/">sajaath.com</a> · <a href="index.html">LaundroCare home</a> · Font: Sora, under the <span class="nw"><a href="LICENSES/sora-OFL.txt">SIL Open Font License 1.1</a>.</span> Movement by <span class="nw"><a href="LICENSES/gsap-NOTICE.txt">GSAP</a>.</span></p>
+  </div>
+</footer>
+</body>
+</html>

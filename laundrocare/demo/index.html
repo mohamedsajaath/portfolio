@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src data:; manifest-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#050a0f">
+<title>Try LaundroCare: a demo with sample data</title>
+<meta name="robots" content="noindex, follow">
+<meta name="description" content="Try LaundroCare in your browser with a sample laundry shop. Nothing is saved.">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- the fonts are inside fonts.css, so they load from file:// too -->
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="opening">
+<!-- The demo bar, in the website's look and font. The app below keeps its own font, Albert Sans. -->
+<header class="dbar">
+  <p class="dbar-say"><img src="assets/icon-64.png" width="28" height="28" alt=""><span><b>Demo</b> with sample data. Nothing is saved.</span></p>
+  <nav class="dbar-links" aria-label="Demo">
+    <a class="dbtn ghost" href="../index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to LaundroCare</a>
+    <!-- RELEASE: the same file as the Download link in ../index.html. When the version changes, change it here too. -->
+    <a class="dbtn go" href="../downloads/LaundroCare_1.2.1_aarch64.dmg" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 17v3.5h16V17"/></svg>Download for Mac</a>
+  </nav>
+</header>
+<!-- Narrower than about 1000 pixels (a phone), this note stands in place of the demo. -->
+<section class="dnote" aria-labelledby="dnote-h">
+  <img src="assets/icon-256.webp" width="64" height="64" alt="" loading="lazy">
+  <h1 id="dnote-h">The demo is made for a computer screen</h1>
+  <p>LaundroCare runs on the shop’s computer. Open this page on a computer to try it with sample data.</p>
+  <a class="dbtn ghost" href="../index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to LaundroCare</a>
+</section>
+<!-- The app: the approved design with its sample data, without the parts that are not in version 1.0. -->
+<div class="app" id="app">
+<div class="scene still" id="scene">
+  <img id="still-home" src="assets/home.webp" alt=""><img id="still-order" src="assets/order.webp" alt="">
+  <!-- preload="none": a film is fetched only when it plays; with reduced motion or on a phone, never -->
+  <video id="v-intro" src="assets/intro.mp4" muted playsinline preload="none"></video>
+  <video id="v-home" src="assets/home.mp4" muted playsinline loop preload="none"></video>
+  <video id="v-go" src="assets/go.mp4" muted playsinline preload="none"></video>
+  <video id="v-order" src="assets/order.mp4" muted playsinline loop preload="none"></video>
+  <video id="v-back" src="assets/back.mp4" muted playsinline preload="none"></video>
+  <div class="on3d led num" id="l-home"><div></div></div><div class="on3d led num" id="l-order"><div></div></div>
+  <div class="on3d glass" id="g-home"><button class="port" data-a="door" aria-label="New order"><i class="halo"></i><i class="halo"></i><span class="orb"><i></i><svg viewBox="0 0 400 400"><rect x="189" y="110" width="22" height="180" rx="11"/><rect x="110" y="189" width="180" height="22" rx="11"/></svg></span></button></div>
+  <div class="on3d glass" id="g-order" aria-hidden="true"></div>
+</div>
+<div class="veil"></div>
+<div class="panel" id="panel"></div>
+<main class="stage" id="stage"></main>
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+</div>
+<script src="demo.js"></script>
+</body>
+</html>

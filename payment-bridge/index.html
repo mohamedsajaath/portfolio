@@ -10,7 +10,9 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    // no tracking on a local preview, so test visits stay out of the data
+    var NO_TRACK = /^(localhost|127\.0\.0\.1|)$/.test(location.hostname);
+    if (!NO_TRACK) (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-M9G8R5TB');
   </script>
@@ -306,8 +308,8 @@
   </script>
   <script src="../assets/systems/systems.js" defer></script>
   <!-- Drip, the site chatbot. Answers live in assets/chatbot/drip-knowledge.js -->
-  <script src="../assets/chatbot/drip-knowledge.js" defer></script>
-  <script src="../assets/chatbot/drip.js" defer></script>
+  <script src="../assets/chatbot/drip-knowledge.js?v=4" defer></script>
+  <script src="../assets/chatbot/drip.js?v=2" defer></script>
 </body>
 
 </html>

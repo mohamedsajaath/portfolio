@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invoicer demo</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://sajaath.com/invoicer/">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="assets/screens.css">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="demo.css">
+<script src="assets/fonts.js"></script>
+</head>
+<body>
+<canvas id="stage" aria-label="An invoice machine on a sunlit desk with an invoice printed, and three rubber stamps"></canvas>
+
+<header class="bar">
+  <div class="brand ui-top"><img src="assets/invoicer-icon.svg" alt=""><div><b>Invoicer</b><span>Print, stamp, send.</span></div></div>
+  <nav class="keys ui-left" aria-label="Main">
+    <button class="key" data-next="Find"><svg class="i"><use href="#find"/></svg>Find</button>
+    <button class="key" data-next="Invoices"><svg class="i"><use href="#doc"/></svg>Invoices</button>
+    <button class="key" data-next="Customers"><svg class="i"><use href="#who"/></svg>Customers</button>
+    <button class="key" data-next="Templates"><svg class="i"><use href="#look"/></svg>Templates</button>
+  </nav>
+  <div class="right ui-top"><div class="read"><span>To come in</span><b id="due"></b><b id="duemore"></b></div></div>
+</header>
+<div id="screens"></div>
+
+<button class="hot" id="plus" aria-label="New invoice"></button>
+<div id="tags">
+  <button class="hot" id="sheet" aria-label="Open this invoice"><span>Open</span></button>
+  <div class="hot" id="pick"><button id="pprev" aria-label="Newer invoice"><svg class="i"><use href="#cl"/></svg></button><button id="pnow" aria-haspopup="true" aria-expanded="false"></button><button id="pnext" aria-label="Older invoice"><svg class="i"><use href="#cr"/></svg></button><div id="plist" hidden></div></div>
+  <button class="hot tag" data-seal="none" aria-pressed="false">No seal</button>
+  <button class="hot tag" data-seal="paid" aria-pressed="false"><i style="background:#1f8a4c"></i>Paid</button>
+  <button class="hot tag" data-seal="pending" aria-pressed="false"><i style="background:#d98a00"></i>Pending</button>
+  <button class="hot tag" id="own" data-seal="own" aria-pressed="false" aria-haspopup="true"><i></i><span></span></button>
+  <div class="hot" id="ownlist" hidden></div>
+</div>
+
+<footer class="foot ui-foot">
+  <img class="by" src="assets/sajaath-logo-primary-dark.svg" alt="sajaath">
+  <form class="ask" id="ask"><label for="q" hidden>Ask Claude</label><input id="q" autocomplete="off" placeholder=""><button>Ask Claude</button></form>
+  <div class="ends">
+    <button class="pill" id="again" aria-label="Play the start again"><svg class="i"><use href="#again-i"/></svg><span>Play again</span></button>
+    <button class="pill" data-next="Settings"><svg class="i"><use href="#set"/></svg>Settings</button>
+  </div>
+</footer>
+<div id="say" role="status"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9.5 11h6M9.5 15h6"/></symbol>
+  <symbol id="who" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-5.5 7.500-5.500s6.500 1.500 7.500 5.500"/></symbol>
+  <symbol id="look" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="2.500"/><path d="M3.500 9.500h17M10 9.500v11"/></symbol>
+  <symbol id="set" viewBox="0 0 24 24"><path d="M3 8h9M18 8h3M3 16h3M12 16h9"/><circle cx="15" cy="8" r="2.800"/><circle cx="9" cy="16" r="2.800"/></symbol>
+  <symbol id="cl" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol><symbol id="cr" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+  <symbol id="shut" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol>
+  <symbol id="again-i" viewBox="0 0 24 24"><path d="M4.500 12a7.500 7.500 0 1 0 2.500-5.600M4.500 4v4.500H9"/></symbol>
+</svg>
+
+<script src="assets/logo.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/three.min.js"></script>
+<script src="demo.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>

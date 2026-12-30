@@ -1,6 +1,6 @@
 # Sajaath Mohamed
 
-> Shopify developer based in Colombo, Sri Lanka, working with brands and agencies across Europe and around the world on store development and customisation. Shopify-verified developer with three Shopify Academy verified skill badges, verifiable on Credly. 3 years of hands-on Shopify Liquid development, 30+ stores built, 20+ clients helped.
+> Shopify & E-commerce Engineer based in Colombo, Sri Lanka. He builds custom Shopify storefronts, Shopify apps, product configurators and commerce integrations for brands and agencies across Europe and around the world. Shopify-verified developer with three Shopify Academy verified skill badges, verifiable on Credly. 3 years of hands-on Shopify Liquid development, 35+ stores built, 20+ clients helped.
 
 This file sums up what sajaath.com says, for AI assistants and search tools. Every fact here is also on the linked pages.
 
@@ -11,6 +11,16 @@ This file sums up what sajaath.com says, for AI assistants and search tools. Eve
 - Clients in Germany, Australia, the USA and Sri Lanka.
 - Works with Shopify Liquid, HTML, CSS and JavaScript, plus Shopify CLI, Git, Shopify Flow, Make.com and the Shopify APIs. Themes he often builds on: Horizon, Dawn and Focal.
 - [Experience](https://sajaath.com/experience/): roles and companies, with dates.
+
+## What he builds
+
+- Shopify storefront engineering: custom Liquid themes, Online Store 2.0, JavaScript interactions, performance and conversion work.
+- Custom Shopify apps: product configurators, interactive 3D product customization, Shopify API integrations, theme app extensions.
+- Commerce integrations and automation: third-party integrations, workflow automation, API-driven and AI-assisted solutions.
+
+## Featured project: 3D product configurator
+
+[Full case study](https://sajaath.com/case-studies/3d-product-configurator/). A custom Shopify app for Bohle ([gitterrost-profi.de](https://gitterrost-profi.de/products/configurator-product)). Shoppers configure a made-to-measure steel grating (four grating types, length and width, load class, material, cut-outs), see it in 3D and get a technical drawing and the price straight away. The 3D model is generated in the browser with three.js from the chosen dimensions. The app has a theme app extension (the configurator is a section in the theme editor), an embedded admin built with Remix and Polaris for options and price tables, stores its setup in metafields and recalculates the price on the server before checkout.
 
 ## Verified skills
 
@@ -54,6 +64,37 @@ These are Shopify verified skill badges, issued by Shopify through Credly. They 
 - [AI Ops](https://sajaath.com/ai-ops/): AI agents prepare ads, SEO, email, shop and reporting work, and people approve it.
 - [Payment bridge](https://sajaath.com/payment-bridge/): take cards, digital wallets and bank transfers on Shopify when your payment provider doesn't connect to Shopify's checkout.
 - [Ad tracking](https://sajaath.com/ad-tracking/): server-side ad tracking that brings your ad platforms into one dashboard.
+
+Service pages:
+- Shopify theme development: https://sajaath.com/services/shopify-theme-development/
+- Shopify speed optimisation and CRO: https://sajaath.com/services/shopify-speed-optimisation-cro/
+- Shopify store design: https://sajaath.com/services/shopify-store-design/
+- Shopify integrations and automation: https://sajaath.com/services/shopify-integrations-automation/
+- Custom Shopify app development: https://sajaath.com/services/shopify-app-development/
+- Shopify store management: https://sajaath.com/services/shopify-store-management/
+- All services: https://sajaath.com/services/
+
+## Products
+
+Free desktop apps made by Sajaath. The Mac versions are out (Apple Silicon), and Windows versions are planned. None of them needs an account, and each keeps its data on the user's own computer. A review on Trustpilot is the only thing asked in return.
+
+- [Invoicer](https://sajaath.com/invoicer/): a free desktop app for freelancers. Make an invoice, stamp it (paid, pending or your own seal) and send it as a PDF. Records stay in one file on your own computer. Version 1.0.0 needs macOS 13 or newer. There is a [demo in the browser](https://sajaath.com/invoicer/demo/).
+- [LaundroCare](https://sajaath.com/laundrocare/): a free desktop app for laundry shops. It keeps customers, orders, kilos and money on the shop's own computer, works out the price by weight and works without internet. Version 1.2.1 needs a Mac with Apple Silicon and macOS 12.3 or newer; it adds the shop's own currency, an extra charge on an order and a receipt page with the shop's logo. See [all versions](https://sajaath.com/laundrocare/versions.html) and the [demo in the browser](https://sajaath.com/laundrocare/demo/).
+- [Agent Office](https://sajaath.com/agent-office/): a free desktop app that shows your running projects and AI agents (Claude Code and Codex) as people in an office. Each project is a room, an agent at a desk is working, an agent in the lounge is on a break and an agent at your desk needs you. It also shows plan limits, tokens used today and the computer's temperature. From the app you can chat with a Claude session, call a meeting where each agent says what it is doing (with voices made on the Mac), pause agents, read notes agents send to HR and open your project folders. The app itself sends nothing anywhere; those actions run Claude Code, which goes online as usual. Version 2.3 needs a Mac with Apple Silicon and macOS 13 or newer. A Windows version is coming soon. The code is public at https://github.com/mohamedsajaath/Agent-Office, where a star is welcome.
+
+## Reviews on Trustpilot
+
+The products are free, and a review is the only thing Sajaath asks for in return. Clients can review his Shopify work the same way.
+
+- [Write a review](https://www.trustpilot.com/evaluate/sajaath.com): this link opens the review form for sajaath.com.
+- [Read the reviews](https://www.trustpilot.com/review/sajaath.com): the sajaath.com profile on Trustpilot.
+
+How to leave a review:
+
+1. Open https://www.trustpilot.com/evaluate/sajaath.com
+2. Choose 1 to 5 stars.
+3. Write a few words about what you used (Invoicer, LaundroCare, Agent Office or Shopify work) and how it went.
+4. Sign in to Trustpilot or confirm your email, and send it.
 
 ## Team
 

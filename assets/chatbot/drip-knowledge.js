@@ -111,7 +111,7 @@ window.DRIP_KB = (() => {
 
       /* ---------- Sajaath ---------- */
       { id: 'who', topic: 'about', think: 'Looking up Sajaath', q: ['who is sajaath', 'about sajaath', 'tell me about sajaath', 'tell me about yourself', 'who are you working for', 'introduce sajaath', 'about the developer', 'background'],
-        say: ['Sajaath Mohamed is a certified Shopify developer based in Colombo, Sri Lanka, working with brands and agencies across Europe and worldwide.', '**30+ Shopify stores** built, **3 years** of hands-on Liquid, and storefronts shipped with **two leading German Shopify agencies**.'],
+        say: ['Sajaath Mohamed is a Shopify & e-commerce engineer, certified by Shopify and based in Colombo, Sri Lanka, working with brands and agencies across Europe and worldwide.', '**35+ Shopify stores** built, **3 years** of hands-on Liquid, and storefronts shipped with **two leading German Shopify agencies**.'],
         chips: [['Past work', 'projects'], ['Career so far', 'experience'], ['Client reviews', 'reviews'], ['Certifications', 'certs']] },
       { id: 'location', topic: 'about', live: 'clock', q: ['where are you based', 'where is sajaath located', 'location', 'which country', 'what timezone are you in', 'what time is it there', 'sri lanka', 'colombo', 'do you work remotely', 'working hours', 'remote'],
         say: ['Colombo, Sri Lanka, working remotely with clients worldwide. GMT+5:30 overlaps with the European working day.'],
@@ -130,7 +130,7 @@ window.DRIP_KB = (() => {
       { id: 'ai-use', topic: 'about', q: ['do you use ai to code', 'is the code ai generated', 'ai assisted development', 'do you use claude or chatgpt for coding'],
         say: ['AI speeds up the build, and Sajaath reviews every line before it ships. You get the speed without losing quality.'], chips: [['How is it tested?', 'testing']] },
       { id: 'projects', topic: 'work', think: 'Pulling up past work', q: ['past work', 'portfolio', 'projects', 'examples of your work', 'show me stores you built', 'case studies', 'previous clients', 'who have you worked with', 'which brands', 'clients', 'stores you built', 'references'],
-        say: ['30+ Shopify stores so far, with 18 featured on the site, most with before and after views. A few to start with:'],
+        say: ['35+ Shopify stores so far, with 17 featured on the site, most with before and after views. A few to start with:'],
         list: [['Beargrillz', 'Redesign and CRO on Horizon'], ['Salz Kultur', 'Shopware to Shopify, on Dawn'], ['Bohle', 'Product configurator and app build'], ['Fuxlshop', 'Store redesign and CRO']],
         acts: [{ label: 'See all featured stores', href: '~/#work' }], chips: [['What do clients say?', 'reviews'], ['I want something similar', 'start']] },
       { id: 'reviews', topic: 'work', think: 'Reading client reviews', q: ['reviews', 'testimonials', 'what do clients say', 'feedback from clients', 'trustpilot', 'can i trust you', 'are you reliable', 'are you any good', 'recommendations', 'what do colleagues say'],
@@ -201,8 +201,8 @@ window.DRIP_KB = (() => {
 
       /* ---------- process ---------- */
       { id: 'process', topic: 'process', think: 'Walking through the process', q: ['how does it work', 'process', 'how do you work', 'steps', 'workflow', 'how does a project run', 'what happens next', 'what happens after i send a request', 'ablauf'],
-        say: ['Eight steps, and nothing ships without your yes.'],
-        steps: ['**Query.** You send a line, a link or a Loom. You get questions back, not a quote.', '**Analyse.** A free audit of the store, theme and apps, one day at most.', '**Estimate.** Itemised hours with a cap.', '**Agree.** A short agreement and a $100 deposit.', '**Build.** On a copy of your theme.', '**Test.** On a real iPhone, Android, iPad and desktop.', '**Review.** You check a preview link.', '**Live.** After your approval.'],
+        say: ['Eight short steps, and nothing goes live without your yes.'],
+        steps: ['**Query.** You send the request: a message, a link or a short video. You get questions back, not a quote.', '**Analyse.** A free store audit, one day at most, to confirm it is possible and find the cleanest way.', '**Estimate.** Each change is listed with its hours, under an hour cap. On a monthly plan the work simply starts.', '**Agree.** You pick the items. A short agreement covers scope, hour cap, timeline and payment.', '**Build.** On a copy of your live theme, never the live one.', '**Test.** On a real iPhone, Android phone, iPad and desktop, with your apps and products.', '**Review.** You check a preview link and send feedback.', '**Live.** A final test and a walkthrough, published only after your yes.'],
         acts: [START], chips: [['How long does it take?', 'timeline'], ['How is it billed?', 'billing'], ['Is my live store safe?', 'safe']] },
       { id: 'timeline', topic: 'builds', q: ['how long does it take', 'how long does a store build take', 'timeline', 'turnaround', 'when can you start', 'deadline', 'how fast can you deliver', 'delivery time', 'wie lange dauert das', 'how many weeks', 'availability', 'are you available'],
         say: ['A simple store can take **1–2 weeks**, and a fully custom build several weeks. Ready-made sections are mostly done in **2–5 working days**.', 'For a start date, ask Sajaath directly. I can see the site but not the calendar.'], acts: [CALL, WA], chips: [['How does it work?', 'process'], ['Ready-made sections', 'sections']] },

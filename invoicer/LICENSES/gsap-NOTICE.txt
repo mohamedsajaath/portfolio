@@ -1,0 +1,15 @@
+GSAP 3.15.1 (GreenSock Animation Platform)
+https://gsap.com
+
+Used on this page, unchanged, as downloaded from the npm package "gsap" 3.15.1:
+  js/vendor/gsap.min.js
+  js/vendor/ScrollTrigger.min.js
+
+Copyright 2026, GreenSock. All rights reserved.
+
+GSAP is used under GreenSock's Standard "No Charge" License, as stated in the package
+("license": "Standard 'no charge' license: https://gsap.com/standard-license."):
+
+  https://gsap.com/standard-license
+
+Each file keeps its own copyright and licence header.
