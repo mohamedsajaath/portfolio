@@ -6250,9 +6250,10 @@
     }
 
     .inq-modal {
-      width: min(760px, calc(100% - 32px));
+      width: min(1180px, calc(100% - 48px));
       max-width: none;
-      max-height: min(92vh, 960px);
+      height: min(calc(100dvh - 48px), 1000px);
+      max-height: none;
       padding: 0;
       border: 1px solid var(--line-2);
       border-radius: 24px;
@@ -6283,7 +6284,7 @@
       display: flex;
       flex-direction: column;
       width: 100%;
-      max-height: inherit;
+      height: 100%;
     }
 
     .inq-head {
@@ -6291,20 +6292,14 @@
       justify-content: space-between;
       align-items: center;
       gap: 16px;
-      padding: 20px 24px;
+      padding: 10px 14px 10px 24px;
       border-bottom: 1px solid var(--line);
     }
 
-    .inq-head .mono {
-      color: var(--lime);
-    }
-
     .inq-head h2 {
-      margin: 4px 0 0;
-      font-family: var(--f-display);
-      font-weight: 600;
-      font-size: 22px;
-      letter-spacing: -.03em;
+      margin: 0;
+      color: var(--lime);
+      font-weight: 500;
     }
 
     .inq-close {
@@ -6332,407 +6327,19 @@
       height: 18px;
     }
 
+    /* the form itself scrolls inside its frame */
     .inq-body {
       position: relative;
       flex: 1;
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      background: #fff;
+      min-height: 0;
+      background: var(--bg-2);
     }
 
     .inq-body iframe {
       display: block;
       width: 100%;
-      min-height: 70vh;
-      border: 0;
-    }
-
-    /* project form: one question group at a time */
-    .iq {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      min-height: 0;
-    }
-
-    .inq-modal [hidden] {
-      display: none !important;
-    }
-
-    .iq-progress {
-      display: flex;
-      gap: 6px;
-      padding: 18px 24px 0;
-    }
-
-    .iq-progress i {
-      flex: 1;
-      height: 3px;
-      border-radius: 3px;
-      background: linear-gradient(var(--lime), var(--lime)) no-repeat 0 / 0 100% var(--line);
-      transition: background-size .5s var(--ease);
-    }
-
-    .iq-progress i.on {
-      background-size: 100% 100%;
-    }
-
-    .iq-steps {
-      flex: 1;
-      min-height: min(430px, 54vh);
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      padding: 26px 24px 28px;
-    }
-
-    .iq-step {
-      min-width: 0;
-      margin: 0;
-      padding: 0;
-      border: 0;
-      animation: iq-next .45s var(--ease);
-    }
-
-    .iq.is-back .iq-step {
-      animation-name: iq-prev;
-    }
-
-    @keyframes iq-next {
-      from {
-        opacity: 0;
-        transform: translateX(28px);
-      }
-    }
-
-    @keyframes iq-prev {
-      from {
-        opacity: 0;
-        transform: translateX(-28px);
-      }
-    }
-
-    .iq h3 {
-      margin: 0 0 6px;
-      font-family: var(--f-display);
-      font-weight: 600;
-      font-size: clamp(24px, 4vw, 32px);
-      line-height: 1.12;
-      letter-spacing: -.03em;
-      outline: none;
-    }
-
-    .iq h3 em {
-      color: var(--lime);
-    }
-
-    .iq-lead {
-      margin: 0 0 22px;
-      color: var(--ink-2);
-      font-size: 15px;
-    }
-
-    .iq-field {
-      min-width: 0;
-      margin: 0 0 22px;
-      padding: 0;
-      border: 0;
-    }
-
-    .iq-step > .iq-field:last-child {
-      margin-bottom: 0;
-    }
-
-    .iq-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0 16px;
-    }
-
-    .iq-label {
-      display: block;
-      margin: 0 0 8px;
-      padding: 0;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .iq-label small {
-      color: var(--ink-2);
-      font-size: 13px;
-      font-weight: 400;
-    }
-
-    /* 16px text, so iOS does not zoom in on focus */
-    .iq-input {
-      display: block;
-      width: 100%;
-      min-height: 50px;
-      padding: 12px 16px;
-      border: 1px solid var(--line-2);
-      border-radius: 14px;
-      background: var(--bg);
-      color: var(--ink);
-      font: inherit;
-      font-size: 16px;
-      transition: border-color .25s, box-shadow .25s;
-    }
-
-    textarea.iq-input {
-      min-height: 138px;
-      resize: vertical;
-    }
-
-    .iq-input::placeholder {
-      color: var(--ink-3);
-    }
-
-    .iq-input:focus {
-      outline: none;
-      border-color: var(--lime);
-      box-shadow: 0 0 0 3px var(--lime-dim);
-    }
-
-    .iq-money {
-      position: relative;
-    }
-
-    .iq-money span {
-      position: absolute;
-      left: 16px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--ink-2);
-    }
-
-    .iq-money .iq-input {
-      padding-left: 32px;
-    }
-
-    .iq-opts {
-      display: grid;
-      gap: 10px;
-    }
-
-    .iq-opt {
-      position: relative;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      min-height: 60px;
-      padding: 10px 16px;
-      border: 1px solid var(--line-2);
-      border-radius: 16px;
-      background: var(--bg);
-      font-weight: 500;
-      cursor: pointer;
-      transition: border-color .25s, background .25s;
-    }
-
-    .iq-opt input,
-    .iq-chip input {
-      position: absolute;
-      inset: 0;
-      width: 100%;
       height: 100%;
-      margin: 0;
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    .iq-opt > .ico {
-      font-size: 20px;
-      color: var(--ink-2);
-      transition: color .25s;
-    }
-
-    .iq-tick {
-      display: grid;
-      place-items: center;
-      flex: none;
-      width: 24px;
-      height: 24px;
-      margin-left: auto;
-      border: 1px solid var(--line-2);
-      border-radius: 50%;
-      color: transparent;
-      font-size: 13px;
-      transition: background .25s, color .25s, border-color .25s;
-    }
-
-    .iq-opt:hover,
-    .iq-chip:hover {
-      border-color: var(--ink-2);
-    }
-
-    .iq-opt:has(:checked) {
-      border-color: var(--lime);
-      background: var(--lime-dim);
-    }
-
-    .iq-opt:has(:checked) > .ico {
-      color: var(--lime);
-    }
-
-    .iq-opt:has(:checked) .iq-tick {
-      border-color: var(--lime);
-      background: var(--lime);
-      color: var(--bg);
-    }
-
-    .iq-opt:has(:focus-visible),
-    .iq-chip:has(:focus-visible) {
-      outline: 2px solid var(--lime);
-      outline-offset: 3px;
-    }
-
-    .iq-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .iq-chip {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      min-height: 44px;
-      padding: 8px 18px;
-      border: 1px solid var(--line-2);
-      border-radius: 999px;
-      background: var(--bg);
-      font-size: 14px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: background .25s, color .25s, border-color .25s;
-    }
-
-    .iq-chip:has(:checked) {
-      border-color: var(--lime);
-      background: var(--lime);
-      color: var(--bg);
-    }
-
-    .iq-err {
-      margin: 8px 0 0;
-      color: #ff8a7e;
-      font-size: 14px;
-    }
-
-    .iq-err:empty {
-      display: none;
-    }
-
-    .iq-input[aria-invalid="true"] {
-      border-color: #ff8a7e;
-    }
-
-    /* off-screen: only bots fill this in */
-    .iq-trap {
-      position: absolute;
-      left: -9999px;
-    }
-
-    .iq-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 16px 24px;
-      padding-bottom: max(16px, env(safe-area-inset-bottom));
-      border-top: 1px solid var(--line);
-    }
-
-    .iq-foot .btn {
-      min-height: 48px;
-    }
-
-    .iq-foot .btn[disabled] {
-      opacity: .6;
-      pointer-events: none;
-    }
-
-    .iq-count {
-      color: var(--ink-2);
-    }
-
-    .iq-done {
-      flex: 1;
-      overflow-y: auto;
-      padding: 56px 24px 60px;
-      text-align: center;
-      animation: inq-in .5s var(--ease);
-    }
-
-    .iq-done-mark {
-      display: grid;
-      place-items: center;
-      width: 76px;
-      height: 76px;
-      margin: 0 auto 24px;
-      border-radius: 50%;
-      background: var(--lime);
-      color: var(--bg);
-      font-size: 34px;
-    }
-
-    .iq-done p {
-      max-width: 44ch;
-      margin: 0 auto 28px;
-      color: var(--ink-2);
-    }
-
-    .iq-done-acts {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-    }
-
-    /* fallback: the ClickUp form with the answers already in it */
-    .iq-hand {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      min-height: 0;
-    }
-
-    .iq-hand-note {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 16px 24px;
-    }
-
-    .iq-hand-note p {
-      margin: 0;
-      font-size: 15px;
-      line-height: 1.45;
-      outline: none;
-    }
-
-    @media (max-width: 600px) {
-      .iq-row {
-        grid-template-columns: 1fr;
-      }
-
-      #inquiryModal .inq-head,
-      .iq-progress,
-      .iq-steps,
-      .iq-hand-note,
-      .iq-foot {
-        padding-left: 18px;
-        padding-right: 18px;
-      }
-
-      .iq-hand-note {
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      .iq-hand-note .btn {
-        justify-content: center;
-      }
+      border: 0;
     }
 
     .inq-loading {
@@ -6740,13 +6347,13 @@
       inset: 0;
       display: grid;
       place-items: center;
-      color: #6b6b66;
+      color: var(--ink);
+      pointer-events: none;
       transition: opacity .4s;
     }
 
     .inq-modal.is-loaded .inq-loading {
       opacity: 0;
-      pointer-events: none;
     }
 
     @media (max-width: 900px) {
@@ -6772,7 +6379,7 @@
       /* the form slides up as a sheet from the bottom */
       .inq-modal {
         width: 100%;
-        max-height: 94dvh;
+        height: 97dvh;
         margin: auto 0 0;
         border-radius: 22px 22px 0 0;
         border-bottom: 0;
@@ -7284,7 +6891,7 @@
   <link rel="stylesheet" href="./assets/chatbot/drip.css">
   <noscript><style>.rv { opacity: 1; transform: none; }</style></noscript>
   <!-- Heatwave: asks first, then counts clicks and scrolling -->
-  <script async src="https://heatwave.sajaath.com/heat.js" data-site="1ee6d38964d1f43dbdffdabc" data-ask=""></script>
+  <script async src="https://heatwave.sajaath.com/heat.js" data-site="1ee6d38964d1f43dbdffdabc" data-ask="https://sajaath.com/privacy/"></script>
 </head>
 
 <body>
@@ -7463,7 +7070,7 @@
               <button class="btn btn-lime" type="button" data-open-inquiry>Discuss a Project <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
               <a class="btn btn-ghost" href="#work">Explore My Work</a>
             </div>
-            <p class="hero-audit">Not ready yet? <a class="intro-link" href="https://calendar.sajaath.com" target="_blank" rel="noopener">Get a free store audit</a></p>
+            <p class="hero-audit">Not ready yet? <a class="intro-link" href="https://forms.sajaath.com/f/3NMQr0gkFktWDLM78u2IxkV97rmAAgYEcbXoRO6S" data-open-audit target="_blank" rel="noopener">Get a free store audit</a></p>
           </div>
         </div>
       </div>
@@ -8307,7 +7914,7 @@
           <div>
             <h2 class="sec-title">Clear, simple <em>pricing</em></h2>
             <p class="sec-intro">Monthly plans, hourly work, or a fixed price for custom apps. Month to month, cancel anytime. All prices in USD.
-              Not sure what you need? <a class="intro-link" href="https://calendar.sajaath.com" target="_blank" rel="noopener">Start with a free store audit</a>.</p>
+              Not sure what you need? <a class="intro-link" href="https://forms.sajaath.com/f/3NMQr0gkFktWDLM78u2IxkV97rmAAgYEcbXoRO6S" data-open-audit target="_blank" rel="noopener">Start with a free store audit</a>.</p>
           </div>
         </div>
 
@@ -8892,132 +8499,35 @@
         <a href="https://www.instagram.com/sajaath.mohamed/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://web.facebook.com/profile.php?id=61569993419912" target="_blank" rel="noopener">Facebook</a>
       </nav>
-      <small>© <span id="year">2026</span> Sajaath Mohamed</small>
+      <small>© <span id="year">2026</span> Sajaath Mohamed · <a href="./privacy/">Privacy</a></small>
     </div>
     <div class="bigmark wordmark" aria-hidden="true">sa<span class="j">j</span>aath</div>
   </footer>
 
-  <!-- Project inquiry form, one step at a time. It posts to the Worker in workers/inquiry, which creates the ClickUp task.
-       data-endpoint is the Worker's address. While it is empty, or if sending fails, the last step opens the
-       ClickUp form with the answers already filled in. -->
+  <!-- Project inquiry. The form lives in the workspace app (Forms > "Let's build something great") and loads when this opens. -->
   <dialog class="inq-modal" id="inquiryModal" aria-labelledby="inqTitle">
     <div class="inq-sheet">
       <div class="inq-head">
-        <div><span class="mono">Project inquiry</span>
-          <h2 id="inqTitle">Tell me about your project</h2>
-        </div>
+        <h2 class="mono" id="inqTitle">Project inquiry</h2>
         <button class="inq-close" type="button" aria-label="Close" data-close-dialog><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
       </div>
-
-      <form class="iq" id="iqForm" novalidate data-endpoint=""
-        data-clickup="https://forms.clickup.com/90182519312/f/2kzmr2gg-818/7TRQZ66RFHZ8J1X64E">
-        <div class="iq-progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-        <div class="iq-steps">
-          <div class="iq-step">
-            <h3 tabindex="-1" id="iqHelp">What do you need <em>help</em> with?</h3>
-            <p class="iq-lead">Pick the closest match. You can explain the rest in the next step.</p>
-            <div class="iq-field" role="radiogroup" aria-labelledby="iqHelp" aria-describedby="iqHelpErr">
-              <div class="iq-opts">
-                <label class="iq-opt"><input type="radio" name="help" value="Store redesign or new build"><svg class="ico" aria-hidden="true"><use href="#i-store"/></svg>Store redesign or new build<span class="iq-tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span></label>
-                <label class="iq-opt"><input type="radio" name="help" value="Speed optimization &amp; CRO"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>Speed optimization &amp; CRO<span class="iq-tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span></label>
-                <label class="iq-opt"><input type="radio" name="help" value="Custom features &amp; integrations"><svg class="ico" aria-hidden="true"><use href="#i-blocks"/></svg>Custom features &amp; integrations<span class="iq-tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span></label>
-                <label class="iq-opt"><input type="radio" name="help" value="White-label agency support"><svg class="ico" aria-hidden="true"><use href="#i-quote"/></svg>White-label agency support<span class="iq-tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span></label>
-                <label class="iq-opt"><input type="radio" name="help" value="Other"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>Other<span class="iq-tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span></label>
-              </div>
-              <p class="iq-err" id="iqHelpErr" data-err="help" role="alert"></p>
-            </div>
-          </div>
-
-          <div class="iq-step" hidden>
-            <h3 tabindex="-1">Tell me about the <em>project</em></h3>
-            <p class="iq-lead">A few sentences are enough. Links to docs, designs or examples help too.</p>
-            <div class="iq-field">
-              <label class="iq-label" for="iqWebsite">Website or shop URL</label>
-              <input class="iq-input" id="iqWebsite" name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="500" placeholder="yourstore.com" required aria-describedby="iqWebsiteErr">
-              <p class="iq-err" id="iqWebsiteErr" data-err="website" role="alert"></p>
-            </div>
-            <div class="iq-field">
-              <label class="iq-label" for="iqDetails">Describe your project</label>
-              <textarea class="iq-input" id="iqDetails" name="details" rows="5" maxlength="8000" placeholder="Goals, scope, useful links" required aria-describedby="iqDetailsErr"></textarea>
-              <p class="iq-err" id="iqDetailsErr" data-err="details" role="alert"></p>
-            </div>
-          </div>
-
-          <div class="iq-step" hidden>
-            <h3 tabindex="-1">Budget and <em>timing</em></h3>
-            <p class="iq-lead">A rough figure is fine. It helps me suggest the right scope.</p>
-            <div class="iq-field">
-              <label class="iq-label" for="iqBudget">Estimated budget <small>(USD)</small></label>
-              <div class="iq-money"><span aria-hidden="true">$</span><input class="iq-input" id="iqBudget" name="budget" type="text" inputmode="decimal" autocomplete="off" maxlength="14" required aria-describedby="iqBudgetErr"></div>
-              <p class="iq-err" id="iqBudgetErr" data-err="budget" role="alert"></p>
-            </div>
-            <fieldset class="iq-field" aria-describedby="iqStartErr">
-              <legend class="iq-label">When would you like to get started?</legend>
-              <div class="iq-chips">
-                <label class="iq-chip"><input type="radio" name="start" value="ASAP">ASAP</label>
-                <label class="iq-chip"><input type="radio" name="start" value="Within 2–4 weeks">Within 2–4 weeks</label>
-                <label class="iq-chip"><input type="radio" name="start" value="Within 1–3 months">Within 1–3 months</label>
-                <label class="iq-chip"><input type="radio" name="start" value="Flexible / still planning">Flexible / still planning</label>
-              </div>
-              <p class="iq-err" id="iqStartErr" data-err="start" role="alert"></p>
-            </fieldset>
-            <fieldset class="iq-field" aria-describedby="iqCollabErr">
-              <legend class="iq-label">What kind of collaboration are you looking for?</legend>
-              <div class="iq-chips">
-                <label class="iq-chip"><input type="radio" name="collab" value="One-off project">One-off project</label>
-                <label class="iq-chip"><input type="radio" name="collab" value="Ongoing monthly retainer">Ongoing monthly retainer</label>
-                <label class="iq-chip"><input type="radio" name="collab" value="Long-term agency partnership">Long-term agency partnership</label>
-                <label class="iq-chip"><input type="radio" name="collab" value="Not sure yet">Not sure yet</label>
-              </div>
-              <p class="iq-err" id="iqCollabErr" data-err="collab" role="alert"></p>
-            </fieldset>
-          </div>
-
-          <div class="iq-step" hidden>
-            <h3 tabindex="-1">Where can I <em>reach</em> you?</h3>
-            <p class="iq-lead">I'll reply by email. Sending this doesn't commit you to anything.</p>
-            <div class="iq-row">
-              <div class="iq-field">
-                <label class="iq-label" for="iqName">Your name</label>
-                <input class="iq-input" id="iqName" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="iqNameErr">
-                <p class="iq-err" id="iqNameErr" data-err="name" role="alert"></p>
-              </div>
-              <div class="iq-field">
-                <label class="iq-label" for="iqEmail">Email</label>
-                <input class="iq-input" id="iqEmail" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="iqEmailErr">
-                <p class="iq-err" id="iqEmailErr" data-err="email" role="alert"></p>
-              </div>
-            </div>
-            <div class="iq-field">
-              <label class="iq-label" for="iqCompany">Company or agency name <small>(optional)</small></label>
-              <input class="iq-input" id="iqCompany" name="company" type="text" autocomplete="organization" maxlength="160">
-            </div>
-            <div class="iq-trap" aria-hidden="true"><input type="text" name="trap" tabindex="-1" autocomplete="off"></div>
-          </div>
-        </div>
-        <div class="iq-foot">
-          <button class="btn btn-ghost" type="button" id="iqBack" hidden>Back</button>
-          <span class="iq-count mono" id="iqCount">Step 1 / 4</span>
-          <button class="btn btn-lime" type="submit" id="iqNext"><span>Continue</span> <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-        </div>
-      </form>
-
-      <div class="iq iq-done" id="iqDone" hidden>
-        <div class="iq-done-mark"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
-        <h3 tabindex="-1">Inquiry <em>received</em></h3>
-        <p>Thank you. I'll go through it, ask about anything that isn't clear yet, then send you a quote.</p>
-        <div class="iq-done-acts">
-          <a class="btn btn-lime" href="https://calendar.sajaath.com" target="_blank" rel="noopener">Book a call <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <button class="btn btn-ghost" type="button" data-close-dialog>Close</button>
-        </div>
+      <div class="inq-body">
+        <div class="inq-loading mono">Loading form...</div>
+        <iframe data-src="https://forms.sajaath.com/f/UOneEkrczcrfEwjCZO9V892xRYgNi8D8a9874i5p" title="Let's build something great"></iframe>
       </div>
+    </div>
+  </dialog>
 
-      <div class="iq-hand" id="iqHand" hidden>
-        <div class="iq-hand-note">
-          <p tabindex="-1"><b>One last step.</b> Your answers are filled in below. Paste your project description, then press Submit.</p>
-          <button class="btn btn-lime" type="button" id="iqCopy">Copy description</button>
-        </div>
-        <div class="inq-body"><div class="inq-loading mono">Loading form...</div></div>
+  <!-- Free store audit, the same way (Forms > "Get your free store audit"). -->
+  <dialog class="inq-modal" id="auditModal" aria-labelledby="auditTitle">
+    <div class="inq-sheet">
+      <div class="inq-head">
+        <h2 class="mono" id="auditTitle">Free store audit</h2>
+        <button class="inq-close" type="button" aria-label="Close" data-close-dialog><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="inq-body">
+        <div class="inq-loading mono">Loading form...</div>
+        <iframe data-src="https://forms.sajaath.com/f/3NMQr0gkFktWDLM78u2IxkV97rmAAgYEcbXoRO6S" title="Get your free store audit"></iframe>
       </div>
     </div>
   </dialog>
@@ -9948,8 +9458,8 @@
         }));
       }
 
-      // Pop-up dialogs (project form, call booking). An iframe inside one loads the first time it opens.
-      const setupDialog = (dialog, onOpen) => {
+      // Pop-up dialogs (project form, store audit). An iframe inside one loads the first time it opens.
+      const setupDialog = dialog => {
         if (!dialog) return () => {};
         const frame = $('iframe', dialog);
         const close = () => (dialog.close ? dialog.close() : dialog.removeAttribute('open'));
@@ -9962,172 +9472,21 @@
             frame.addEventListener('load', () => dialog.classList.add('is-loaded'), { once: true });
             frame.src = frame.dataset.src;
           }
-          onOpen?.();
           if (typeof dialog.showModal === 'function') dialog.showModal();
           else dialog.setAttribute('open', '');
           document.documentElement.classList.add('modal-open');
         };
       };
 
-      // Google Ads lead conversion: one per visit, for a sent inquiry or a booked call
-      let leadSent = false;
-      const sendLead = () => {
-        if (leadSent) return;
-        leadSent = true;
-        window.reportLead?.();
-      };
-
-      // Project inquiry: a step-by-step form (see the comment on #inquiryModal for where it sends)
-      const inquiry = $('#inquiryModal');
-      const resetInquiry = (() => {
-        const form = $('#iqForm'), done = $('#iqDone'), hand = $('#iqHand');
-        const steps = $$('.iq-step', form), bars = $$('.iq-progress i', form);
-        const back = $('#iqBack'), next = $('#iqNext'), copy = $('#iqCopy');
-        let step = 0, busy = false;
-
-        const value = name => (form.elements[name].value || '').trim();
-        const amount = () => Number(value('budget').replace(/[$,\s]/g, ''));
-        const siteUrl = () => {
-          try {
-            const v = value('website');
-            const url = new URL(/^https?:\/\//i.test(v) ? v : `https://${v}`);
-            return url.hostname.includes('.') ? url.href : '';
-          } catch { return ''; }
-        };
-        // each check returns a message when the answer needs fixing
-        const checks = [
-          { help: () => !value('help') && 'Please pick one option.' },
-          {
-            website: () => !siteUrl() && 'Please enter your website address, like yourstore.com.',
-            details: () => !value('details') && 'Please add a short description.'
-          },
-          {
-            budget: () => !(amount() > 0 && amount() < 1e9) && 'Please enter an amount, like 2500.',
-            start: () => !value('start') && 'Please pick one option.',
-            collab: () => !value('collab') && 'Please pick one option.'
-          },
-          {
-            name: () => !value('name') && 'Please enter your name.',
-            email: () => !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value('email')) && 'Please enter a valid email address.'
-          }
-        ];
-        const showError = (name, message) => {
-          $(`[data-err="${name}"]`, form).textContent = message || '';
-          const field = form.elements[name];
-          if (field instanceof Element) field.setAttribute('aria-invalid', message ? 'true' : 'false');
-        };
-        const stepIsValid = () => {
-          let first;
-          for (const [name, check] of Object.entries(checks[step])) {
-            const message = check();
-            showError(name, message);
-            if (message) first ??= form.elements[name];
-          }
-          if (first) (first instanceof Element ? first : first[0]).focus();
-          return !first;
-        };
-
-        const go = (to, focus = true) => {
-          form.classList.toggle('is-back', to < step);
-          step = to;
-          steps.forEach((el, i) => (el.hidden = i !== step));
-          bars.forEach((el, i) => el.classList.toggle('on', i <= step));
-          back.hidden = step === 0;
-          $('#iqCount').textContent = `Step ${step + 1} / ${steps.length}`;
-          $('span', next).textContent = step === steps.length - 1 ? 'Send inquiry' : 'Continue';
-          $('.iq-steps', form).scrollTop = 0;
-          if (focus) $('h3', steps[step]).focus({ preventScroll: true });
-        };
-        const show = panel => {
-          [form, done, hand].forEach(el => (el.hidden = el !== panel));
-          $('[tabindex="-1"]', panel)?.focus({ preventScroll: true });
-        };
-
-        // ClickUp reads answers from the form's address, by question. It cannot take the description that way.
-        const handOff = () => {
-          const answers = {
-            'Your Name': value('name'),
-            'Email': value('email'),
-            'Company or agency name': value('company'),
-            'Website or Shop URL': siteUrl(),
-            'What do you need help with': value('help'),
-            "What's your estimated budget?": amount(),
-            'When would you like to get started?': value('start'),
-            'What kind of collaboration are you looking for?': value('collab')
-          };
-          const query = Object.entries(answers).filter(([, v]) => v)
-            .map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(v)}`).join('&');
-          const frame = document.createElement('iframe');
-          frame.title = 'Project inquiry form';
-          frame.addEventListener('load', () => inquiry.classList.add('is-loaded'), { once: true });
-          frame.src = `${form.dataset.clickup}?${query}`;
-          $('iframe', hand)?.remove();
-          $('.inq-body', hand).append(frame);
-          show(hand);
-        };
-
-        const send = async () => {
-          const endpoint = form.dataset.endpoint;
-          if (!endpoint) return handOff();
-          busy = next.disabled = back.disabled = true;
-          $('span', next).textContent = 'Sending...';
-          try {
-            const res = await fetch(endpoint, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), website: siteUrl(), budget: amount() }),
-              signal: AbortSignal.timeout(20000)
-            });
-            if (!res.ok) throw new Error(`Inquiry not saved (${res.status})`);
-            show(done);
-            sendLead();
-          } catch (err) {
-            console.error(err);
-            handOff();
-          } finally {
-            busy = next.disabled = back.disabled = false;
-            $('span', next).textContent = 'Send inquiry';
-          }
-        };
-
-        form.addEventListener('submit', e => {
-          e.preventDefault();
-          if (busy || !stepIsValid()) return;
-          if (step < steps.length - 1) go(step + 1);
-          else send();
-        });
-        back.addEventListener('click', () => go(step - 1));
-        form.addEventListener('input', e => { if ($(`[data-err="${e.target.name}"]`, form)) showError(e.target.name, ''); });
-        // tidy the amount: "$2500" becomes "2,500"
-        form.elements.budget.addEventListener('blur', e => {
-          if (amount() > 0) e.target.value = amount().toLocaleString('en-US');
-        });
-        // clicking a first-step option moves on by itself; keyboard users choose with the arrows, then press Enter
-        $$('.iq-opt', steps[0]).forEach(opt => opt.addEventListener('click', e => {
-          if (e.target.matches('input')) return;
-          setTimeout(() => { if (step === 0 && inquiry.open) go(1); }, 280);
-        }));
-        copy.addEventListener('click', async () => {
-          try {
-            await navigator.clipboard.writeText(value('details'));
-            copy.textContent = 'Copied';
-          } catch {
-            copy.textContent = 'Could not copy';
-          }
-          setTimeout(() => (copy.textContent = 'Copy description'), 2000);
-        });
-        $('a', done).addEventListener('click', () => inquiry.close?.());
-
-        // reopening after an inquiry was sent starts a new one; an unfinished one is kept
-        return () => {
-          if (done.hidden) return;
-          form.reset();
-          go(0, false);
-          show(form);
-        };
-      })();
-      const openInquiry = setupDialog(inquiry, resetInquiry);
+      const openInquiry = setupDialog($('#inquiryModal'));
       $$('[data-open-inquiry]').forEach(btn => btn.addEventListener('click', openInquiry));
+      // these are links to the form itself, so a new tab still works
+      const openAudit = setupDialog($('#auditModal'));
+      $$('[data-open-audit]').forEach(a => a.addEventListener('click', e => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        openAudit();
+      }));
 
       // Copy email
       const copyBtn = $('#copyBtn');
@@ -10153,8 +9512,8 @@
   </script>
   <!-- Drip, the site chatbot. Answers live in assets/chatbot/drip-knowledge.js -->
   <script src="./assets/systems/systems.js" defer></script>
-  <script src="./assets/chatbot/drip-knowledge.js?v=5" defer></script>
-  <script src="./assets/chatbot/drip.js?v=3" defer></script>
+  <script src="./assets/chatbot/drip-knowledge.js?v=6" defer></script>
+  <script src="./assets/chatbot/drip.js?v=4" defer></script>
 </body>
 
 </html>

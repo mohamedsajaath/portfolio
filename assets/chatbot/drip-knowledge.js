@@ -12,12 +12,13 @@
     say     paragraphs. **bold** and [link](~/path) work; "~/" is the site root
     think   the short status shown while Drip "looks it up"
     cards   optional: { type: 'price' | 'quote' | 'contact', ... }
-    acts    optional buttons: { label, href } or { label, do: 'call' | 'inquiry' }
+    acts    optional buttons: { label, href } or { label, do: 'call' | 'inquiry' | 'audit' }
     chips   optional follow-up suggestions: [label, answer id]
 */
 window.DRIP_KB = (() => {
   const CALL = { label: 'Book a free call', do: 'call' };
   const START = { label: 'Start a project', do: 'inquiry' };
+  const AUDIT = { label: 'Get a free audit', do: 'audit' };
   const WA = { label: 'WhatsApp', href: 'https://wa.me/94775265646' };
 
   const PLAN = {
@@ -29,7 +30,7 @@ window.DRIP_KB = (() => {
   };
 
   return {
-    contact: { whatsapp: '94775265646', email: 'hello@sajaath.com', calendar: 'https://calendar.sajaath.com' },
+    contact: { whatsapp: '94775265646', email: 'hello@sajaath.com', calendar: 'https://calendar.sajaath.com', audit: 'https://forms.sajaath.com/f/3NMQr0gkFktWDLM78u2IxkV97rmAAgYEcbXoRO6S' },
     hourlyRate: 40,
     care: { price: 249, hours: 10 },
     growth: { price: 899, hours: 20 },
@@ -172,7 +173,7 @@ window.DRIP_KB = (() => {
       { id: 'cancel', topic: 'pricing', q: ['can i cancel', 'cancel anytime', 'contract length', 'minimum term', 'commitment', 'notice period', 'lock in'],
         say: ['Yes. The plans run month to month and you can cancel anytime.'], chips: [['Compare plans', 'pricing'], ['Book a call', 'call']] },
       { id: 'audit', topic: 'start', q: ['free audit', 'store audit', 'can you check my store', 'review my store', 'what is wrong with my store', 'free consultation', 'look at my store'],
-        say: ["There's a **free store audit**: Sajaath goes through your store, theme and apps, checks what's possible and finds the cleanest way to do it. A call is the easiest way to set it up."], acts: [CALL, WA], chips: [['What happens next?', 'process']] },
+        say: ["There's a **free store audit**: Sajaath goes through your store, theme and apps, checks what's possible and finds the cleanest way to do it. Share your store link in a short form and you get the ideas by email."], acts: [AUDIT, CALL], chips: [['What happens next?', 'process']] },
 
       /* ---------- services ---------- */
       { id: 'services', topic: 'services', think: 'Listing services', q: ['services', 'what do you do', 'what do you offer', 'what can sajaath do', 'what kind of work do you do', 'offerings'],
