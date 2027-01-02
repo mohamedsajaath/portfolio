@@ -506,7 +506,7 @@
       const f = el('figcaption', '', c.by); f.append(el('span', '', ' ' + c.at)); n.append(f); return n;
     }
     const n = el('div', 'drip-card drip-contact');
-    [['chat', 'WhatsApp', '+94 775 265 646', `https://wa.me/${KB.contact.whatsapp}`], ['mail', 'Email', KB.contact.email, `mailto:${KB.contact.email}`], ['cal', 'Free call', '30 minutes', KB.contact.calendly, 'call']].forEach(([ic, a, b, href, act]) => {
+    [['chat', 'WhatsApp', '+94 775 265 646', `https://wa.me/${KB.contact.whatsapp}`], ['mail', 'Email', KB.contact.email, `mailto:${KB.contact.email}`], ['cal', 'Free call', '30 minutes', KB.contact.calendar, 'call']].forEach(([ic, a, b, href, act]) => {
       const x = el('a'); x.href = href; x.innerHTML = icon(ic); x.append(el('b', '', a), el('span', '', b));
       outside(x, act); n.append(x);
     });
@@ -520,7 +520,7 @@
     const n = el('div', 'drip-acts');
     acts.forEach(a => {
       const x = el('a', '', a.label);
-      x.href = a.do === 'call' ? KB.contact.calendly : a.do === 'inquiry' ? link('~/#inquiry') : link(a.href);
+      x.href = a.do === 'call' ? KB.contact.calendar : a.do === 'inquiry' ? link('~/#inquiry') : link(a.href);
       outside(x, a.do);
       if (x.target) x.insertAdjacentHTML('beforeend', icon('out'));
       n.append(x);
@@ -668,9 +668,8 @@
     const chip = e.target.closest('.drip-chips button');
     if (chip) { ask(chip.textContent, chip.dataset.to); if (!phone.matches) input.focus({ preventScroll: true }); return; }
     const a = e.target.closest('a'); if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    // on the home page, use its own call and inquiry pop-ups
-    const own = a.dataset.do === 'call' ? document.querySelector('#callModal') && [...document.querySelectorAll('a[href*="calendly.com"]')].find(x => !root.contains(x))
-      : a.dataset.do === 'inquiry' ? document.querySelector('[data-open-inquiry]') : null;
+    // on the home page, use its own inquiry pop-up
+    const own = a.dataset.do === 'inquiry' ? document.querySelector('[data-open-inquiry]') : null;
     if (own) { e.preventDefault(); own.click(); return; }
     // a link within the site: on a phone the chat would cover where it leads
     if (!a.target && phone.matches && /^https?:/.test(a.href)) setOpen(false, true);

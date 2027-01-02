@@ -29,7 +29,7 @@ window.DRIP_KB = (() => {
   };
 
   return {
-    contact: { whatsapp: '94775265646', email: 'hello@sajaath.com', calendly: 'https://calendly.com/hello-sajaath/30min' },
+    contact: { whatsapp: '94775265646', email: 'hello@sajaath.com', calendar: 'https://calendar.sajaath.com' },
     hourlyRate: 40,
     care: { price: 249, hours: 10 },
     growth: { price: 899, hours: 20 },

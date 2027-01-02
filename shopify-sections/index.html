@@ -899,7 +899,7 @@
             <h3>Need a section that isn't here?</h3>
             <p>I build custom sections from scratch too. Tell me what it should do and I'll quote it.</p>
           </div>
-          <a class="btn btn-ghost" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg> Book a free 30-minute call</a>
+          <a class="btn btn-ghost" href="https://calendar.sajaath.com" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg> Book a free 30-minute call</a>
         </div>
       </div>
     </section>
@@ -1018,7 +1018,7 @@
         <p class="rv">Pick a few sections, send me the list, and I'll check your theme for free before you pay anything.</p>
         <div class="hero-cta rv">
           <a class="btn btn-lime btn-lg" href="#catalog">Pick sections <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost btn-lg" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg> Book a call</a>
+          <a class="btn btn-ghost btn-lg" href="https://calendar.sajaath.com" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg> Book a call</a>
         </div>
       </div>
     </section>
@@ -1154,7 +1154,7 @@
             <a class="btn btn-lime" id="sendMail" href="#"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> Send by email</a>
           </div>
           <div class="row">
-            <a class="btn btn-ghost" href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg> Book a call</a>
+            <a class="btn btn-ghost" href="https://calendar.sajaath.com" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg> Book a call</a>
             <button class="btn btn-ghost" type="button" id="copyList"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg> Copy list</button>
           </div>
         </div>
@@ -1379,7 +1379,7 @@
         if (sorters[state.sort]) visible = [...visible].sort(sorters[state.sort]);
         shown = Math.min(visible.length, pageSize());
         $('#grid').innerHTML = visible.length ? visible.slice(0, shown).map(card).join('') :
-          `<div class="empty"><b>No sections match that.</b>Try another word or clear the filters, or <a href="https://calendly.com/hello-sajaath/30min" target="_blank" rel="noopener" style="color:var(--lime)">ask me to build it</a>.<br><button class="btn btn-ghost" type="button" data-reset>Clear search and filters</button></div>`;
+          `<div class="empty"><b>No sections match that.</b>Try another word or clear the filters, or <a href="https://calendar.sajaath.com" target="_blank" rel="noopener" style="color:var(--lime)">ask me to build it</a>.<br><button class="btn btn-ghost" type="button" data-reset>Clear search and filters</button></div>`;
         $('#count').innerHTML = visible.length === S.length ? `All <b>${S.length}</b> sections` : `<b>${visible.length}</b> ${visible.length === 1 ? 'section matches' : 'sections match'}`;
         moreUI();
       };
@@ -1757,8 +1757,8 @@
     })();
   </script>
   <!-- Drip, the site chatbot. Answers live in assets/chatbot/drip-knowledge.js -->
-  <script src="../assets/chatbot/drip-knowledge.js?v=4" defer></script>
-  <script src="../assets/chatbot/drip.js?v=2" defer></script>
+  <script src="../assets/chatbot/drip-knowledge.js?v=5" defer></script>
+  <script src="../assets/chatbot/drip.js?v=3" defer></script>
 </body>
 
 </html>
